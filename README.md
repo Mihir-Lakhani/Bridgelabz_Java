@@ -92,4 +92,3 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 | 19-09-2026 | Understood the concepts of loops in more detail<br>Implemented some of the types in IntelliJ IDEA<br>Completed 15 questions of different level Java Programming Elements Assignment | Complete the remaining Assignment problems<br>explore some useful libraries and functions that can help further in coding | Got real confused between understanding how I can apply Math.random for different ranges<br>Understood the issue and also learnt the Random library |
 | 18-09-2026 | Set up the repository with main, develop and feature branches<br>Solved 5 problems on variables and data types<br>(feature/coreProgramming > javaProgrammingElement) | Complete the remaining operator problems<br>Start the javaControlFlow package (if-else and switch) | Confused between different types of branch commands |
 
-[Read the detailed daily notes](README/Daily-Updates.md).
