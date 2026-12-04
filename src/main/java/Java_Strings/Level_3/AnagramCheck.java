@@ -23,18 +23,22 @@ public class AnagramCheck {
         int[] freq1 = new int[256];
         int[] freq2 = new int[256];
 
+        // Go through the items one at a time.
         for (int i = 0; i < text1.length(); i++) {
             freq1[text1.charAt(i)]++;
             freq2[text2.charAt(i)]++;
         }
 
+        // Try each value in the chosen range.
         for (int i = 0; i < 256; i++) {
             if (freq1[i] != freq2[i]) return false;
         }
         return true;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter first text: ");

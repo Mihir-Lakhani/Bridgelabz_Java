@@ -3,6 +3,7 @@ Problem: Convert a distance from kilometers to miles.
 */
 
 public class KmToMiles {
+    // Run the example and print its result.
     public static void main(String[] args){
 
         double dist_km = 10.8;

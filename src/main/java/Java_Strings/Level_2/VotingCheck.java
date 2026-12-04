@@ -7,6 +7,7 @@ package Java_Strings.Level_2;
 public class VotingCheck {
     static int[] makeAges(int n) {
         int[] ages = new int[n];
+        // Try each value in the chosen range.
         for (int i = 0; i < n; i++) {
             ages[i] = 10 + (int) (Math.random() * 90);
         }
@@ -16,6 +17,7 @@ public class VotingCheck {
     static String[][] checkVote(int[] ages) {
         String[][] data = new String[ages.length][2];
 
+        // Go through the items one at a time.
         for (int i = 0; i < ages.length; i++) {
             data[i][0] = String.valueOf(ages[i]);
 
@@ -32,6 +34,7 @@ public class VotingCheck {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         int[] ages = makeAges(10);
         show(checkVote(ages));

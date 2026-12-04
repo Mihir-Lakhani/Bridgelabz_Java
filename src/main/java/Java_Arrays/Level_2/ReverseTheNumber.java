@@ -9,8 +9,10 @@ import java.util.Arrays;
 import java.util.Scanner;
 
 public class ReverseTheNumber {
+    // Run the example and print its result.
     public static void main(String[] args){
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Enter the number: ");
@@ -19,6 +21,7 @@ public class ReverseTheNumber {
         int count = String.valueOf(n).length();
         int digits[] = new int[count];
         int index = 0;
+        // Repeat until the stopping condition is reached.
         while(n!=0){
             digits[index] = n%10;
             n/=10;
@@ -26,6 +29,7 @@ public class ReverseTheNumber {
         }
 
         int[] reverse = new int[count];
+        // Try each value in the chosen range.
         for(int i=count-1; i>=0; i--){
             reverse[count-1-i] = digits[i];
         }

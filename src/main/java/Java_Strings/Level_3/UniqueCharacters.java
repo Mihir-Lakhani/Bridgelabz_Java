@@ -19,23 +19,29 @@ package Java_Strings.Level_3;
 import java.util.Scanner;
 
 public class UniqueCharacters {
+    // Find length.
     public static int findLength(String text) {
         int count = 0;
+        // Run this work while handling possible errors.
         try {
+            // Repeat until the stopping condition is reached.
             while (true) {
                 text.charAt(count);
                 count++;
             }
+        // Handle the error and show what went wrong.
         } catch (StringIndexOutOfBoundsException e) {
         }
         return count;
     }
 
+    // Find unique.
     public static char[] findUnique(String text) {
         int len = findLength(text);
         char[] temp = new char[len];
         int count = 0;
 
+        // Try each value in the chosen range.
         for (int i = 0; i < len; i++) {
             boolean unique = true;
 
@@ -59,7 +65,9 @@ public class UniqueCharacters {
         return result;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter text: ");
         String text = sc.nextLine();
@@ -67,6 +75,7 @@ public class UniqueCharacters {
         char[] result = findUnique(text);
 
         System.out.println("Unique characters:");
+        // Visit each ch in result.
         for (char ch : result) {
             System.out.print(ch + " ");
         }

@@ -16,9 +16,11 @@ package Java_Strings.Level_3;
 import java.util.Scanner;
 
 public class FirstNonRepeating {
+    // Find character.
     public static char findCharacter(String text) {
         int[] freq = new int[256];
 
+        // Go through the items one at a time.
         for (int i = 0; i < text.length(); i++) {
             freq[text.charAt(i)]++;
         }
@@ -31,7 +33,9 @@ public class FirstNonRepeating {
         return '\0';
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter text: ");
         String text = sc.nextLine();

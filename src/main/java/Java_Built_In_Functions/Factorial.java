@@ -15,7 +15,9 @@ public class Factorial {
         return number * factorial(number - 1);
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter a number from 0 to 20: ");
         int number = scanner.nextInt();

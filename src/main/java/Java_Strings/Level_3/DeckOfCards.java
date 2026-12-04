@@ -38,7 +38,9 @@ public class DeckOfCards {
         String[] deck = new String[numberOfCards];
         int k = 0;
 
+        // Visit each suit in suits.
         for (String suit : suits) {
+            // Visit each rank in ranks.
             for (String rank : ranks) {
                 deck[k] = rank + " of " + suit;
                 k++;
@@ -50,6 +52,7 @@ public class DeckOfCards {
     public static String[] shuffle(String[] deck) {
         int n = deck.length;
 
+        // Try each value in the chosen range.
         for (int i = 0; i < n; i++) {
             int randomCardNumber =
                     i + (int) (Math.random() * (n - i));
@@ -80,6 +83,7 @@ public class DeckOfCards {
     }
 
     public static void display(String[][] players) {
+        // Go through the items one at a time.
         for (int i = 0; i < players.length; i++) {
             System.out.println("\nPlayer " + (i + 1) + ":");
 
@@ -89,7 +93,9 @@ public class DeckOfCards {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter number of cards to distribute: ");

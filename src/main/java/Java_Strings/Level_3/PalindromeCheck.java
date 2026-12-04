@@ -28,10 +28,12 @@ package Java_Strings.Level_3;
 import java.util.Scanner;
 
 public class PalindromeCheck {
+    // Check the text using a loop.
     public static boolean checkUsingLoop(String text) {
         int start = 0;
         int end = text.length() - 1;
 
+        // Repeat until the stopping condition is reached.
         while (start < end) {
             if (text.charAt(start) != text.charAt(end)) {
                 return false;
@@ -42,6 +44,7 @@ public class PalindromeCheck {
         return true;
     }
 
+    // Check the text using recursion.
     public static boolean checkUsingRecursion(String text, int start, int end) {
         if (start >= end) return true;
 
@@ -55,12 +58,14 @@ public class PalindromeCheck {
     public static char[] reverse(String text) {
         char[] result = new char[text.length()];
 
+        // Go through the items one at a time.
         for (int i = 0; i < text.length(); i++) {
             result[i] = text.charAt(text.length() - 1 - i);
         }
         return result;
     }
 
+    // Check the text using an array.
     public static boolean checkUsingArray(String text) {
         char[] original = text.toCharArray();
         char[] reverse = reverse(text);
@@ -71,7 +76,9 @@ public class PalindromeCheck {
         return true;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter text: ");
         String text = sc.nextLine();

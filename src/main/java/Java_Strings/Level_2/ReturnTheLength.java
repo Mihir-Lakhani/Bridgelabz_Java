@@ -7,8 +7,10 @@ package Java_Strings.Level_2;
 import java.util.Scanner;
 
 public class ReturnTheLength {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the text: ");
         String text = sc.next();
@@ -23,6 +25,7 @@ public class ReturnTheLength {
 
     public static int FindTheLength(String text){
         int index = 0;
+        // Repeat until the stopping condition is reached.
         while(true){
             try{
                 text.charAt(index);

@@ -3,6 +3,7 @@ Problem: Calculate the average of Sam's marks.
 */
 
 public class AvgOfSamMarks {
+    // Run the example and print its result.
     public static void main(String[] args){
 
         String name = "Sam";

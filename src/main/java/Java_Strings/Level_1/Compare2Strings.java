@@ -16,6 +16,7 @@ public class Compare2Strings {
         if (str1.length()!=str2.length()){
             return false;
         }
+        // Go through the items one at a time.
         for (int i = 0 ; i < str1.length(); i++){
             if (str1.charAt(i) != str2.charAt(i)){
                 return false;
@@ -26,8 +27,10 @@ public class Compare2Strings {
 
 
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         System.out.printf("Enter string 1: ");

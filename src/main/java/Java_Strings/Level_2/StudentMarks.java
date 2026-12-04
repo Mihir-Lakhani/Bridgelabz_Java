@@ -10,6 +10,7 @@ public class StudentMarks {
     static int[][] makeMarks(int n) {
         int[][] marks = new int[n][3];
 
+        // Try each value in the chosen range.
         for (int i = 0; i < n; i++) {
             for (int j = 0; j < 3; j++) {
                 marks[i][j] = 10 + (int) (Math.random() * 90);
@@ -21,6 +22,7 @@ public class StudentMarks {
     static double[][] calculate(int[][] marks) {
         double[][] result = new double[marks.length][3];
 
+        // Go through the items one at a time.
         for (int i = 0; i < marks.length; i++) {
             double total = marks[i][0] + marks[i][1] + marks[i][2];
             double avg = total / 3;
@@ -33,6 +35,7 @@ public class StudentMarks {
         return result;
     }
 
+    // Return grades.
     static String[][] getGrades(double[][] result) {
         String[][] grades = new String[result.length][2];
 
@@ -73,7 +76,9 @@ public class StudentMarks {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.print("Number of students: ");
         int n = sc.nextInt();

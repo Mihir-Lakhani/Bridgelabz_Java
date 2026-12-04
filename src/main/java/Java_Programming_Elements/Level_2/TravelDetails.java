@@ -7,8 +7,10 @@ package Java_Programming_Elements.Level_2;
 import java.util.Scanner;
 
 public class TravelDetails {
+    // Run the example and print its result.
     public static void main(String[] args){
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in); //Initialize scanner as sc
 
         System.out.println("Enter your name: ");

@@ -13,13 +13,17 @@ package Java_Strings.Level_2;
 import java.util.Scanner;
 
 public class WordLength {
+    // Return len.
     static int getLen(String s) {
         int n = 0;
+        // Run this work while handling possible errors.
         try {
+            // Repeat until the stopping condition is reached.
             while (true) {
                 s.charAt(n);
                 n++;
             }
+        // Handle the error and show what went wrong.
         } catch (StringIndexOutOfBoundsException e) {
         }
         return n;
@@ -27,6 +31,7 @@ public class WordLength {
 
     static String[] mySplit(String s) {
         int spaces = 0;
+        // Try each value in the chosen range.
         for (int i = 0; i < getLen(s); i++) {
             if (s.charAt(i) == ' ') spaces++;
         }
@@ -49,6 +54,7 @@ public class WordLength {
 
     static String[][] makeTable(String[] words) {
         String[][] data = new String[words.length][2];
+        // Go through the items one at a time.
         for (int i = 0; i < words.length; i++) {
             data[i][0] = words[i];
             data[i][1] = String.valueOf(getLen(words[i]));
@@ -56,7 +62,9 @@ public class WordLength {
         return data;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter text: ");
         String text = sc.nextLine();

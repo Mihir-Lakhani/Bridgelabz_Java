@@ -9,6 +9,7 @@ import java.util.Scanner;
 public class CalenderDisplay {
 
     public static boolean isLeapYear(int year){
+        // Check whether the number divides evenly.
         if ((year%4==0 && year%100!=0) || (year%400 == 0)){
             return true;
         }
@@ -50,6 +51,7 @@ public class CalenderDisplay {
 
         System.out.printf("%s\t%d\n", GetTheName(month), year);
         System.out.printf("Sun\tMon\tTue\tWed\tThu\tFri\tSat\n");
+        // Try each value in the chosen range.
         for(int i=0; i<d0; i++){
             System.out.printf("   \t");
         }
@@ -62,8 +64,10 @@ public class CalenderDisplay {
 
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the month: ");
         int m = sc.nextInt();

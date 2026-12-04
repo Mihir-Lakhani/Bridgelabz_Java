@@ -7,8 +7,10 @@ package Java_Arrays.Level_1;
 import java.util.Scanner;
 
 public class MultiplicationTable {
+    // Run the example and print its result.
     public static void main(String[] args){
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in); //Inbitialize the Scanner as sc
 
         System.out.println("Enter the number: ");
@@ -16,6 +18,7 @@ public class MultiplicationTable {
 
         int arr[] = new int[10];
 
+        // Try each value in the chosen range.
         for (int i=1; i<=10; i++){
             arr[i-1] = num*i;
         }

@@ -7,13 +7,16 @@ import java.util.Scanner;
 import java.util.Arrays;
 
 public class StopAtZeroorNeg {
+    // Run the example and print its result.
     public static void main(String[] args){
 
         double arr[] = new double[10];
         double sum = 0;
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         int end =0;
+        // Try each value in the chosen range.
         for(int i=0; i<10; i++){
             System.out.printf("Enter at index %d: ", i);
             int temp = sc.nextInt();

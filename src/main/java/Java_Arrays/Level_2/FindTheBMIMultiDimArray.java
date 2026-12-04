@@ -8,8 +8,10 @@ import java.util.Scanner;
 
 public class FindTheBMIMultiDimArray {
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner input = new Scanner(System.in);
 
         System.out.print("Enter number of persons: ");
@@ -53,6 +55,7 @@ public class FindTheBMIMultiDimArray {
         // Display results
         System.out.println("\nHeight\tWeight\tBMI\tStatus");
 
+        // Try each value in the chosen range.
         for (int i = 0; i < n; i++) {
             System.out.printf("%.2f\t%.2f\t%.2f\t%s%n",
                     personData[i][1], personData[i][0], personData[i][2], status[i]);

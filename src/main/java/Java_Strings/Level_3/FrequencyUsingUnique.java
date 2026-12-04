@@ -23,9 +23,11 @@ public class FrequencyUsingUnique {
         char[] temp = new char[text.length()];
         int count = 0;
 
+        // Go through the items one at a time.
         for (int i = 0; i < text.length(); i++) {
             boolean found = false;
 
+            // Try each value in the chosen range.
             for (int j = 0; j < i; j++) {
                 if (text.charAt(i) == text.charAt(j)) {
                     found = true;
@@ -46,6 +48,7 @@ public class FrequencyUsingUnique {
         return ans;
     }
 
+    // Find frequency.
     public static String[][] findFrequency(String text) {
         int[] freq = new int[256];
 
@@ -63,7 +66,9 @@ public class FrequencyUsingUnique {
         return result;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter text: ");
         String text = sc.nextLine();

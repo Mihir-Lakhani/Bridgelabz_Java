@@ -12,8 +12,10 @@ public class SimpleInterest {
         return Interest; //Returning the interest value to save it somewhere in the main code or to print it
     }
 
+    // Run the example and print its result.
     public static void main(String[] args){
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the principal: ");
         double principal = sc.nextDouble();

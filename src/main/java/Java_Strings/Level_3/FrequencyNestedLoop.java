@@ -20,11 +20,13 @@ package Java_Strings.Level_3;
 import java.util.Scanner;
 
 public class FrequencyNestedLoop {
+    // Find frequency.
     public static String[] findFrequency(String text) {
         char[] ch = text.toCharArray();
         int[] freq = new int[ch.length];
         int count = 0;
 
+        // Go through the items one at a time.
         for (int i = 0; i < ch.length; i++) {
             if (ch[i] == '\0') continue;
 
@@ -51,7 +53,9 @@ public class FrequencyNestedLoop {
         return result;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter text: ");
         String text = sc.nextLine();
@@ -59,6 +63,7 @@ public class FrequencyNestedLoop {
         String[] result = findFrequency(text);
 
         System.out.println("Character frequencies:");
+        // Visit each value in result.
         for (String value : result) {
             System.out.println(value);
         }

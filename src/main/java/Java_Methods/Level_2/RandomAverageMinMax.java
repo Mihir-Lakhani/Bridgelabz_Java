@@ -14,6 +14,7 @@ public class RandomAverageMinMax {
 
         int[] numbers = new int[size];
 
+        // Go through the items one at a time.
         for(int i = 0; i < numbers.length; i++){
 
             numbers[i] = (int)(Math.random() * 9000) + 1000;
@@ -43,6 +44,7 @@ public class RandomAverageMinMax {
         return new double[]{average, min, max}; //another way to return an array
     }
 
+    // Run the example and print its result.
     public static void main(String[] args){
 
         //Generate five random 4 digit numbers

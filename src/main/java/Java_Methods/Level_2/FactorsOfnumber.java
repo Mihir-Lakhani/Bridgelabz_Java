@@ -22,8 +22,10 @@ public class FactorsOfnumber {
         System.out.println("Enter the number: ");
         int[] factors = new int[0];
         int count = 0;
+        // Try each value in the chosen range.
         for (int i = 1; i < number; i++) {
 
+            // Check whether the number divides evenly.
             if (number % i == 0) {
                 count++;
                 factors = Arrays.copyOf(factors, count);
@@ -38,8 +40,10 @@ public class FactorsOfnumber {
         return factors;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         int number = sc.nextInt();
 

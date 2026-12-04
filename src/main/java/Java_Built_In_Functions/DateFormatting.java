@@ -9,6 +9,7 @@ import java.time.format.DateTimeFormatter;
 import java.util.Locale;
 
 public class DateFormatting {
+    // Run the example and print its result.
     public static void main(String[] args) {
         LocalDate today = LocalDate.now();
 

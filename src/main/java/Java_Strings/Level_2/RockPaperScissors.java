@@ -9,12 +9,14 @@ import java.util.Scanner;
 public class RockPaperScissors {
     static String computerChoice() {
         int n = (int) (Math.random() * 3);
+        // Handle zero separately.
         if (n == 0) return "rock";
         if (n == 1) return "paper";
         return "scissors";
     }
 
     static String winner(String user, String computer) {
+        // Compare the text values.
         if (user.equals(computer)) return "Draw";
 
         if ((user.equals("rock") && computer.equals("scissors"))
@@ -48,13 +50,16 @@ public class RockPaperScissors {
 
     static void showStats(String[][] data) {
         System.out.println("\nPlayer\t\tWins\tAverage\tPercentage");
+        // Go through the items one at a time.
         for (int i = 0; i < data.length; i++) {
             System.out.println(data[i][0] + "\t\t" + data[i][1]
                     + "\t" + data[i][2] + "\t" + data[i][3] + "%");
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.print("Number of games: ");
         int games = sc.nextInt();
@@ -63,6 +68,7 @@ public class RockPaperScissors {
         int computerWins = 0;
         int draws = 0;
 
+        // Try each value in the chosen range.
         for (int i = 1; i <= games; i++) {
             System.out.print("Choose rock, paper or scissors: ");
             String user = sc.next().toLowerCase();

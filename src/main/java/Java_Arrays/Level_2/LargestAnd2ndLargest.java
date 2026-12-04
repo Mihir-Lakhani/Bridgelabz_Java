@@ -7,8 +7,10 @@ package Java_Arrays.Level_2;
 import java.util.Scanner;
 
 public class LargestAnd2ndLargest {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter a number: ");
         int n = sc.nextInt();
@@ -40,6 +42,7 @@ public class LargestAnd2ndLargest {
         int l = 0;
         int s = 0;
 
+        // Visit each i in arr.
         for (int i : arr) {
             if (i > l) {
                 s=l;

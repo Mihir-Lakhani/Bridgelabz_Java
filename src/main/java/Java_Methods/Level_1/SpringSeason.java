@@ -21,6 +21,7 @@ public class SpringSeason {
         return false;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args){
         int m = Integer.parseInt(args[0]);
         int d = Integer.parseInt(args[1]);

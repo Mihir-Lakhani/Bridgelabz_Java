@@ -9,8 +9,10 @@ import java.util.Arrays;
 import java.util.Scanner;
 
 public class BonusOf10Emp {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         double[] salary = new double[10];
@@ -21,6 +23,7 @@ public class BonusOf10Emp {
         double totalbonus = 0;
         double totalnew=0;
 
+        // Try each value in the chosen range.
         for (int i = 0; i < 10; i++) {
 
             System.out.printf("Enter the salary of Employee number %d: ", i + 1);

@@ -8,8 +8,10 @@ package Java_Arrays.Level_2;
 import java.util.Scanner;
 
 public class MarksAndAvgOfStudents {
+    // Run the example and print its result.
     public static void main(String[] args){
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
 
@@ -19,6 +21,7 @@ public class MarksAndAvgOfStudents {
         int[] percentage = new int[n];
         String[] grades = new String[n];
 
+        // Try each value in the chosen range.
         for(int i=0; i<n; i++){
             System.out.printf("Enter the marks of Physics for Student %d", i);
             physics[i] = sc.nextInt();

@@ -18,9 +18,11 @@ public class CharacterType {
         return "Not a Letter";
     }
 
+    // Find types.
     static String[][] findTypes(String text) {
         String[][] data = new String[text.length()][2];
 
+        // Go through the items one at a time.
         for (int i = 0; i < text.length(); i++) {
             data[i][0] = String.valueOf(text.charAt(i));
             data[i][1] = check(text.charAt(i));
@@ -35,7 +37,9 @@ public class CharacterType {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter text: ");
         String text = sc.nextLine();

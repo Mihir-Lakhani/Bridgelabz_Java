@@ -7,6 +7,7 @@ import java.util.Scanner;
 
 
 public class TrigFunctions {
+    // Calculate trigonometric functions.
     public static double[] calculateTrigonometricFunctions(double angle){
         double inRad = Math.toRadians(angle);
         double[] ans = new double[3];
@@ -17,8 +18,10 @@ public class TrigFunctions {
         return ans;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args){
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.printf("Enter the angle in degrees: ");
         double angle = sc.nextDouble();

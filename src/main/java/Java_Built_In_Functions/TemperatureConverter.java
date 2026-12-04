@@ -15,7 +15,9 @@ public class TemperatureConverter {
         return (fahrenheit - 32) * 5 / 9;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter C for Celsius or F for Fahrenheit: ");
         String unit = scanner.nextLine().trim();

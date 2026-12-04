@@ -57,6 +57,7 @@ public class HarshadDuckPalindromeNumberChecker {
     public static int[] StoreTheDigits(int n){
         int[] digits = new int[FindTheCount(n)];
 
+        // Go through the items one at a time.
         for(int i=digits.length-1; i>=0; i--){
             digits[i]=n%10;
             n/=10;
@@ -66,6 +67,7 @@ public class HarshadDuckPalindromeNumberChecker {
 
     public static int FindSum(int[] digits){
         int sum = 0;
+        // Visit each i in digits.
         for (int i: digits){
             sum+=i;
         }
@@ -98,8 +100,10 @@ public class HarshadDuckPalindromeNumberChecker {
         return frequency;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the number: ");
         int n = sc.nextInt();

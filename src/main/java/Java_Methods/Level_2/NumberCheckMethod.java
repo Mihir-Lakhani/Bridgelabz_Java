@@ -37,8 +37,10 @@ public class NumberCheckMethod {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         int[] numbers = new int[5];
@@ -51,6 +53,7 @@ public class NumberCheckMethod {
         }
 
 
+        // Go through the items one at a time.
         for (int i = 0; i < numbers.length; i++) { //Check each number
 
             if (isPositive(numbers[i])) {

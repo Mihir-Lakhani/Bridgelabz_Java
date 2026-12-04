@@ -6,8 +6,10 @@ package Java_Arrays.Level_1;
 import java.util.Arrays;
 import java.util.Scanner;
 public class TwoDtoOneDArray {
+    // Run the example and print its result.
     public static void main(String[] args){
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Write the no. of Rows: ");
@@ -18,6 +20,7 @@ public class TwoDtoOneDArray {
 
         int arr2[][] = new int[row][col];
 
+        // Try each value in the chosen range.
         for(int i=0; i < row; i++){
             for(int j=0; j<col; j++){
                 System.out.printf("Enter the value for arr2[%d][%d]: ", i, j);

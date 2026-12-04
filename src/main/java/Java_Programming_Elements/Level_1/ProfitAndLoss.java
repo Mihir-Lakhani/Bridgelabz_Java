@@ -3,6 +3,7 @@ Problem: Calculate the profit or loss from cost and selling prices.
 */
 
 public class ProfitAndLoss {
+    // Run the example and print its result.
     public static void main(String[] args){
 
         int cost_price = 129;

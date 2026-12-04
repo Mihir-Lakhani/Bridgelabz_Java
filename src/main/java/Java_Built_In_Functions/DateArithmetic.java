@@ -8,7 +8,9 @@ import java.time.LocalDate;
 import java.util.Scanner;
 
 public class DateArithmetic {
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter a date (yyyy-MM-dd): ");
         LocalDate date = LocalDate.parse(scanner.nextLine());

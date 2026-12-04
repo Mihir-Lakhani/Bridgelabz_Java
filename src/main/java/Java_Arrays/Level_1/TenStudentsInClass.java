@@ -8,14 +8,17 @@ package Java_Arrays.Level_1;
 import java.util.Scanner;
 
 public class TenStudentsInClass {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in); //Initialize the Scanner
         System.out.printf("Enter the number of students: ");
         int number = sc.nextInt(); //take the input for number of students
 
         int age[] = new int[number]; //initialize the array
 
+        // Go through the items one at a time.
         for (int i = 0; i < age.length; i++) {
             System.out.printf("Enter the age of Student %d: ", i + 1);
             age[i] = sc.nextInt(); //input the elements in array one by one

@@ -8,6 +8,7 @@ import java.util.Arrays;
 import java.util.Scanner;
 
 public class test {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         int[] n = {1,2,3,4};

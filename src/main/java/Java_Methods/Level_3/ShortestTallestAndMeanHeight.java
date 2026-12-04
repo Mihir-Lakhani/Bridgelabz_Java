@@ -12,6 +12,7 @@ import java.util.Scanner;
 public class ShortestTallestAndMeanHeight {
     public int FindTheSum(int[] arr){
         int sum = 0;
+        // Visit each i in arr.
         for(int i:arr){
             sum+=i;
 
@@ -36,11 +37,14 @@ public class ShortestTallestAndMeanHeight {
         }
         return tallest;
     }
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         int[] heights = new int[11];
 
+        // Try each value in the chosen range.
         for(int i = 0; i < 11; i++){
             heights[i] = 150 + (int)(Math.random() * 100);
         }

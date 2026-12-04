@@ -25,6 +25,7 @@ package Java_Strings.Level_3;
 import java.util.Scanner;
 
 public class CalendarDisplay {
+    // Return month name.
     public static String getMonthName(int month) {
         String[] names = {
                 "January", "February", "March", "April",
@@ -39,6 +40,7 @@ public class CalendarDisplay {
                 || (year % 4 == 0 && year % 100 != 0);
     }
 
+    // Return days.
     public static int getDays(int month, int year) {
         int[] days = {
                 31, 28, 31, 30, 31, 30,
@@ -49,6 +51,7 @@ public class CalendarDisplay {
         return days[month - 1];
     }
 
+    // Return first day.
     public static int getFirstDay(int month, int year) {
         int day = 1;
         int y0 = year - (14 - month) / 12;
@@ -58,6 +61,7 @@ public class CalendarDisplay {
         return (day + x + 31 * m0 / 12) % 7;
     }
 
+    // Display calendar.
     public static void displayCalendar(int month, int year) {
         int totalDays = getDays(month, year);
         int firstDay = getFirstDay(month, year);
@@ -65,6 +69,7 @@ public class CalendarDisplay {
         System.out.println("\n        " + getMonthName(month) + " " + year);
         System.out.println("Sun Mon Tue Wed Thu Fri Sat");
 
+        // Try each value in the chosen range.
         for (int i = 0; i < firstDay; i++) {
             System.out.print("    ");
         }
@@ -72,6 +77,7 @@ public class CalendarDisplay {
         for (int day = 1; day <= totalDays; day++) {
             System.out.printf("%3d ", day);
 
+            // Check whether the number divides evenly.
             if ((day + firstDay) % 7 == 0) {
                 System.out.println();
             }
@@ -79,7 +85,9 @@ public class CalendarDisplay {
         System.out.println();
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter month: ");

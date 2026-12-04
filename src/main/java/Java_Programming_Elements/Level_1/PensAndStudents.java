@@ -3,6 +3,7 @@ Problem: Divide pens among students and show the remainder.
 */
 
 public class PensAndStudents {
+    // Run the example and print its result.
     public static void main(String[] args){
 
         int pens = 14;

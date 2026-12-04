@@ -9,8 +9,10 @@ package Java_Arrays.Level_2;
 import java.util.Scanner;
 
 public class MarksAndAvgOfStudentsMultiDimArray {
+    // Run the example and print its result.
     public static void main(String[] args){
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
 
@@ -18,6 +20,7 @@ public class MarksAndAvgOfStudentsMultiDimArray {
 
         String[] grades = new String[n];
 
+        // Try each value in the chosen range.
         for(int i=0; i<n; i++){
             System.out.printf("Enter the marks of Physics for Student %d", i);
             data[i][0] = sc.nextInt(); //Adding in column 0th

@@ -12,6 +12,7 @@ public class SixDigitOTP {
 
         int[] OTPs = new int[10];
         int index = 0;
+        // Repeat until the stopping condition is reached.
         while (index < 10) {
             // 000000 to 999999
             OTPs[index] = (int) (Math.random() * 1000000);
@@ -22,6 +23,7 @@ public class SixDigitOTP {
 
     public static boolean isUnique(int[] arr){
 
+        // Go through the items one at a time.
         for (int i = 0; i< arr.length-1; i++){
             for (int j = i+1; j<arr.length-2; j++){
                 if (arr[i]==arr[j]){
@@ -32,6 +34,7 @@ public class SixDigitOTP {
         return true;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args){
 
         int[] OTPs = GenerateOTP();

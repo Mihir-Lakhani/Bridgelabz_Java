@@ -20,9 +20,11 @@ package Java_Strings.Level_3;
 import java.util.Scanner;
 
 public class BMICalculator {
+    // Find bmi.
     public static String[][] findBMI(double[][] person) {
         String[][] ans = new String[person.length][4];
 
+        // Go through the items one at a time.
         for (int i = 0; i < person.length; i++) {
             double weight = person[i][0];
             double heightCm = person[i][1];
@@ -52,7 +54,9 @@ public class BMICalculator {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         double[][] person = new double[10][2];
 

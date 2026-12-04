@@ -29,6 +29,7 @@ public class NumberChecker {
         }
         int count = 0;
 
+        // Repeat until the stopping condition is reached.
         while(n != 0){
             count++;
             n /= 10;
@@ -66,6 +67,7 @@ public class NumberChecker {
         //Check whether any digit is 0
         for(int i : digits){
 
+            // Handle zero separately.
             if(i == 0){
                 return true;
             }
@@ -83,6 +85,7 @@ public class NumberChecker {
 
         int sum = 0;
 
+        // Visit each i in digits.
         for(int i : digits){
 
             sum += (int)Math.pow(i, count);
@@ -139,8 +142,10 @@ public class NumberChecker {
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args){
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Enter the number: ");

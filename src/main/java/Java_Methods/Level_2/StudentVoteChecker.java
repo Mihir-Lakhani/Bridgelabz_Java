@@ -18,11 +18,14 @@ public class StudentVoteChecker {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         int ages[] = new int[0];
         int index = 0;
 
+        // Repeat until the stopping condition is reached.
         while (index < 10) {
             System.out.printf("Enter the age of student %d: ", index + 1);
             ages = Arrays.copyOf(ages, index + 1);
@@ -30,6 +33,7 @@ public class StudentVoteChecker {
             index++;
         }
 
+        // Go through the items one at a time.
         for (int x = 0; x < ages.length; x++) {
             System.out.printf("The Student %d %s vote\n", x + 1, (StudentVote(ages[x])) ? "Can" : "Cannot");
         }

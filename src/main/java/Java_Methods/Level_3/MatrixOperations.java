@@ -26,6 +26,7 @@ public class MatrixOperations {
 
         double[][] matrix = new double[rows][columns];
 
+        // Try each value in the chosen range.
         for(int i=0; i<rows; i++){
             for(int j=0; j<columns; j++){
                 matrix[i][j] = (int)(Math.random()*9)+1;
@@ -40,6 +41,7 @@ public class MatrixOperations {
 
         double[][] answer = new double[matrix1.length][matrix1[0].length];
 
+        // Go through the items one at a time.
         for(int i=0; i<matrix1.length; i++){
             for(int j=0; j<matrix1[0].length; j++){
                 answer[i][j] = matrix1[i][j] + matrix2[i][j];
@@ -133,6 +135,7 @@ public class MatrixOperations {
 
         double determinant = Determinant2x2(matrix);
 
+        // Handle zero separately.
         if(determinant==0){
             return null;
         }
@@ -232,8 +235,10 @@ public class MatrixOperations {
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Enter rows of Matrix A: ");

@@ -8,13 +8,16 @@ import javax.swing.plaf.synth.SynthStyle;
 import java.util.Scanner;
 
 public class YoungestAndTallest {
+    // Run the example and print its result.
     public static void main(String[] args){
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         double[] height = new double[3];
         double[] age = new double[3];
 
+        // Try each value in the chosen range.
         for(int i=0; i<3; i++){
             System.out.printf("Enter the age of person %d: ", i+1);
             age[i] = sc.nextDouble();
@@ -25,11 +28,13 @@ public class YoungestAndTallest {
 
         double ans[] = {age[0], height[0]};
 
+        // Visit each i in age.
         for(double i: age){
             if(ans[0]>i){
                 ans[0]=i;
             }
         }
+        // Visit each i in height.
         for(double i: height){
             if(ans[1]<i){
                 ans[1]=i;

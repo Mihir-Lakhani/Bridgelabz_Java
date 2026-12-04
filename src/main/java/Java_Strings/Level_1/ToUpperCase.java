@@ -7,8 +7,10 @@ package Java_Strings.Level_1;
 import java.util.Scanner;
 
 public class ToUpperCase {
+    // Convert to uppercase.
     public static String convertToUppercase(String text) {
         String result = "";
+        // Go through the items one at a time.
         for (int i = 0; i < text.length(); i++) {
             char ch = text.charAt(i);
             if (ch >= 'a' && ch <= 'z') {
@@ -27,7 +29,9 @@ public class ToUpperCase {
         return true;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter text: ");
         String text = sc.nextLine();

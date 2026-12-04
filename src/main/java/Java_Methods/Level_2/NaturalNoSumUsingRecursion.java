@@ -20,8 +20,10 @@ public class NaturalNoSumUsingRecursion {
         return n * (n + 1) / 2; //formula for the sum
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) { //Our main function
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the number n: "); //Taking the input number
         int n = sc.nextInt();

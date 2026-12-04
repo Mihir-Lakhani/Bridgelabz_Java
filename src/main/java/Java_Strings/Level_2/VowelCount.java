@@ -29,15 +29,19 @@ public class VowelCount {
         int vowels = 0;
         int consonants = 0;
 
+        // Go through the items one at a time.
         for (int i = 0; i < text.length(); i++) {
             String type = check(text.charAt(i));
+            // Compare the text values.
             if (type.equals("Vowel")) vowels++;
             else if (type.equals("Consonant")) consonants++;
         }
         return new int[]{vowels, consonants};
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter text: ");
         String text = sc.nextLine();

@@ -13,8 +13,10 @@ package Java_Strings.Level_1;
 import java.util.Scanner;
 
 public class SubString {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the String: ");
         String string = sc.next();
@@ -32,6 +34,7 @@ public class SubString {
 
         String result = "";
 
+        // Try each value in the chosen range.
         for (int i=start; i<end; i++){
             result += string.charAt(i);
         }

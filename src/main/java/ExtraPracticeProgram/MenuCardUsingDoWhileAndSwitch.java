@@ -8,8 +8,10 @@ import java.util.Arrays;
 import java.util.Scanner;
 
 public class MenuCardUsingDoWhileAndSwitch {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         int count = 0;
         String[] cart = new String[count];
@@ -22,6 +24,7 @@ public class MenuCardUsingDoWhileAndSwitch {
             System.out.println("0. End");
             id = sc.nextInt();
 
+            // Choose the matching operation for the input.
             switch (id){
                 case 1:
                     System.out.println("Added Pizza");

@@ -26,6 +26,7 @@ public class NullPointerExceptionDemo {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         handleException();

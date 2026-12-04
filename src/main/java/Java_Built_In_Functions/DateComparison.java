@@ -8,7 +8,9 @@ import java.time.LocalDate;
 import java.util.Scanner;
 
 public class DateComparison {
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner scanner = new Scanner(System.in);
         System.out.print("First date (yyyy-MM-dd): ");
         LocalDate first = LocalDate.parse(scanner.nextLine());

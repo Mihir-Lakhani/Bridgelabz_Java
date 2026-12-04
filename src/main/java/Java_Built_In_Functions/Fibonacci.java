@@ -21,7 +21,9 @@ public class Fibonacci {
         System.out.println();
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner scanner = new Scanner(System.in);
         System.out.print("How many terms (1 to 93)? ");
         int terms = scanner.nextInt();

@@ -17,6 +17,7 @@ public class StudentScoreCard {
 
         int[][] scores = new int[n][3];
 
+        // Try each value in the chosen range.
         for(int i=0; i<n; i++){
 
             for(int j=0; j<3; j++){
@@ -34,6 +35,7 @@ public class StudentScoreCard {
 
         double[][] result = new double[scores.length][3];
 
+        // Go through the items one at a time.
         for(int i=0; i<scores.length; i++){
 
             double total = scores[i][0] + scores[i][1] + scores[i][2];
@@ -100,8 +102,10 @@ public class StudentScoreCard {
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Enter the number of students: ");

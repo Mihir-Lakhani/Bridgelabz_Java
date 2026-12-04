@@ -16,6 +16,7 @@ public class EmployeeBonus {
 
         double[][] employees = new double[10][2];
 
+        // Go through the items one at a time.
         for(int i=0; i<employees.length; i++){
 
             //5-digit salary
@@ -86,6 +87,7 @@ public class EmployeeBonus {
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         double[][] employees = GetSalaryAndService();

@@ -31,12 +31,15 @@ public class YoungestAndTallest {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         int[] ages = new int[3];
         int[] heights = new int[3];
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
+        // Go through the items one at a time.
         for (int i = 0; i < ages.length; i++) { //looping through the arrays to put the values
             System.out.printf("Enter the Age of person %d: ", i + 1);
             ages[i] = sc.nextInt();

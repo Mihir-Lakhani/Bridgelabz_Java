@@ -12,6 +12,7 @@ public class FindTheBMIMultiDimArray {
     //Method to calculate BMI and store in third column
     public static double[][] calculateBMI(double[][] personData){
 
+        // Go through the items one at a time.
         for(int i = 0; i < personData.length; i++){
 
             //Convert height from cm to meter
@@ -50,8 +51,10 @@ public class FindTheBMIMultiDimArray {
         return status;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args){
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
 

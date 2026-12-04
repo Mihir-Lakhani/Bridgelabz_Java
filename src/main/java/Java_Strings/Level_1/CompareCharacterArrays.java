@@ -12,8 +12,10 @@ package Java_Strings.Level_1;
 import java.util.Scanner;
 
 public class CompareCharacterArrays {
+    // Return characters.
     public static char[] getCharacters(String text) {
         char[] characters = new char[text.length()];
+        // Go through the items one at a time.
         for (int i = 0; i < text.length(); i++) {
             characters[i] = text.charAt(i);
         }
@@ -28,14 +30,18 @@ public class CompareCharacterArrays {
         return true;
     }
 
+    // Display array.
     public static void displayArray(char[] characters) {
+        // Visit each character in characters.
         for (char character : characters) {
             System.out.print(character + " ");
         }
         System.out.println();
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a string: ");
         String text = sc.next();
