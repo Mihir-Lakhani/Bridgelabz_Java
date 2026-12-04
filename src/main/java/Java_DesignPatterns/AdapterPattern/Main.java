@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for main.
+*/
+
 package Java_DesignPatterns.AdapterPattern;
 
 import java.util.*;

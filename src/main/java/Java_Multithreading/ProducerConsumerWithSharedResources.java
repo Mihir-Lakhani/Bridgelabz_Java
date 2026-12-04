@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for producer consumer with shared resources.
+*/
+
 package Java_Multithreading;
 
 import java.util.*;

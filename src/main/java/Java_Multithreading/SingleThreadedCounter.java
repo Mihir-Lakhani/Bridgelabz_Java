@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for single threaded counter.
+*/
+
 package Java_Multithreading;
 
 import java.util.*;

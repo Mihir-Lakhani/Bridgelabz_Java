@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for factory method pattern shape.
+*/
+
 package Java_DesignPatterns.FactoryDesign.FactoryMethodPattern;
 
 import java.util.*;

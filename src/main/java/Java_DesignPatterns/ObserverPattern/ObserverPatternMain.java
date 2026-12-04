@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for observer pattern main.
+*/
+
 package Java_DesignPatterns.ObserverPattern;
 
 import java.util.ArrayList;

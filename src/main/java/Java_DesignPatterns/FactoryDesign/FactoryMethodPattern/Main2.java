@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for main2.
+*/
+
 package Java_DesignPatterns.FactoryDesign.FactoryMethodPattern;
 
 import java.util.*;

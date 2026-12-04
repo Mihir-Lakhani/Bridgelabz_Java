@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for logger main.
+*/
+
 package Java_DesignPatterns.Singleton;
 
 import java.util.*;

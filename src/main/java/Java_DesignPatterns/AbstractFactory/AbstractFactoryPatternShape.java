@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for abstract factory pattern shape.
+*/
+
 package Java_DesignPatterns.AbstractFactory;
 
 interface Shape {
