@@ -1,5 +1,8 @@
 /*
 Problem: Check registration values using lambda expressions.
+Input: Values entered by the user.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
 */
 
 package Java_LambdaExpressions;

@@ -1,5 +1,8 @@
 /*
 Problem: Show how main works with exception handling.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
 */
 
 package Java_ExceptionHandling;

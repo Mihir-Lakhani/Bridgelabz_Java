@@ -1,5 +1,8 @@
 /*
 Problem: Use a stream to demonstrate address book service.
+Input: Values passed to a constructor or method.
+Work: Process the values with a stream.
+Result: Other classes can read or use the result.
 */
 
 package Java_Streams.AddressBookSystem;

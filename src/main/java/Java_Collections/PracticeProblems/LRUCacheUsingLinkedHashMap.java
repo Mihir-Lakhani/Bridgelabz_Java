@@ -1,5 +1,8 @@
 /*
 Problem: Use a collection to solve the lrucache using linked hash map problem.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
 */
 
 // Syllabus practical: Evict the least recently accessed entry.

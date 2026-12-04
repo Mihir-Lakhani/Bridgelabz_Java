@@ -1,5 +1,8 @@
 /*
 Problem: Use a stream to demonstrate address book main.
+Input: Values entered by the user.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
 */
 
 package Java_Streams.AddressBookSystem;

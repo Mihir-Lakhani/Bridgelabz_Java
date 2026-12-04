@@ -1,5 +1,8 @@
 /*
 Problem: Show how database transaction resources works with exception handling.
+Input: Sample values created in the main method.
+Work: Follow the behavior required by an interface.
+Result: The answer is printed in the console.
 */
 
 package Java_ExceptionHandling;

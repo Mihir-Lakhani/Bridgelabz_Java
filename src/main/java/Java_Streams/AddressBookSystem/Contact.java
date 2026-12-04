@@ -1,5 +1,8 @@
 /*
 Problem: Use a stream to demonstrate contact.
+Input: Values passed to a constructor or method.
+Work: Store the data and provide methods to use it.
+Result: Other classes can read or use the result.
 */
 
 package Java_Streams.AddressBookSystem;

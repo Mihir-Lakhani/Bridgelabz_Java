@@ -1,5 +1,8 @@
 /*
 Problem: Show how the transaction exception types case works in Java.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
 */
 
 package Java_ExceptionHandling;

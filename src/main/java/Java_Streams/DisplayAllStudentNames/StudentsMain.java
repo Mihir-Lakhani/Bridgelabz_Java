@@ -1,5 +1,8 @@
 /*
 Problem: Use a stream to demonstrate students main.
+Input: Sample values created in the main method.
+Work: Process the values with a stream.
+Result: The answer is printed in the console.
 */
 
 package Java_Streams.DisplayAllStudentNames;

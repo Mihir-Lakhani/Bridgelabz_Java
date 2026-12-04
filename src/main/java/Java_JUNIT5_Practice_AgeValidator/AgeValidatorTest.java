@@ -1,5 +1,8 @@
 /*
 Problem: Test adult eligibility, years remaining, and invalid ages.
+Input: Sample values written in the tests.
+Work: Store the data and provide methods to use it.
+Result: Assertions check the expected answer.
 */
 
 package Java_JUNIT5_Practice_AgeValidator;

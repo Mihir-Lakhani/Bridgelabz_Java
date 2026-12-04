@@ -1,5 +1,8 @@
 /*
 Problem: Store insurance policy details for the collection exercises.
+Input: Values passed to a constructor or method.
+Work: Store the data and provide methods to use it.
+Result: Other classes can read or use the result.
 */
 
 package Java_Collections.Models;

@@ -1,5 +1,8 @@
 /*
 Problem: Use a collection to solve the insurance policy management system problem.
+Input: Sample values created in the main method.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
 */
 
 package Java_Collections.Set;
