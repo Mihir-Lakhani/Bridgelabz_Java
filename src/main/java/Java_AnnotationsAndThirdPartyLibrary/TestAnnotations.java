@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for test annotations.
+Problem: Demonstrate test annotations with a small Java program.
 */
 
 package Java_AnnotationsAndThirdPartyLibrary;
@@ -22,9 +22,11 @@ public class TestAnnotations {
         System.out.println("This is an old method.");
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         Method[] methods = TestAnnotations.class.getDeclaredMethods();
 
+        // Visit each method in methods.
         for (Method method : methods) {
             if (method.isAnnotationPresent(MethodInfo.class)) {
                 MethodInfo info = method.getAnnotation(MethodInfo.class);
@@ -35,6 +37,7 @@ public class TestAnnotations {
                 System.out.println("Revision: " + info.revision());
                 System.out.println("Comments: " + info.comments());
 
+                // Visit each annotation in method.
                 for (Annotation annotation : method.getDeclaredAnnotations()) {
                     System.out.println("Annotation: " + annotation);
                 }

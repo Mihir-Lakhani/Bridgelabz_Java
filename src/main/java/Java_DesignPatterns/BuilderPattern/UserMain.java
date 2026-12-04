@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for user main.
+Problem: Show how the builder pattern pattern works with a small example.
 */
 
 package Java_DesignPatterns.BuilderPattern;
@@ -62,6 +62,7 @@ class User{
 
 
 public class UserMain {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         User user = new User.Builder("Mihir")

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for single factory pattern draw.
+Problem: Show how the factory design pattern works with a small example.
 */
 
 package Java_DesignPatterns.FactoryDesign.SingleFactoryPattern;
@@ -40,6 +40,7 @@ class ShapeFactory{
 
 
 public class SingleFactoryPatternDraw {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         ShapeFactory factory = new ShapeFactory();

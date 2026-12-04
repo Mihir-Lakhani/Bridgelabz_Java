@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for coffee main.
+Problem: Show how the decorator pattern pattern works with a small example.
 */
 
 package Java_DesignPatterns.DecoratorPattern;
@@ -22,11 +22,13 @@ class PlainCoffee implements Coffee{
     private static Coffee coffee;
 
     @MethodInfo(author = "Mihir")
+    // Return cost.
     public int getCost(){
         return 80;
     }
 
     @MethodInfo(author = "Mihir", revision = 3)
+    // Return desc.
     public String getDesc(){
         return "Plain Milk";
     }
@@ -84,6 +86,7 @@ public class CoffeeMain {
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args) throws NoSuchMethodException {
 
         showInfo(PlainCoffee.class.getDeclaredMethod("getDesc"));

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for abstract factory pattern shape.
+Problem: Show how the abstract factory pattern works with a small example.
 */
 
 package Java_DesignPatterns.AbstractFactory;
@@ -66,6 +66,7 @@ class RectangleFactory implements ShapeFactory {
 }
 
 public class AbstractFactoryPatternShape {
+    // Run the example and print its result.
     public static void main(String[] args) {
         ShapeFactory circleFactory = new CircleFactory();
 

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for main2.
+Problem: Show how the abstract factory pattern works with a small example.
 */
 
 package Java_DesignPatterns.AbstractFactory;
@@ -85,6 +85,7 @@ class AsusManufacturer extends Company{
 
 
 public class Main2 {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         MsiManufacturer msi = new MsiManufacturer();

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for create annotations.
+Problem: Demonstrate create annotations with a small Java program.
 */
 
 package Java_AnnotationsAndThirdPartyLibrary;
@@ -29,6 +29,7 @@ public class CreateAnnotations {
         System.out.println("Hello from an annotated method!");
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         CreateAnnotations example = new CreateAnnotations();
         example.sayHello();

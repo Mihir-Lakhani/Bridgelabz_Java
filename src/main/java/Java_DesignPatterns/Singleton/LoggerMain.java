@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for logger main.
+Problem: Show how the singleton pattern works with a small example.
 */
 
 package Java_DesignPatterns.Singleton;
@@ -15,6 +15,7 @@ class Logger{
 
     }
 
+    // Return instance.
     static Logger getInstance(){
         if (instance == null){
             instance = new Logger();
@@ -26,12 +27,14 @@ class Logger{
         Logger.message = message;
     }
 
+    // Return message.
     public static String getMessage() {
         return message;
     }
 }
 
 public class LoggerMain {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Logger newLog = Logger.getInstance();

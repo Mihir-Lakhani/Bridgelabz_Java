@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for car bike main.
+Problem: Show how the abstract factory pattern works with a small example.
 */
 
 package Java_DesignPatterns.AbstractFactory;
@@ -68,7 +68,9 @@ class SportVehicleFactory extends VehicleFactory {
 }
 
 public class CarBikeMain {
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("1. Standard vehicles");

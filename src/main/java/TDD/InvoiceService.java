@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for invoice service.
+Problem: Demonstrate invoice service with a small Java program.
 */
 
 package TDD;
@@ -13,6 +13,7 @@ public class InvoiceService {
         this.invoiceGenerator = new CabInvoiceGenerator();
     }
 
+    // Return invoice.
     public Invoice getInvoice(String userId) {
         Ride[] rides = rideRepository.getRides(userId).toArray(new Ride[0]);
         return invoiceGenerator.calculateFare(rides);

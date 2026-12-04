@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for factory method pattern shape.
+Problem: Show how the factory design pattern works with a small example.
 */
 
 package Java_DesignPatterns.FactoryDesign.FactoryMethodPattern;
@@ -27,6 +27,7 @@ class Rectangle implements Shape {
 }
 
 abstract class ShapeFactory{
+    // Return shape.
     public abstract Shape getShape();
 }
 
@@ -45,6 +46,7 @@ class RectangleShapeFactory extends ShapeFactory{
 }
 
 public class FactoryMethodPatternShape {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         ShapeFactory circleFactory = new CircleShapeFactory();

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for main.
+Problem: Show how the builder pattern pattern works with a small example.
 */
 
 package Java_DesignPatterns.BuilderPattern;
@@ -60,6 +60,7 @@ class Burger{
 }
 
 public class Main {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Burger burger = new Burger.Builder("Veg")

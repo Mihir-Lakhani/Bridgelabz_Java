@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for observer pattern main.
+Problem: Show how the observer pattern pattern works with a small example.
 */
 
 package Java_DesignPatterns.ObserverPattern;
@@ -25,6 +25,7 @@ class NewsAgency implements Subject {
         observers.add(observer);
     }
 
+    // Update news.
     public void setNews(String news) {
         this.news = news;
         notifyObservers();
@@ -32,6 +33,7 @@ class NewsAgency implements Subject {
 
     @Override
     public void notifyObservers() {
+        // Visit each observer in observers.
         for (Observer observer : observers) {
             observer.update(news);
         }
@@ -52,6 +54,7 @@ class NewsReader implements Observer {
 }
 
 public class ObserverPatternMain {
+    // Run the example and print its result.
     public static void main(String[] args) {
         NewsAgency agency = new NewsAgency();
         agency.registerObserver(new NewsReader("Mihir"));

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for producer consumer with shared resources.
+Problem: Demonstrate producer consumer with shared resources with a small Java program.
 */
 
 package Java_Multithreading;
@@ -11,6 +11,7 @@ class ProducerConsumer{
     int count = -1;
 
     synchronized public void input() throws InterruptedException {
+        // Repeat until the stopping condition is reached.
         while (count == buffer.length-1){
             System.out.println("Inside input loop");
             wait();
@@ -38,14 +39,18 @@ class ProducerConsumer{
 
 
 public class ProducerConsumerWithSharedResources {
+    // Run the example and print its result.
     public static void main(String[] args) throws InterruptedException {
 
         ProducerConsumer pc = new ProducerConsumer();
 
         Thread producer = new Thread(() -> {
+            // Try each value in the chosen range.
             for(int i = 0; i < 500; i++){
+                // Run this work while handling possible errors.
                 try {
                     pc.input();
+                // Handle the error and show what went wrong.
                 } catch (InterruptedException e) {
                     throw new RuntimeException(e);
                 }
@@ -68,6 +73,7 @@ public class ProducerConsumerWithSharedResources {
         producer.join();
         consumer.join();
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
     }

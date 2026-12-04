@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for cab invoice generator.
+Problem: Demonstrate cab invoice generator with a small Java program.
 */
 
 package TDD;
@@ -13,6 +13,7 @@ public class CabInvoiceGenerator {
     private static final double PREMIUM_COST_PER_MINUTE = 2;
     private static final double PREMIUM_MINIMUM_FARE = 20;
 
+    // Calculate fare.
     public double calculateFare(double distance, int time) {
         double fare = distance * NORMAL_COST_PER_KILOMETER + time * NORMAL_COST_PER_MINUTE;
         return Math.max(fare, NORMAL_MINIMUM_FARE);
@@ -29,6 +30,7 @@ public class CabInvoiceGenerator {
 
     public Invoice calculateFare(Ride[] rides) {
         double totalFare = 0;
+        // Visit each ride in rides.
         for (Ride ride : rides) {
             totalFare += calculateFare(ride);
         }

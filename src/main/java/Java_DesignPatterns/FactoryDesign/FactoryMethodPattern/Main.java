@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for main.
+Problem: Show how the factory design pattern works with a small example.
 */
 
 package Java_DesignPatterns.FactoryDesign.FactoryMethodPattern;
@@ -61,6 +61,7 @@ class ChickenBurgerRestro extends Restaurant{
 }
 
 public class Main{
+    // Run the example and print its result.
     public static void main(String[] args){
 
         VegBurgerRestro vegBurgerRestro = new VegBurgerRestro();

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for single threaded counter.
+Problem: Demonstrate single threaded counter with a small Java program.
 */
 
 package Java_Multithreading;
@@ -17,15 +17,18 @@ class Counter{
 }
 
 public class SingleThreadedCounter {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
 
         Counter counter = new Counter();
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         counter.limit = 10000;
 
 
         Thread t1 = new Thread(() -> {
+            // Try each value in the chosen range.
             for(int i = 1; i<=counter.limit; i++){
                 counter.increment();
             }
@@ -38,6 +41,7 @@ public class SingleThreadedCounter {
         });
         t1.start();
         t2.start();
+        // Run this work while handling possible errors.
         try {
         t1.join();
         t2.join();

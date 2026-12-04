@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for ride.
+Problem: Demonstrate ride with a small Java program.
 */
 
 package TDD;
@@ -20,10 +20,12 @@ public class Ride {
         this.premium = premium;
     }
 
+    // Return distance.
     public double getDistance() {
         return distance;
     }
 
+    // Return time.
     public int getTime() {
         return time;
     }

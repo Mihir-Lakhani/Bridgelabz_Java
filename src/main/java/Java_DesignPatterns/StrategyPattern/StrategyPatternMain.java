@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for strategy pattern main.
+Problem: Show how the strategy pattern pattern works with a small example.
 */
 
 package Java_DesignPatterns.StrategyPattern;
@@ -34,6 +34,7 @@ class UPIPayment implements PaymentStrategy {
 class PaymentContext {
     private PaymentStrategy paymentStrategy;
 
+    // Update payment strategy.
     public void setPaymentStrategy(PaymentStrategy paymentStrategy) {
         this.paymentStrategy = paymentStrategy;
     }
@@ -48,7 +49,9 @@ class PaymentContext {
 }
 
 public class StrategyPatternMain {
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner scanner = new Scanner(System.in);
         PaymentContext paymentContext = new PaymentContext();
 

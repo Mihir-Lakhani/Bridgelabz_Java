@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for single factory pattern restaurant.
+Problem: Show how the factory design pattern works with a small example.
 */
 
 package Java_DesignPatterns.FactoryDesign.SingleFactoryPattern;
@@ -28,6 +28,7 @@ class ChickenBurger implements Burger {
 
 class BurgerFactory{
 
+    // Return burger.
     public static Burger getBurger(String type){
         if (type.equalsIgnoreCase("veggies")){
             return new VeggiesBurger();
@@ -40,6 +41,7 @@ class BurgerFactory{
 
 
 public class SingleFactoryPatternRestaurant {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Burger vegburger = BurgerFactory.getBurger("veggies");

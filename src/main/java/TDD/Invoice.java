@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for invoice.
+Problem: Demonstrate invoice with a small Java program.
 */
 
 package TDD;
@@ -15,14 +15,17 @@ public class Invoice {
         this.averageFarePerRide = averageFarePerRide;
     }
 
+    // Return total rides.
     public int getTotalRides() {
         return totalRides;
     }
 
+    // Return total fare.
     public double getTotalFare() {
         return totalFare;
     }
 
+    // Return average fare per ride.
     public double getAverageFarePerRide() {
         return averageFarePerRide;
     }

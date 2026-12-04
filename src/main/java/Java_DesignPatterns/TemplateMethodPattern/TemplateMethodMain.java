@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for template method main.
+Problem: Show how the template method pattern pattern works with a small example.
 */
 
 package Java_DesignPatterns.TemplateMethodPattern;
@@ -47,6 +47,7 @@ class StorePickupOrder extends OrderProcess {
 }
 
 public class TemplateMethodMain {
+    // Run the example and print its result.
     public static void main(String[] args) {
         OrderProcess homeOrder = new HomeDeliveryOrder();
         homeOrder.processOrder();

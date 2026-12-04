@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for cab invoice generator test.
+Problem: Demonstrate cab invoice generator test with a small Java program.
 */
 
 package TDD;
