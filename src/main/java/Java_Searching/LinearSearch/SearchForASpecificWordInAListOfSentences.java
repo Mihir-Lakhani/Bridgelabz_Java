@@ -17,8 +17,10 @@ import java.util.ArrayList;
 
 public class SearchForASpecificWordInAListOfSentences {
 
+    // Find the word.
     private static int findTheWord(String[] arr, String word){
 
+        // Go through the items one at a time.
         for(int i = 0; i < arr.length; i++){
             if (arr[i].contains(word)){
                 return i;
@@ -27,11 +29,14 @@ public class SearchForASpecificWordInAListOfSentences {
         return -1;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         String[] arr = new String[5];
 
+        // Try each value in the chosen range.
         for (int i = 0; i < 5; i++){
             System.out.printf("Enter the Line %d:\n", i+1);
             arr[i] = sc.nextLine().toLowerCase();

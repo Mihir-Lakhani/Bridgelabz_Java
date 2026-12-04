@@ -20,6 +20,7 @@ public class QueueUsingStack {
     void ifTransferNeeded(){
 
         if(output.isEmpty()){
+            // Repeat until the stopping condition is reached.
             while(!input.isEmpty()){
                 output.push(input.pop());
             }
@@ -54,6 +55,7 @@ public class QueueUsingStack {
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
 

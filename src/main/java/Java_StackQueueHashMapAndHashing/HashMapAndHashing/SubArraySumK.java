@@ -14,12 +14,14 @@ import java.util.HashMap;
 
 public class SubArraySumK {
 
+    // Find sub arrays.
     static int findSubArrays(int[] arr, int k){
 
         HashMap<Integer, Integer> presumHash = new HashMap<>();
         int result=0;
         presumHash.put(0, 1);
         int presum = 0;
+        // Go through the items one at a time.
         for(int i = 0; i < arr.length; i++){
             presum += arr[i];
 
@@ -35,6 +37,7 @@ public class SubArraySumK {
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         int[] arr = {1, -1, 2};

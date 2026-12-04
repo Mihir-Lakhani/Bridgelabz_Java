@@ -10,6 +10,7 @@ import java.util.*;
 
 public class SlidingWindow {
 
+    // Find maximums.
     static int[] findMaximums(int[] arr, int k){
         if (arr == null || k < 1 || k > arr.length) {
             throw new IllegalArgumentException("Invalid array or window size");
@@ -19,8 +20,10 @@ public class SlidingWindow {
 
         int[] ans = new int[arr.length - k + 1];
 
+        // Go through the items one at a time.
         for (int i=0; i<arr.length; i++){
 
+            // Repeat until the stopping condition is reached.
             while(!deque.isEmpty() && deque.peekFirst() < i-k+1){
                 deque.pollFirst();
             }
@@ -41,6 +44,7 @@ public class SlidingWindow {
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         int[] arr = {3,1,2,0,5};

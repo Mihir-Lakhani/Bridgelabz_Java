@@ -29,10 +29,12 @@ public class MovieManagementSystem {
             this.rating = rating;
         }
 
+        // Return rating.
         public int getRating() {
             return rating;
         }
 
+        // Update rating.
         public void setRating(int rating) {
             this.rating = rating;
         }
@@ -95,6 +97,7 @@ public class MovieManagementSystem {
             return;
         }
 
+        // Handle zero separately.
         if (index == 0) {
             addBeginning(title, director, releaseYear, rating);
             return;
@@ -103,6 +106,7 @@ public class MovieManagementSystem {
         // Find the node immediately before the insertion position.
         Movie current = head;
 
+        // Try each value in the chosen range.
         for (int i = 0; i < index - 1 && current != null; i++) {
             current = current.next;
         }
@@ -134,6 +138,7 @@ public class MovieManagementSystem {
 
         Movie current = head;
 
+        // Repeat until the stopping condition is reached.
         while (current != null && !current.title.equals(title)) {
             current = current.next;
         }
@@ -167,6 +172,7 @@ public class MovieManagementSystem {
         Movie current = head;
 
         while (current != null) {
+            // Compare the text values.
             if (current.title.equals(title)) {
                 current.setRating(rating);
                 System.out.println(
@@ -245,6 +251,7 @@ public class MovieManagementSystem {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         MovieManagementSystem movies = new MovieManagementSystem();
 

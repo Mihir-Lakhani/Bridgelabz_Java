@@ -17,6 +17,7 @@ public class TwoSumProblem {
 
         ArrayList<ArrayList<Integer>> indices = new ArrayList<>(); //[ [ ], [ ] ]
 
+        // Go through the items one at a time.
         for (int i = 0; i < arr.length; i++){
             int partner = k - arr[i];
 
@@ -43,6 +44,7 @@ public class TwoSumProblem {
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         int[] arr = {1, 3, 2, 2, 3, 4, 2, 4, 5};

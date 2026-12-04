@@ -36,6 +36,7 @@ public class PeakElementInAnArray {
         int low = 1;
         int high = n-2;
 
+        // Repeat until the stopping condition is reached.
         while(low <= high){
             int mid = low + (high - low)/2;
 
@@ -51,6 +52,7 @@ public class PeakElementInAnArray {
 
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         int[] arr = {1, 3, 2, 5, 4};
 

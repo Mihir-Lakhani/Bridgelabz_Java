@@ -19,6 +19,7 @@ import java.io.FileReader;
 import java.io.IOException;
 
 public class ReadAFileLineByLineUsingFileReader {
+    // Run the example and print its result.
     public static void main(String[] args) throws IOException {
 
         String filePath = "src/main/java/Java_BufferedReaderFileReaderInputStreamReader/BFRDExampleFile.txt";
@@ -27,6 +28,7 @@ public class ReadAFileLineByLineUsingFileReader {
 
         String line;
 
+        // Repeat until the stopping condition is reached.
         while((line = br.readLine()) != null){
             System.out.println(line);
         }

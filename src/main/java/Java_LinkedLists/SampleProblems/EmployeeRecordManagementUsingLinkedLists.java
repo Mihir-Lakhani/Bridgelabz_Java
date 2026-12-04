@@ -47,6 +47,7 @@ public class EmployeeRecordManagementUsingLinkedLists {
 
         EmployeeNode current = head;
 
+        // Repeat until the stopping condition is reached.
         while (current.next != null) {
             current = current.next;
         }
@@ -200,6 +201,7 @@ public class EmployeeRecordManagementUsingLinkedLists {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         EmployeeRecordManagementUsingLinkedLists list1 =
@@ -209,6 +211,7 @@ public class EmployeeRecordManagementUsingLinkedLists {
         list1.head =
                 new EmployeeNode("E046", "Mihir", "NWC", 1500000);
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         int choice;
@@ -228,6 +231,7 @@ public class EmployeeRecordManagementUsingLinkedLists {
             System.out.println("Enter your choice:");
             choice = sc.nextInt();
 
+            // Choose the matching operation for the input.
             switch (choice) {
 
                 case 1:

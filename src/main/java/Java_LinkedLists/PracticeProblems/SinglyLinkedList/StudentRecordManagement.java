@@ -30,6 +30,7 @@ public class StudentRecordManagement {
             this.grade = grade;
         }
 
+        // Return roll number.
         public String getRollNumber() {
             return rollNumber;
         }
@@ -45,12 +46,14 @@ public class StudentRecordManagement {
 
     private static Student head;
 
+    // Add beginning.
     static void addBeginning(String name, String rollNumber, int age, char grade){
         Student newStudent = new Student(name, rollNumber, age, grade);
         newStudent.next = head;
         head = newStudent;
     }
 
+    // Add end.
     static void addEnd(String name, String rollNumber, int age, char grade){
         Student newStudent = new Student(name, rollNumber, age, grade);
 
@@ -60,12 +63,14 @@ public class StudentRecordManagement {
         }
 
         Student current = head;
+        // Repeat until the stopping condition is reached.
         while(current.next!=null){
             current = current.next;
         }
         current.next = newStudent;
     }
 
+    // Add mid.
     static void addMid(String name, String rollNumber, int age, char grade, int index){
         Student newStudent = new Student(name, rollNumber, age, grade);
 
@@ -88,6 +93,7 @@ public class StudentRecordManagement {
             System.out.println("List is empty");
             return;
         }
+        // Compare the text values.
         if (head.getRollNumber().equals(rollNumber)) {
             head = head.next;
             System.out.printf("Deleted Student with roll number: %s%n", rollNumber);
@@ -127,6 +133,7 @@ public class StudentRecordManagement {
         System.out.printf("No Student found with roll number: %s%n", rollNumber);
     }
 
+    // Display all.
     static void displayAll() {
         if (head == null) {
             System.out.println("List is empty");
@@ -161,6 +168,7 @@ public class StudentRecordManagement {
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         // Add students at the beginning.

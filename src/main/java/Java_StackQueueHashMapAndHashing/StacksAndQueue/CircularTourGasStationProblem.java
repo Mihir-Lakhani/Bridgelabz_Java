@@ -23,6 +23,7 @@ public class CircularTourGasStationProblem {
 
         int total = 0;
 
+        // Go through the items one at a time.
         for (int i = 0; i < cost.length; i++) {
             total += (int) reserve[i] - cost[i];
         }
@@ -36,6 +37,7 @@ public class CircularTourGasStationProblem {
         int remain = 0;
         int index = 0;
 
+        // Repeat until the stopping condition is reached.
         while (tour.size() < cost.length) {
             tour.offer(index);
             remain += reserve[index] - cost[index];
@@ -52,6 +54,7 @@ public class CircularTourGasStationProblem {
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         int[] reserve = {2, 3, 4};
         int[] cost = {3, 4, 3};

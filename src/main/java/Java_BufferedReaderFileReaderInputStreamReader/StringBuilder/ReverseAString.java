@@ -12,6 +12,7 @@ import java.io.IOException;
 
 
 public class ReverseAString {
+    // Run the example and print its result.
     public static void main(String[] args) throws IOException {
 
         InputStreamReader isr = new InputStreamReader(System.in);
@@ -20,6 +21,7 @@ public class ReverseAString {
 
 
         int value;
+        // Repeat until the stopping condition is reached.
         while ((value = isr.read()) != -1 && value != '\n'){
             text.append((char)value);
             reversed.insert(0, (char) value);

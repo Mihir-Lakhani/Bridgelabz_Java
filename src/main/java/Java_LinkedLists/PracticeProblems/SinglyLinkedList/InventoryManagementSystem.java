@@ -38,9 +38,12 @@ public class InventoryManagementSystem {
 
     private static Item head;
 
+    // Find by id.
     private static Item findById(String itemId) {
         Item current = head;
+        // Repeat until the stopping condition is reached.
         while (current != null) {
+            // Compare the text values.
             if (current.itemId.equals(itemId)) {
                 return current;
             }
@@ -65,6 +68,7 @@ public class InventoryManagementSystem {
         return true;
     }
 
+    // Add beginning.
     static void addBeginning(String name, String itemId, int quantity, double price) {
         if (!validItem(name, itemId, quantity, price)) {
             return;
@@ -74,6 +78,7 @@ public class InventoryManagementSystem {
         head = newItem;
     }
 
+    // Add end.
     static void addEnd(String name, String itemId, int quantity, double price) {
         if (!validItem(name, itemId, quantity, price)) {
             return;
@@ -90,16 +95,19 @@ public class InventoryManagementSystem {
         current.next = newItem;
     }
 
+    // Add at position.
     static void addAtPosition(String name, String itemId, int quantity, double price, int position) {
         if (position < 0) {
             System.out.println("Invalid position");
             return;
         }
+        // Handle zero separately.
         if (position == 0) {
             addBeginning(name, itemId, quantity, price);
             return;
         }
         Item current = head;
+        // Try each value in the chosen range.
         for (int i = 0; i < position - 1 && current != null; i++) {
             current = current.next;
         }
@@ -175,6 +183,7 @@ public class InventoryManagementSystem {
         }
     }
 
+    // Calculate total value.
     static double calculateTotalValue() {
         double total = 0;
         Item current = head;
@@ -185,6 +194,7 @@ public class InventoryManagementSystem {
         return total;
     }
 
+    // Display all.
     static void displayAll() {
         if (head == null) {
             System.out.println("Inventory is empty");
@@ -197,10 +207,12 @@ public class InventoryManagementSystem {
         }
     }
 
+    // Sort by name.
     static void sortByName(boolean ascending) {
         head = mergeSort(head, false, ascending);
     }
 
+    // Sort by price.
     static void sortByPrice(boolean ascending) {
         head = mergeSort(head, true, ascending);
     }
@@ -247,6 +259,7 @@ public class InventoryManagementSystem {
         return dummy.next;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         addEnd("Rice", "I101", 10, 60);
         addBeginning("Milk", "I102", 6, 30);

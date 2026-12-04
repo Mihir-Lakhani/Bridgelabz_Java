@@ -8,6 +8,7 @@ package Java_Searching.BinarySearch;
 public class CountOccurrences {
     static int first(int[] values, int target) {
         int low = 0, high = values.length - 1, answer = -1;
+        // Repeat until the stopping condition is reached.
         while (low <= high) {
             int mid = (low + high) / 2;
             if (values[mid] >= target) { high = mid - 1; } else { low = mid + 1; }
@@ -24,6 +25,7 @@ public class CountOccurrences {
         }
         return answer;
     }
+    // Run the example and print its result.
     public static void main(String[] args) {
         int[] values = {1, 2, 2, 2, 3};
         // The first and last positions give the count.

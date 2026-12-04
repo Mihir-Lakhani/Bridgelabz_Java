@@ -21,6 +21,7 @@ import java.io.IOException;
 
 
 public class CountTheOccurrenceOfAWordInAFileUsingFileReader {
+    // Run the example and print its result.
     public static void main(String[] args) throws IOException{
 
         String filePath = "src/main/java/Java_BufferedReaderFileReaderInputStreamReader/BFRDExampleFile.txt";
@@ -30,17 +31,20 @@ public class CountTheOccurrenceOfAWordInAFileUsingFileReader {
         String line;
         int count = 0;
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the taget word");
         String target = sc.next();
         sc.nextLine();
 
+        // Repeat until the stopping condition is reached.
         while((line = br.readLine()) != null){
             String[] words = line.split(" ");
             System.out.println(line);
             System.out.println("No of Words: " +words.length);
 
 
+            // Visit each word in words.
             for (String word : words){
                 if(word.equalsIgnoreCase(target)){ count++; }
             }

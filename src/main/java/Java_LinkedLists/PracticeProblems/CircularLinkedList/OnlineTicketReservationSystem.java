@@ -46,10 +46,12 @@ public class OnlineTicketReservationSystem {
     private Ticket head;
     private Ticket tail;
 
+    // Find by id.
     private Ticket findById(String ticketId) {
         if (head == null) return null;
         Ticket current = head;
         do {
+            // Compare the text values.
             if (current.ticketId.equals(ticketId)) return current;
             current = current.next;
         } while (current != head);
@@ -165,6 +167,7 @@ public class OnlineTicketReservationSystem {
         return count;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         OnlineTicketReservationSystem reservations = new OnlineTicketReservationSystem();
         reservations.addEnd("TK101", "Mihir", "Inception", "A1", "2026-10-08 15:00");

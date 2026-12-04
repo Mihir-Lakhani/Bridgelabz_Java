@@ -19,6 +19,7 @@ public class MergeSortBookPrices {
 
         int i = 0, j = 0, k = 0;
 
+        // Repeat until the stopping condition is reached.
         while (i < left.length && j < right.length) {
             if (left[i] <= right[j]) {
                 arr[k++] = left[i++];
@@ -31,6 +32,7 @@ public class MergeSortBookPrices {
         while (j < right.length) arr[k++] = right[j++];
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         int[] arr = {5, 2, 8, 1, 3};
 

@@ -14,11 +14,13 @@ package Java_Searching.BinarySearch;
 
 public class FirstAndLastOccurence {
 
+    // Find first occurrence.
     static int findFirstOccurrence(int[] arr, int target) {
         int low = 0;
         int high = arr.length - 1;
         int answer = -1;
 
+        // Repeat until the stopping condition is reached.
         while (low <= high) {
             int mid = low + (high - low) / 2;
 
@@ -35,6 +37,7 @@ public class FirstAndLastOccurence {
         return answer;
     }
 
+    // Find last occurrence.
     static int findLastOccurrence(int[] arr, int target) {
         int low = 0;
         int high = arr.length - 1;
@@ -57,6 +60,7 @@ public class FirstAndLastOccurence {
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         int[] arr = {1, 2, 2, 2, 3, 4, 5};
         int target = 2;

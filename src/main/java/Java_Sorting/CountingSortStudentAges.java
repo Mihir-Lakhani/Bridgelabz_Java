@@ -8,6 +8,7 @@ import java.util.Arrays;
 
 public class CountingSortStudentAges {
 
+    // Count ing sort.
     static void countingSort(int[] ages) {
         int minAge = 10;
         int maxAge = 18;
@@ -40,6 +41,7 @@ public class CountingSortStudentAges {
         System.arraycopy(output, 0, ages, 0, ages.length);
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         int[] ages = {15, 10, 18, 12, 15, 11, 10, 17};
 

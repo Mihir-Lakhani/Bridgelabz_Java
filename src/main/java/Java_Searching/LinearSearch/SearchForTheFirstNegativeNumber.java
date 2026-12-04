@@ -13,7 +13,9 @@ package Java_Searching.LinearSearch;
 
 public class SearchForTheFirstNegativeNumber {
 
+    // Find first negative.
     static int findFirstNegative(int[] arr) {
+        // Go through the items one at a time.
         for (int i = 0; i < arr.length; i++) {
             if (arr[i] < 0) {
                 return i;
@@ -22,6 +24,7 @@ public class SearchForTheFirstNegativeNumber {
         return -1;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         int[] arr = {4, 0, 7, -3, -8, 2};
         System.out.println("First negative number index: " + findFirstNegative(arr));

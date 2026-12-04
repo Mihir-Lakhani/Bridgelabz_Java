@@ -45,9 +45,12 @@ public class SocialMediaFriendConnections {
 
     private static User head;
 
+    // Find user.
     private static User findUser(String userId) {
         User current = head;
+        // Repeat until the stopping condition is reached.
         while (current != null) {
+            // Compare the text values.
             if (current.userId.equals(userId)) {
                 return current;
             }
@@ -56,6 +59,7 @@ public class SocialMediaFriendConnections {
         return null;
     }
 
+    // Add user.
     static void addUser(String userId, String name, int age) {
         if (userId == null || userId.isBlank() || name == null || name.isBlank() || age < 0) {
             System.out.println("Enter a non-empty ID and name, and a non-negative age");
@@ -88,12 +92,14 @@ public class SocialMediaFriendConnections {
         return false;
     }
 
+    // Add friend id.
     private static void addFriendId(User user, String friendId) {
         Friend newFriend = new Friend(friendId);
         newFriend.next = user.friends;
         user.friends = newFriend;
     }
 
+    // Add connection.
     static void addConnection(String firstId, String secondId) {
         User first = findUser(firstId);
         User second = findUser(secondId);
@@ -116,6 +122,7 @@ public class SocialMediaFriendConnections {
         System.out.println("Connected " + first.name + " and " + second.name);
     }
 
+    // Remove friend id.
     private static void removeFriendId(User user, String friendId) {
         if (user.friends == null) {
             return;
@@ -133,6 +140,7 @@ public class SocialMediaFriendConnections {
         }
     }
 
+    // Remove connection.
     static void removeConnection(String firstId, String secondId) {
         User first = findUser(firstId);
         User second = findUser(secondId);
@@ -149,6 +157,7 @@ public class SocialMediaFriendConnections {
         System.out.println("Removed connection between " + first.name + " and " + second.name);
     }
 
+    // Display mutual friends.
     static void displayMutualFriends(String firstId, String secondId) {
         User first = findUser(firstId);
         User second = findUser(secondId);
@@ -171,6 +180,7 @@ public class SocialMediaFriendConnections {
         }
     }
 
+    // Display friends.
     static void displayFriends(String userId) {
         User user = findUser(userId);
         if (user == null) {
@@ -213,6 +223,7 @@ public class SocialMediaFriendConnections {
         }
     }
 
+    // Count friends.
     private static int countFriends(User user) {
         int count = 0;
         Friend current = user.friends;
@@ -223,6 +234,7 @@ public class SocialMediaFriendConnections {
         return count;
     }
 
+    // Display friend counts.
     static void displayFriendCounts() {
         if (head == null) {
             System.out.println("User list is empty");
@@ -236,6 +248,7 @@ public class SocialMediaFriendConnections {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         addUser("U101", "Mihir", 21);
         addUser("U102", "Shrey", 20);

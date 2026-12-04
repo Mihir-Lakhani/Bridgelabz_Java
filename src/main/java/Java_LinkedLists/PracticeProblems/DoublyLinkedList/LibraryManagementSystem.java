@@ -48,9 +48,12 @@ public class LibraryManagementSystem {
     private Book head;
     private Book tail;
 
+    // Find by id.
     private Book findById(String bookId) {
         Book current = head;
+        // Repeat until the stopping condition is reached.
         while (current != null) {
+            // Compare the text values.
             if (current.bookId.equals(bookId)) {
                 return current;
             }
@@ -111,12 +114,14 @@ public class LibraryManagementSystem {
             System.out.println("Invalid index");
             return;
         }
+        // Handle zero separately.
         if (index == 0) {
             addBeginning(title, author, genre, bookId, available);
             return;
         }
 
         Book current = head;
+        // Try each value in the chosen range.
         for (int i = 0; i < index - 1 && current != null; i++) {
             current = current.next;
         }
@@ -240,6 +245,7 @@ public class LibraryManagementSystem {
         return count;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         LibraryManagementSystem library = new LibraryManagementSystem();
 

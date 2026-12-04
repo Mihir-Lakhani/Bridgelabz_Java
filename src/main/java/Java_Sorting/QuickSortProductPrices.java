@@ -23,6 +23,7 @@ public class QuickSortProductPrices {
         double pivot = prices[high];
         int i = low - 1;
 
+        // Try each value in the chosen range.
         for (int j = low; j < high; j++) {
             if (prices[j] <= pivot) {
                 i++;
@@ -40,6 +41,7 @@ public class QuickSortProductPrices {
         prices[j] = temp;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         double[] prices = {999.99, 249.50, 1499.00, 99.99, 599.00};
 

@@ -40,10 +40,12 @@ public class TaskScheduler {
     private Task currentTask;
     private int size;
 
+    // Find by id.
     private Task findById(String taskId) {
         if (head == null) return null;
         Task current = head;
         do {
+            // Compare the text values.
             if (current.taskId.equals(taskId)) return current;
             current = current.next;
         } while (current != head);
@@ -97,6 +99,7 @@ public class TaskScheduler {
             System.out.println("Invalid index");
             return;
         }
+        // Handle zero separately.
         if (index == 0) {
             addBeginning(taskId, name, priority, dueDate);
             return;
@@ -107,6 +110,7 @@ public class TaskScheduler {
         }
         if (!validTask(taskId, name, dueDate)) return;
         Task current = head;
+        // Try each value in the chosen range.
         for (int i = 0; i < index - 1; i++) current = current.next;
         Task newTask = new Task(taskId, name, priority, dueDate);
         newTask.next = current.next;
@@ -189,6 +193,7 @@ public class TaskScheduler {
         if (!found) System.out.println("No tasks found with priority: " + priority);
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         TaskScheduler scheduler = new TaskScheduler();
         scheduler.addEnd("T101", "Revise linked lists", 1, "2026-10-09");

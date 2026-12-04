@@ -12,6 +12,7 @@ import java.util.ArrayList;
 public class SelectionSortExamScores {
 
     static void selectionSort(int[] arr){
+        // Go through the items one at a time.
         for(int i = 0; i < arr.length-1; i++){
 
             int min = i;
@@ -31,6 +32,7 @@ public class SelectionSortExamScores {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
 

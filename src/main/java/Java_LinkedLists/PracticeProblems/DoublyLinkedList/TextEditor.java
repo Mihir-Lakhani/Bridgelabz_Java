@@ -23,6 +23,7 @@ public class TextEditor {
         }
     }
 
+    // Read input from the keyboard.
     Scanner sc = new Scanner(System.in);
 
     textState head;
@@ -82,6 +83,7 @@ public class TextEditor {
 
 
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         TextEditor editor = new TextEditor();
 

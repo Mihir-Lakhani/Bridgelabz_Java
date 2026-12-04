@@ -29,6 +29,7 @@ public class CustomHashMap {
 
         // Update the value if the key already exists.
         Node current = head;
+        // Repeat until the stopping condition is reached.
         while (current != null) {
             if (current.key == key) {
                 current.value = value;
@@ -111,11 +112,13 @@ public class CustomHashMap {
 
     ArrayList<Node> buckets = new ArrayList<>();
     CustomHashMap(){
+        // Try each value in the chosen range.
         for(int i = 0; i < 5; i++){
             buckets.add(null);
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
 

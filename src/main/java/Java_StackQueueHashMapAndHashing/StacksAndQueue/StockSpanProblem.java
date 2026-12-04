@@ -37,6 +37,7 @@ public class StockSpanProblem {
     }
 
     void invertPush(int val){
+        // Repeat until the stopping condition is reached.
         while(!spans.isEmpty()){
             temp.push(spans.pop());
         }
@@ -47,6 +48,7 @@ public class StockSpanProblem {
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         StockSpanProblem stack = new StockSpanProblem();
@@ -61,6 +63,7 @@ public class StockSpanProblem {
 
         System.out.println(stack.prices);
         int size = stack.prices.size();
+        // Try each value in the chosen range.
         for(int i = 0; i< size; i++){
             stack.FindTheSpan();
             stack.prices.pop();
@@ -77,10 +80,12 @@ import java.util.Stack;
 
 public class StockSpanProblem {
 
+    // Find spans.
     static int[] findSpans(int[] prices) {
         int[] spans = new int[prices.length];
         Stack<Integer> indices = new Stack<>();
 
+        // Go through the items one at a time.
         for (int i = 0; i < prices.length; i++) {
 
             // Remove previous days whose prices cannot stop today's span.

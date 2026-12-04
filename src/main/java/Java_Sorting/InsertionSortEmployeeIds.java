@@ -9,10 +9,12 @@ import java.util.Arrays;
 public class InsertionSortEmployeeIds {
 
     static void insertionSort(int[] ids) {
+        // Go through the items one at a time.
         for (int i = 1; i < ids.length; i++) {
             int currentId = ids[i];
             int j = i - 1;
 
+            // Repeat until the stopping condition is reached.
             while (j >= 0 && ids[j] > currentId) {
                 ids[j + 1] = ids[j];
                 j--;
@@ -22,6 +24,7 @@ public class InsertionSortEmployeeIds {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         int[] ids = {105, 102, 108, 101, 104};
 

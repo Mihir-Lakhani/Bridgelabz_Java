@@ -20,17 +20,21 @@ import java.util.ArrayList;
 
 public class ChallengeProblem {
 
+    // Find the missing number.
     public static int findTheMissingNumber(int[] arr) {
         int n = arr.length;
         int[] marking = new int[n + 1];
 
+        // Visit each num in arr.
         for (int num : arr) {
             if (num >= 1 && num <= n) {
                 marking[num] = 1;
             }
         }
 
+        // Try each value in the chosen range.
         for (int i = 1; i <= n; i++) {
+            // Handle zero separately.
             if (marking[i] == 0) {
                 return i;
             }
@@ -39,10 +43,12 @@ public class ChallengeProblem {
         return n + 1;
     }
 
+    // Find target index.
     public static int findTargetIndex(int[] arr, int target) {
         int low = 0;
         int high = arr.length - 1;
 
+        // Repeat until the stopping condition is reached.
         while (low <= high) {
             int mid = low + (high - low) / 2;
 
@@ -58,6 +64,7 @@ public class ChallengeProblem {
         return -1;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         int[] arr = {4,5,7,-1,3};

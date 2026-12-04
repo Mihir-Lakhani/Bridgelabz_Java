@@ -11,12 +11,14 @@ import java.util.Scanner;
 
 public class PairForGivenSum {
 
+    // Find pairs.
     static int findPairs(int[] arr, int sum){
 
         int result = 0;
 
         HashMap<Integer, Integer> values = new HashMap<>();
 
+        // Go through the items one at a time.
         for (int i = 0; i < arr.length; i++){
 
             result += values.getOrDefault(sum - arr[i], 0);
@@ -27,6 +29,7 @@ public class PairForGivenSum {
         return result;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         int[] arr = {1, 3, 3, 4, 5};
         int target = 6;

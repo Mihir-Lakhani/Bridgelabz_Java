@@ -51,6 +51,7 @@ public class RoundRobinScheduling {
         if (head != null) {
             Process current = head;
             do {
+                // Compare the text values.
                 if (current.processId.equals(processId)) {
                     System.out.println("Process ID already exists: " + processId);
                     return;
@@ -133,10 +134,12 @@ public class RoundRobinScheduling {
         Process current = head;
         Process previous = tail;
 
+        // Repeat until the stopping condition is reached.
         while (head != null) {
             System.out.println("\n=== Round " + round + " ===");
             // Each process present at the start of this round gets one turn.
             int turnsThisRound = size;
+            // Try each value in the chosen range.
             for (int i = 0; i < turnsThisRound; i++) {
                 Process nextProcess = current.next;
                 int executionTime = Math.min(timeQuantum, current.remainingTime);
@@ -146,6 +149,7 @@ public class RoundRobinScheduling {
                 System.out.printf("%s executes from %d to %d; remaining: %d%n",
                         current.processId, startTime, elapsedTime, current.remainingTime);
 
+                // Handle zero separately.
                 if (current.remainingTime == 0) {
                     long turnaroundTime = elapsedTime;
                     long waitingTime = turnaroundTime - current.burstTime;
@@ -172,14 +176,17 @@ public class RoundRobinScheduling {
         System.out.printf("Average turnaround time: %.2f%n", averageTurnaroundTime);
     }
 
+    // Return average waiting time.
     public double getAverageWaitingTime() {
         return averageWaitingTime;
     }
 
+    // Return average turnaround time.
     public double getAverageTurnaroundTime() {
         return averageTurnaroundTime;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         RoundRobinScheduling scheduler = new RoundRobinScheduling();
         scheduler.addEnd("P101", 5, 1);
