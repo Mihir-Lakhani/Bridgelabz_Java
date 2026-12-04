@@ -2,7 +2,384 @@
 
 [Back to the main README](../README.md)
 
-### Day 37 - Date: 31 Oct 2026
+### 04 Dec 2026
+
+**What I have done**
+- Read about Python dataclasses and tried HTTP requests and JSON responses.
+
+**What I will do**
+- Practise API calls and a small FastAPI example.
+
+**Issues faced**
+- I had to check how to read values from JSON.
+
+---
+
+### 03 Dec 2026
+
+**What I have done**
+- Studied Python classes, objects and exception handling.
+
+**What I will do**
+- Try dataclasses and API requests in Python.
+
+**Issues faced**
+- None
+
+---
+
+### 02 Dec 2026
+
+**What I have done**
+- Practised Python functions and modules.
+
+**What I will do**
+- Study Python classes and exception handling.
+
+**Issues faced**
+- I needed practice with function arguments.
+
+---
+
+### 01 Dec 2026
+
+**What I have done**
+- Solved Python problems using collections and simple comprehensions.
+
+**What I will do**
+- Practise functions and modules.
+
+**Issues faced**
+- None
+
+---
+
+### 30 Nov 2026
+
+**What I have done**
+- Practised Python lists, tuples, dictionaries and sets.
+
+**What I will do**
+- Try comprehensions and functions.
+
+**Issues faced**
+- I mixed up list and tuple operations.
+
+---
+
+### 28 Nov 2026
+
+**What I have done**
+- Revised the Fundoo frontend and started Python syntax and lists.
+
+**What I will do**
+- Practise tuples, dictionaries and sets.
+
+**Issues faced**
+- Python syntax felt different from Java.
+
+---
+
+### 27 Nov 2026
+
+**What I have done**
+- Worked on the Fundoo Notes frontend and connected React screens to backend APIs.
+
+**What I will do**
+- Continue the frontend and start Python basics.
+
+**Issues faced**
+- I had to check the data passed between components.
+
+---
+
+### 26 Nov 2026
+
+**What I have done**
+- Studied React Table, React Grid and jQuery Grid basics.
+
+**What I will do**
+- Practise React in the Fundoo Notes frontend.
+
+**Issues faced**
+- None
+
+---
+
+### 25 Nov 2026
+
+**What I have done**
+- Used conditional rendering and Bootstrap in React. Read about higher-order components.
+
+**What I will do**
+- Look at React Table and grid examples.
+
+**Issues faced**
+- Higher-order components took a second example to understand.
+
+---
+
+### 24 Nov 2026
+
+**What I have done**
+- Practised props, state and component updates. Read about the Virtual DOM.
+
+**What I will do**
+- Learn conditional rendering and Bootstrap.
+
+**Issues faced**
+- I had to revise when a component renders again.
+
+---
+
+### 23 Nov 2026
+
+**What I have done**
+- Started React and made small components using props.
+
+**What I will do**
+- Study state and the Virtual DOM.
+
+**Issues faced**
+- I sometimes forgot where props were coming from.
+
+---
+
+### 21 Nov 2026
+
+**What I have done**
+- Practised forEach, functions and JavaScript programming problems.
+
+**What I will do**
+- Start React components and props.
+
+**Issues faced**
+- Arrow function syntax still needs practice.
+
+---
+
+### 20 Nov 2026
+
+**What I have done**
+- Worked with JavaScript arrays, objects and arrow functions.
+
+**What I will do**
+- Practise forEach and more JavaScript problems.
+
+**Issues faced**
+- None
+
+---
+
+### 19 Nov 2026
+
+**What I have done**
+- Practised JavaScript basics and changing page elements through the DOM.
+
+**What I will do**
+- Revise arrays, objects and functions.
+
+**Issues faced**
+- I mixed up a few DOM selectors.
+
+---
+
+### 18 Nov 2026
+
+**What I have done**
+- Studied CSS Flexbox and media queries and made a simple page layout.
+
+**What I will do**
+- Practise the DOM and JavaScript basics.
+
+**Issues faced**
+- Getting the layout to fit smaller screens took time.
+
+---
+
+### 17 Nov 2026
+
+**What I have done**
+- Practised HTML page structure, forms and common elements.
+
+**What I will do**
+- Study CSS layouts and media queries.
+
+**Issues faced**
+- I forgot a few form attributes.
+
+---
+
+### 16 Nov 2026
+
+**What I have done**
+- Revised the backend project flow and started HTML basics.
+
+**What I will do**
+- Practise HTML forms and page structure.
+
+**Issues faced**
+- None
+
+---
+
+### 14 Nov 2026
+
+**What I have done**
+- Worked on the Hospital Management project using Spring Boot and JPA.
+
+**What I will do**
+- Revise backend topics and start HTML.
+
+**Issues faced**
+- I spent time fixing request validation.
+
+---
+
+### 13 Nov 2026
+
+**What I have done**
+- Revised JWT, role-based access and basic API security for the review.
+
+**What I will do**
+- Use these concepts in the Hospital Management project.
+
+**Issues faced**
+- None
+
+---
+
+### 12 Nov 2026
+
+**What I have done**
+- Studied AOP and revised JPA repository queries.
+
+**What I will do**
+- Revise JWT, roles and API security.
+
+**Issues faced**
+- I needed another example to understand advice.
+
+---
+
+### 11 Nov 2026
+
+**What I have done**
+- Studied DTO mapping, logging and the Spring Security filter chain.
+
+**What I will do**
+- Learn AOP and revise JPA.
+
+**Issues faced**
+- The order of filters was confusing.
+
+---
+
+### 10 Nov 2026
+
+**What I have done**
+- Worked with JPA entities and table relationships.
+
+**What I will do**
+- Study DTOs, logging and filters.
+
+**Issues faced**
+- I had to check which side owns the relation.
+
+---
+
+### 09 Nov 2026
+
+**What I have done**
+- Practised moving a request through controller, service and repository layers.
+
+**What I will do**
+- Revise JPA entities and relationships.
+
+**Issues faced**
+- None
+
+---
+
+### 07 Nov 2026
+
+**What I have done**
+- Revised bean scopes, dependency injection and Spring mapping methods.
+
+**What I will do**
+- Practise the controller, service and repository flow.
+
+**Issues faced**
+- I confused singleton and prototype scope once.
+
+---
+
+### 06 Nov 2026
+
+**What I have done**
+- Revised Spring Boot, JDBC and REST API concepts for the review.
+
+**What I will do**
+- Look again at bean scopes and Spring mapping methods.
+
+**Issues faced**
+- None
+
+---
+
+### 05 Nov 2026
+
+**What I have done**
+- Added basic validation and a global exception handler to the app.
+
+**What I will do**
+- Revise Spring Boot, JDBC and REST APIs.
+
+**Issues faced**
+- I was unsure which validation annotation to use.
+
+---
+
+### 04 Nov 2026
+
+**What I have done**
+- Connected Spring Boot with MySQL and tried JPA repository methods.
+
+**What I will do**
+- Add validation and exception handling.
+
+**Issues faced**
+- The database settings took some time.
+
+---
+
+### 03 Nov 2026
+
+**What I have done**
+- Practised REST request handling and made a simple DTO.
+
+**What I will do**
+- Connect the app to MySQL using JPA.
+
+**Issues faced**
+- I had to revise RequestBody and PathVariable.
+
+---
+
+### 02 Nov 2026
+
+**What I have done**
+- Started a Spring Boot app and tried simple CRUD endpoints.
+
+**What I will do**
+- Practise REST request methods and DTOs.
+
+**Issues faced**
+- I mixed up PUT and PATCH at first.
+
+---
+
+### 31 Oct 2026
 **What I have done**
 - Built a small UseCase Project on my own implementing Spring Core knowledge
 
@@ -14,7 +391,7 @@
 
 ================================================================
 
-### Day 36 - Date: 30 Oct 2026
+### 30 Oct 2026
 **What I have done**
 - IOC Container, Beans and its lifecycle
 - Beans Scope
@@ -27,7 +404,7 @@
 
 ================================================================
 
-### Day 35 - Date: 29 Oct 2026
+### 29 Oct 2026
 **What I have done**
 - Started Spring Boot
 - Studied about Maven
@@ -41,7 +418,7 @@
 
 ================================================================
 
-### Day 34 - Date: 28 Oct 2026
+### 28 Oct 2026
 **What I have done**
 - Extra SQL Commands
 
@@ -53,7 +430,7 @@
 
 ================================================================
 
-### Day 33 - Date: 27 Oct 2026
+### 27 Oct 2026
 **What I have done**
 - SQL Commands and ways to work on databases
 - Worked on a problem statement given in the GCR
@@ -66,7 +443,7 @@
 
 ================================================================
 
-### Day 32 - Date: 26 Oct 2026
+### 26 Oct 2026
 **What I have done**
 -  Set up MySql and learnt the basics of DBMS
 
@@ -78,7 +455,7 @@
 
 ================================================================
 
-### Day 31 - Date: 25 Oct 2026
+### 25 Oct 2026
 **What I have done**
 - Started Java Multithreading
 
@@ -90,7 +467,7 @@
 
 ================================================================
 
-### Day 30 - Date: 24 Oct 2026
+### 24 Oct 2026
 **What I have done**
 - Design Patterns and a few principles
 
@@ -103,7 +480,9 @@
 
 ================================================================
 
-### Day 29 - Date: 22 Oct 2026 (took leave due to headache)
+### 22 Oct 2026
+
+**Note:** Took leave due to headache.
 **What I have done**
 - Java File IO
 - Java Annotations
@@ -116,7 +495,7 @@
 
 ================================================================
 
-### Day 28 - Date: 21 Oct 2026
+### 21 Oct 2026
 **What I have done**
 - Questions on Exception Handling
 - Regex on more complex Strings
@@ -130,7 +509,7 @@
 
 ================================================================
 
-### Day 27 - Date: 19 Oct 2026
+### 19 Oct 2026
 **What I have done**
 - Exception Handling Questions
 - API Stream EXTRA Practice Questions
@@ -143,7 +522,7 @@
 
 ================================================================
 
-### Day 26 - Date: 17 Oct 2026
+### 17 Oct 2026
 **What I have done**
 - Gave the review 4 on Collections, Java 8 features, Generics
 - Started learning about Exception Handling
@@ -156,7 +535,7 @@
 
 ================================================================
 
-### Day 25 - Date: 16 Oct 2026
+### 16 Oct 2026
 **What I have done**
 - Complete java 8 features and enhancements and Streams
 
@@ -168,7 +547,7 @@
 
 ================================================================
 
-### Day 24 - Date: 15 Oct 2026
+### 15 Oct 2026
 **What I have done**
 - Implemented wildcard in questions
 - Completed theoretical concepts of Collections
@@ -180,7 +559,9 @@
 - Confused between the usage differences between type parameter(<T>) and wildcard(<?>)
 
 ================================================================
-### Day 23 - Date: 14 Oct 2026 (took day off due to fever - worked from home)
+### 14 Oct 2026
+
+**Note:** Took day off due to fever - worked from home.
 **What I have done**
 - Learnt theoretical concepts of generics, wildcards and their use.
 
@@ -192,7 +573,7 @@
 
 ================================================================
 
-### Day 22 - Date: 13 Oct 2026
+### 13 Oct 2026
 **What I have done**
 - Collections generics, wildcards and some other concepts
 
@@ -204,7 +585,7 @@
 
 ================================================================
 
-### Day 21 - Date: 12 Oct 2026
+### 12 Oct 2026
 **What I have done**
 - Revised all the topics of linear data structure.
 - Started learning about collection framework
@@ -217,7 +598,7 @@
 
 ================================================================
 
-### Day 20 - 10 Oct 2026
+### 10 Oct 2026
 **What I have done**
 - Completed HashMaps
 - Completed a few Sorting Problems
@@ -230,7 +611,7 @@
 
 ================================================================
 
-### Day 19 - 9 Oct 2026
+### 09 Oct 2026
 **What I have done**
 - Completed StringBuilder StringBuffer
 - Completed BufferedReader, FileReader, InputStreamReader
@@ -243,7 +624,7 @@
 
 ================================================================
 
-### Day 17 - 7 Oct 2026
+### 07 Oct 2026
 **What I have done**
 - Learnt some in depth concepts in Linked List
 - Revised all OOPs concepts again
@@ -257,7 +638,7 @@
 
 ================================================================
 
-### Day 16 - 6 Oct 2026
+### 06 Oct 2026
 **What I have done**
 - Started learning Data Structures starting
 - Implemented LinkedList without using libraries
@@ -271,7 +652,7 @@
 
 ================================================================
 
-### Day 15 - 5 Oct 2026
+### 05 Oct 2026
 **What I have done**
 - Revised Every concept of OOPs again
 - Did some practice questions on association, aggregation and composition
@@ -284,7 +665,7 @@
 
 ================================================================
 
-### Day 13 - 3 Oct 2026
+### 03 Oct 2026
 **What I have done**
 - Completed Inheritance
 - Understood all the Concepts of Polymorphism, Abstraction and Encapsulation
@@ -298,7 +679,7 @@
 
 ================================================================
 
-### Holiday - 2 Oct 2026
+### 02 Oct 2026
 **What I have done**
 - Completed Every task till day 2 of Object oriented programming
 
@@ -310,7 +691,7 @@
 
 ================================================================
 
-### Day 12 - 1 Oct 2026
+### 01 Oct 2026
 **What I have done**
 - Completed this staic final and instance of keywords question
 - started aggregation and composition
@@ -323,7 +704,7 @@
 
 ================================================================
 
-### Day 11 - 30 Sep 2026
+### 30 Sep 2026
 **What I have done**
 - Completed Constructors, Access Modifiers and
 - Internal working of them
@@ -337,7 +718,7 @@
 
 ================================================================
 
-### Day 10 - 29 Sep 2026
+### 29 Sep 2026
 **What I have done**
 - Java Class and Objects Level 1 and 2
 - Internal working of them
@@ -351,7 +732,7 @@
 
 ================================================================
 
-### Day 09 - 28 Sep 2026
+### 28 Sep 2026
 **What I have done**
 - Revision of prev concepts
 - New concept of class and objects in java
@@ -364,7 +745,7 @@
 
 ================================================================
 
-### Day 08 - 26 Sep 2026
+### 26 Sep 2026
 **What I have done**
 - Learnt about Exceptions
 - Java Strings Level 1
@@ -378,7 +759,7 @@
 
 ================================================================
 
-### Day 07 - 25 Sep 2026
+### 25 Sep 2026
 **What I have done**
 - Left out level 2 of Arrays
 - Methods Level 3
@@ -391,7 +772,7 @@
 
 ================================================================
 
-### Day 06 - 24 Sep 2026
+### 24 Sep 2026
 **What I have done**
 - Level 2 of Java Methods
 
@@ -403,7 +784,7 @@
 
 ================================================================
 
-### Day 05 - 23 Sep 2026
+### 23 Sep 2026
 **What I have done**
 - Level 1 of Java Methods
 - Level 2 of Java Arrays
@@ -416,7 +797,7 @@ Level 2 and 3 of Java Methods
 
 ================================================================
 
-### Day 04 - 22 Sep 2026
+### 22 Sep 2026
 **What I have done**
 - Worked on Java programming elements remaining questions
 - Solved 28 Questions from Java Control Flow Assignment
@@ -430,7 +811,7 @@ Level 2 and 3 of Java Methods
 
 ================================================================
 
-### Day 03 - 21 Sep 2026
+### 21 Sep 2026
 **What I have done**
 - Worked on Java programming elements remaining questions
 - Solved 28 Questions from Java Control Flow Assignment
@@ -444,7 +825,7 @@ Level 2 and 3 of Java Methods
 
 ================================================================
 
-### Day 02 - 19 Sep 2026
+### 19 Sep 2026
 **What I have done**
 - Understood the concepts of loops in more detail
 - Implemented some of the types in IntelliJ IDEA
@@ -461,7 +842,7 @@ Level 2 and 3 of Java Methods
 ================================================================
 
 
-### Day 01 - 18 Sep 2026
+### 18 Sep 2026
 **What I have done**
 - Set up the repository with main, develop and feature branches
 - Solved 5 problems on variables and data types
