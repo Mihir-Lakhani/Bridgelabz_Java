@@ -1,5 +1,5 @@
 /*
-Problem: Demonstrate age validator test in a small Java program.
+Problem: Test adult eligibility, years remaining, and invalid ages.
 */
 
 package Java_JUNIT5_Practice_AgeValidator;
@@ -26,6 +26,7 @@ public class AgeValidatorTest {
         System.out.println("Started Tests");
     }
 
+    // Create a fresh validator before each test.
     @BeforeEach
     void setup(){
 
@@ -33,6 +34,7 @@ public class AgeValidatorTest {
 
     }
 
+    // Check a regular example.
     @Test
     void PersonAgeIsOver17(){
 
@@ -42,6 +44,7 @@ public class AgeValidatorTest {
 
     }
 
+    // Reuse the same test with several input ages.
     @ParameterizedTest
     @CsvSource({
             "15",

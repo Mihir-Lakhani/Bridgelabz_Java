@@ -1,5 +1,5 @@
 /*
-Problem: Use a collection to solve the policy problem.
+Problem: Store insurance policy details for the collection exercises.
 */
 
 package Java_Collections.Models;
@@ -7,6 +7,7 @@ package Java_Collections.Models;
 import java.time.LocalDate;
 
 public class Policy {
+    // Keep one policy number and its details together.
     public final String number;
     public final String holder;
     public final LocalDate expiry;
@@ -22,11 +23,13 @@ public class Policy {
     }
 
     @Override
+    // Two policies are equal when their policy numbers match.
     public boolean equals(Object obj) {
         return obj instanceof Policy && number.equals(((Policy) obj).number);
     }
 
     @Override
+    // Use the same number when placing a policy in a hash collection.
     public int hashCode() { return number.hashCode(); }
 
     @Override
