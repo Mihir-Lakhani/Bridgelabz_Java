@@ -10,6 +10,9 @@ Tasks:
 6. Sort by Item Name or Price in ascending or descending order.
 Hint: Use next pointers for the singly linked list and merge sort for sorting.
 Positions in this program are zero-based: position 0 means the beginning.
+Input: Sample values created in the main method.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_LinkedLists.PracticeProblems.SinglyLinkedList;

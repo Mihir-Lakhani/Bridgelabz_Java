@@ -11,6 +11,9 @@ Assumptions: All processes arrive at time 0; context switching takes no time.
 Priority is stored for display. Round robin serves processes in queue order.
 Turnaround time = completion time - arrival time = completion time here.
 Waiting time = turnaround time - original burst time.
+Input: Sample values created in the main method.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_LinkedLists.PracticeProblems.CircularLinkedList;

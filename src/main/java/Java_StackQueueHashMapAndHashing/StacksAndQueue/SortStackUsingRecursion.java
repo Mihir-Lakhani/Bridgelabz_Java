@@ -2,6 +2,9 @@
 2. Sort a Stack Using Recursion
 Problem: Given a stack, sort its elements in ascending order using recursion.
 Hint: Pop elements recursively, sort the remaining stack, and insert the popped element back at the correct position.
+Input: Sample values created in the main method.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
  */
 
 package Java_StackQueueHashMapAndHashing.StacksAndQueue;

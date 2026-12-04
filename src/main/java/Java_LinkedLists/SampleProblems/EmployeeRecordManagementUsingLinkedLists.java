@@ -1,5 +1,8 @@
 /*
 Problem: Write a Java program for employee record management using linked lists.
+Input: Values entered by the user.
+Work: Choose a case and run its steps.
+Result: The answer is printed in the console.
 */
 
 package Java_LinkedLists.SampleProblems;

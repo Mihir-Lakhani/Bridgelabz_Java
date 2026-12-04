@@ -1,5 +1,8 @@
 /*
 Problem: Write a Java program for search in2 dsorted matrix.
+Input: Sample values created in the main method.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
 */
 
 package Java_Searching.BinarySearch;

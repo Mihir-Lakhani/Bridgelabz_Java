@@ -1,5 +1,8 @@
 /*
 Problem: Write a Java program for text editor.
+Input: Values entered by the user.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
 */
 
 package Java_LinkedLists.PracticeProblems.DoublyLinkedList;

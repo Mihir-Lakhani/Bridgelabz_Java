@@ -10,6 +10,9 @@ Hint:
 Use a singly linked list where each node contains student information and a pointer to the next node.
 The head of the list will represent the first student, and the last node’s next pointer will be null.
 Update the next pointers when inserting or deleting nodes.
+Input: Sample values created in the main method.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_LinkedLists.PracticeProblems.SinglyLinkedList;

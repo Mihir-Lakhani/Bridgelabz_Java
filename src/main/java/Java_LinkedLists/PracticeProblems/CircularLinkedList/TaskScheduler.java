@@ -9,6 +9,9 @@ Operations:
 5. Search for tasks by Priority.
 Hint: The last node's next pointer must point back to head.
 Positions are zero-based; moving past the last task returns to the first.
+Input: Sample values created in the main method.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_LinkedLists.PracticeProblems.CircularLinkedList;

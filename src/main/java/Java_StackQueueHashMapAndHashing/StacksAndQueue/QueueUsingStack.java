@@ -2,6 +2,9 @@
 1. Implement a Queue Using Stacks
 Problem: Design a queue using two stacks such that enqueue and dequeue operations are performed efficiently.
 Hint: Use one stack for enqueue and another stack for dequeue. Transfer elements between stacks as needed.
+Input: Sample values created in the main method.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_StackQueueHashMapAndHashing.StacksAndQueue;

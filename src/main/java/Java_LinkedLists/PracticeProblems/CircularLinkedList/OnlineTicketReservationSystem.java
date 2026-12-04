@@ -9,6 +9,9 @@ Operations:
 5. Calculate the total number of booked tickets.
 Hint: tail.next points to head; traversal stops after returning to head.
 Booking time is supplied as text. The exercise does not model movie showtimes.
+Input: Sample values created in the main method.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_LinkedLists.PracticeProblems.CircularLinkedList;

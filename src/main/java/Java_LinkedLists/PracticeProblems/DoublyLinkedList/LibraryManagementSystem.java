@@ -11,6 +11,9 @@ and Availability Status. Implement the following functionalities:
 Hint: Use next and prev pointers, updating both when inserting or removing.
 Maintain head and tail; start from tail for reverse display.
 Positions are zero-based. Availability: true = available, false = borrowed.
+Input: Sample values created in the main method.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_LinkedLists.PracticeProblems.DoublyLinkedList;

@@ -1,6 +1,9 @@
 /*
  * Problem: Count the nodes in a singly linked list.
  * Use three starting nodes and print the result.
+ * Input: Sample values created in the main method.
+ * Work: Go through the values one step at a time.
+ * Result: The answer is printed in the console.
  */
 package Java_LinkedLists.PracticeProblems.SinglyLinkedList;
 

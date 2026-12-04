@@ -7,6 +7,9 @@ Operations:
 3. Search by director or rating.
 4. Display movies in forward and reverse order.
 5. Update a movie's rating by title.
+Input: Sample values created in the main method.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
 */
 
 package Java_LinkedLists.PracticeProblems.DoublyLinkedList;

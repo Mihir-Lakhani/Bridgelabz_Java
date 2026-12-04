@@ -10,6 +10,9 @@ Tasks:
 6. Count the number of friends for each user.
 Hint: Use a singly linked list of users and a nested linked list of friend IDs.
 Friendships in this program are mutual: both users store each other's ID.
+Input: Sample values created in the main method.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_LinkedLists.PracticeProblems.SinglyLinkedList;

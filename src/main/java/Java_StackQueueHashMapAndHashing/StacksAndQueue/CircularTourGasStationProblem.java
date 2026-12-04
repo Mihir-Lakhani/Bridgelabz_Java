@@ -2,6 +2,9 @@
 Circular Tour Problem
 Problem: Given a set of petrol pumps with petrol and distance to the next pump, determine the starting point for completing a circular tour.
 Hint: Use a queue to simulate the tour, keeping track of surplus petrol at each pump.
+Input: Sample values created in the main method.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_StackQueueHashMapAndHashing.StacksAndQueue;
