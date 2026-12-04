@@ -2,6 +2,9 @@
 Program 1: Library Management with Books and Authors
 Create Book with a title and publication year. Extend it with Author,
 which also stores the author's name and bio.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
  */
 
 package Java_Inheritance.SelfProblems.SingleInheritance;

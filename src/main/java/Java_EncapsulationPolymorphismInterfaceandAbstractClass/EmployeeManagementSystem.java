@@ -7,6 +7,9 @@ Create two subclasses: FullTimeEmployee and PartTimeEmployee, implementing calcu
 Use encapsulation to restrict direct access to fields and provide getter and setter methods.
 Create an interface Department with methods like assignDepartment() and getDepartmentDetails().
 Ensure polymorphism by processing a list of employees and displaying their details using the Employee reference.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
  */
 
 package Java_EncapsulationPolymorphismInterfaceandAbstractClass;

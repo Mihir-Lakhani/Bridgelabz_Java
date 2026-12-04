@@ -10,6 +10,9 @@ Requirements:
 - Handle invalid operations using custom exceptions.
 Expected concepts:
 abstract class, inheritance, method overriding, encapsulation, polymorphism, custom exception.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
  */
 
 package Review2;

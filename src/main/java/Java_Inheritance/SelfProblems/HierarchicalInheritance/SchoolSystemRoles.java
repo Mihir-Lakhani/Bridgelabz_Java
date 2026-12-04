@@ -2,6 +2,9 @@
 Program 2: School System with Different Roles (Hierarchical Inheritance)
 Teacher, Student, and Staff share Person details.
 Each subclass displays its own role and special attribute.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
  */
 
 package Java_Inheritance.SelfProblems.HierarchicalInheritance;

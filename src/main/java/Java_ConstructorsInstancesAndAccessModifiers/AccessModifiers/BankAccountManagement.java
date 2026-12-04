@@ -1,5 +1,8 @@
 /*
 Problem: Demonstrate bank account management using a small Java program.
+Input: Values entered by the user.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
 */
 
 package Java_ConstructorsInstancesAndAccessModifiers.AccessModifiers;

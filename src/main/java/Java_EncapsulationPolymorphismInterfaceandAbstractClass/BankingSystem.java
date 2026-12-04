@@ -7,6 +7,9 @@ Implement subclasses SavingsAccount and CurrentAccount with unique interest calc
 Create an interface Loanable with methods applyForLoan() and calculateLoanEligibility().
 Use encapsulation to secure account details and restrict unauthorized access.
 Demonstrate polymorphism by processing different account types and calculating interest dynamically.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
  */
 
 package Java_EncapsulationPolymorphismInterfaceandAbstractClass;

@@ -1,5 +1,8 @@
 /*
 Problem: Model an online shop with customers, orders, and products; implement the product class.
+Input: Values passed to a constructor or method.
+Work: Store the data and provide methods to use it.
+Result: Other classes can read or use the result.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.ECommercePlatformOrdersCustomersandProducts;

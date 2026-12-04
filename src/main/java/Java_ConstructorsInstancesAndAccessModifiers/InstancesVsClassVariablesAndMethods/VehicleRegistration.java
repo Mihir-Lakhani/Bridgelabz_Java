@@ -2,6 +2,9 @@
 3. Vehicle Registration
 Create a Vehicle class with ownerName and vehicleType as instance variables,
 and registrationFee as a class variable.
+Input: Sample values created in the main method.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
  */
 
 package Java_ConstructorsInstancesAndAccessModifiers.InstancesVsClassVariablesAndMethods;

@@ -1,5 +1,8 @@
 /*
 Problem: Model a university with students, courses, and professors; implement the student class.
+Input: Values passed to a constructor or method.
+Work: Store the data and provide methods to use it.
+Result: Other classes can read or use the result.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.UniversityManagementSystem;

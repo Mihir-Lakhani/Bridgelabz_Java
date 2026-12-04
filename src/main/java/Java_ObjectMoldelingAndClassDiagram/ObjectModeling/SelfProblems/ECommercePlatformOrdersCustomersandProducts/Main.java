@@ -1,5 +1,8 @@
 /*
 Problem: Run the model of an online shop with customers, orders, and products.
+Input: Sample values created in the main method.
+Work: Create objects and call their methods.
+Result: The program updates its objects.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.ECommercePlatformOrdersCustomersandProducts;

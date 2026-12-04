@@ -2,6 +2,9 @@
 Program 2: Smart Home Devices
 Create Device with an ID and status. Extend it with Thermostat,
 which also stores a temperature setting.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
  */
 
 package Java_Inheritance.SelfProblems.SingleInheritance;

@@ -2,6 +2,9 @@
 Program 2: Educational Course Hierarchy (Multilevel Inheritance)
 Course -> OnlineCourse -> PaidOnlineCourse
 Each level adds its own course details.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
  */
 
 package Java_Inheritance.SelfProblems.MultiLevelInheritance;

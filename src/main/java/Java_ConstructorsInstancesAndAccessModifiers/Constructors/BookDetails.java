@@ -3,6 +3,9 @@
 Problem Statement: Write a program to create a Book class with attributes title, author, and price.
 Add a method to display the book details.
 
+Input: Sample values created in the main method.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
  */
 
 package Java_ConstructorsInstancesAndAccessModifiers.Constructors;

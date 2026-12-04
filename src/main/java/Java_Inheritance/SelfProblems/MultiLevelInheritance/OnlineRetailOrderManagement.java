@@ -2,6 +2,9 @@
 Program 1: Online Retail Order Management (Multilevel Inheritance)
 Order -> ShippedOrder -> DeliveredOrder
 Each level adds information and reports its current status.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
  */
 
 package Java_Inheritance.SelfProblems.MultiLevelInheritance;

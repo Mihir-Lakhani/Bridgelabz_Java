@@ -6,6 +6,9 @@ Define a superclass Person with attributes like name and id.
 Create an interface Worker with a method performDuties().
 Define subclasses Chef and Waiter that inherit from Person and implement the Worker interface, each providing a unique implementation of performDuties().
 Goal: Practice hybrid inheritance by combining inheritance and interfaces, giving multiple behaviors to the same objects.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
  */
 
 package Java_Inheritance.SelfProblems.HybridInheritance;

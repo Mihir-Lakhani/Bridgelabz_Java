@@ -1,5 +1,8 @@
 /*
 Problem: Model a hospital with doctors and patients; implement the hospital class.
+Input: Values passed to a constructor or method.
+Work: Go through the values one step at a time.
+Result: Other classes can read or use the result.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.HospitalDoctorsAndPatients;

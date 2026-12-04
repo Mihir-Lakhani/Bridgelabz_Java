@@ -1,5 +1,8 @@
 /*
 Problem: Run the model of a university with students, courses, and professors.
+Input: Sample values created in the main method.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.UniversityManagementSystem;

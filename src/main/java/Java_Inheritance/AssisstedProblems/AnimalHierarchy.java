@@ -5,6 +5,9 @@ Tasks:
 Define a superclass Animal with attributes name and age, and a method makeSound().
 Define subclasses Dog, Cat, and Bird, each with a unique implementation of makeSound().
 Goal: Learn basic inheritance, method overriding, and polymorphism with simple classes.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
  */
 
 package Java_Inheritance.AssisstedProblems;

@@ -2,6 +2,9 @@
 5. Program to Simulate a Shopping Cart
 Problem Statement: Create a CartItem class with attributes itemName, price, and quantity.
 Add methods to add an item, remove an item, and display the total cost.
+Input: Sample values created in the main method.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
  */
 
 package Java_ClassAndObjects.Level_2;

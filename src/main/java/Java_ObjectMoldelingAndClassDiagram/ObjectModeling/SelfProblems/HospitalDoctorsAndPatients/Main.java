@@ -1,5 +1,8 @@
 /*
 Problem: Run the model of a hospital with doctors and patients.
+Input: Sample values created in the main method.
+Work: Create objects and call their methods.
+Result: The program updates its objects.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.HospitalDoctorsAndPatients;

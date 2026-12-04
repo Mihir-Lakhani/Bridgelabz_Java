@@ -1,6 +1,9 @@
 /*
 3. Hotel Booking System: Create a HotelBooking class with attributes guestName, roomType, and nights.
 Use default, parameterized, and copy constructors to initialize bookings.
+Input: Sample values created in the main method.
+Work: Create objects and call their methods.
+Result: The program updates its objects.
  */
 
 package Java_ConstructorsInstancesAndAccessModifiers.Constructors;

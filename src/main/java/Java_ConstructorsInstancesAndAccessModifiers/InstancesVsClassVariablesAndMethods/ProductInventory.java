@@ -1,5 +1,8 @@
 /*
 Problem: Demonstrate product inventory using a small Java program.
+Input: Sample values created in the main method.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
 */
 
 package Java_ConstructorsInstancesAndAccessModifiers.InstancesVsClassVariablesAndMethods;

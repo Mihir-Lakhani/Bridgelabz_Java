@@ -2,6 +2,9 @@
 5. Library Book System
 Problem Statement: Create a Book class with attributes title, author, price, and availability.
 Implement a method to borrow a book.
+Input: Sample values created in the main method.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
 */
 
 package Java_ConstructorsInstancesAndAccessModifiers.Constructors;

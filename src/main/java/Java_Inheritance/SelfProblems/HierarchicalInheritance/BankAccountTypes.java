@@ -2,6 +2,9 @@
 Program 1: Bank Account Types (Hierarchical Inheritance)
 SavingsAccount, CheckingAccount, and FixedDepositAccount share BankAccount details.
 Each subclass displays its own account type and special attribute.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
  */
 
 package Java_Inheritance.SelfProblems.HierarchicalInheritance;

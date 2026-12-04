@@ -1,5 +1,8 @@
 /*
 Problem: Model a bank and its account holders; implement the customer class.
+Input: Values passed to a constructor or method.
+Work: Go through the values one step at a time.
+Result: Other classes can read or use the result.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.BankAndAccuntHolders;

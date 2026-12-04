@@ -1,6 +1,9 @@
 /*
 Vehicle and Transport System
 Car, Truck, and Motorcycle inherit shared details from Vehicle.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
  */
 
 package Java_Inheritance.AssisstedProblems;

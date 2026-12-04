@@ -5,6 +5,9 @@ To calculate the grade based on the marks.
 To display the student's details and grade.
 Explanation: The Student class organizes all relevant details about a student as attributes.
 Methods are used to calculate the grade and provide a way to display all information.
+Input: Sample values created in the main method.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
  */
 
 package Java_ClassAndObjects.Level_2;

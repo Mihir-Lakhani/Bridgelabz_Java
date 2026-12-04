@@ -2,6 +2,9 @@
 Employee Management System
 Create an Employee class with Manager, Developer, and Intern subclasses.
 Each subclass has its own attribute and displays it with the employee details.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
  */
 
 package Java_Inheritance.AssisstedProblems;

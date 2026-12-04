@@ -1,5 +1,8 @@
 /*
 Problem: Model a university with faculties and departments; implement the department class.
+Input: Values passed to a constructor or method.
+Work: Go through the values one step at a time.
+Result: Other classes can read or use the result.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.UniversityWithFacultyAndDepartments;
