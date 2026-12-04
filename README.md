@@ -8,19 +8,19 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - `develop`
 - `feature/*`: week-wise topic branches containing the solutions
 
-| Week | Topic                                | Branch                                    | Status      | Review (5) |
-|------|--------------------------------------|-------------------------------------------|-------------|------------|
-| 1    | Core Programming                     | feature/coreProgramming                   | Completed   | 3.78       |
-| 2    | Object Oriented Programming          | feature/object-oriented-programming       | Completed   | 3.79       |
-| 3    | DSA                                  | feature/data-structure                    | Completed   | 3.80       |
-| 4.1  | Collections & Streams                | feature/collections-streams               | Completed   | 3.80       |
-| 4.2  | Regex, Exception Handling & JUnit    | feature/collections-streams               | Completed   | 3.79       |
-| 5    | IO, Design Patterns & Multithreading | feature/io-design-patterns-multithreading | Completed   | 3.79       |
-| 6-7  | MySQL, ER Diagrams & JDBC            | feature/MySQL-ERDiagrams-JDBC             | Completed   | 3.79       |
-| 8-9  | Java Backend & SpringBoot            | feature/backend-springboot                | Completed   | 3.79       |
-| 10   | SpringBoot Advanced                  | feature/springboot-advanced               | Completed   | 3.79       |
-| 11   | HTML, CSS, JavaScript                | feature/html-css-javascript               | Completed   | 3.76       |
-| 12   | React                                | feature/react                             | Completed   | 3.76       |
+| Week | Topic                                | Branch                                    | Status    |
+|------|--------------------------------------|-------------------------------------------|-----------|
+| 1    | Core Programming                     | feature/coreProgramming                   | Completed |
+| 2    | Object Oriented Programming          | feature/object-oriented-programming       | Completed |
+| 3    | DSA                                  | feature/data-structure                    | Completed |
+| 4.1  | Collections & Streams                | feature/collections-streams               | Completed |
+| 4.2  | Regex, Exception Handling & JUnit    | feature/collections-streams               | Completed |
+| 5    | IO, Design Patterns & Multithreading | feature/io-design-patterns-multithreading | Completed |
+| 6-7  | MySQL, ER Diagrams & JDBC            | feature/MySQL-ERDiagrams-JDBC             | Completed |
+| 8-9  | Java Backend & SpringBoot            | feature/backend-springboot                | Completed |
+| 10   | SpringBoot Advanced                  | feature/springboot-advanced               | Completed |
+| 11   | HTML, CSS, JavaScript                | feature/html-css-javascript               | Completed |
+| 12   | React                                | feature/react                             | Completed |
 
 ## Daily Task Update
 
