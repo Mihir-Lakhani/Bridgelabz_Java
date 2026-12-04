@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for calculate number statistics.
+*/
+
 package Java_Streams;
 
 import java.util.*;

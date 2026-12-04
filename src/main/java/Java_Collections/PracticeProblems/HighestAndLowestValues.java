@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for highest and lowest values.
+*/
+
 // Syllabus practical: Min and max in a nonempty collection.
 package Java_Collections.PracticeProblems;
 

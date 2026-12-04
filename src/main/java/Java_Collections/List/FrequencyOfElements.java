@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for frequency of elements.
+*/
+
 package Java_Collections.List;
 
 import java.util.*;

@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for reverse aqueue.
+*/
+
 package Java_Collections.Queue;
 
 import java.util.*;

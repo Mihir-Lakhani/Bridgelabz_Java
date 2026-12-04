@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for first non repeated element.
+*/
+
 // Syllabus practical: Count first, then find the first count-one key.
 package Java_Collections.PracticeProblems;
 

@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for smart warehouse management system.
+*/
+
 package Java_Generics;
 
 import java.util.ArrayList;

@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for remove duplicates preserving order.
+*/
+
 package Java_Collections.List;
 
 import java.util.*;

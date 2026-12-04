@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for queue using deque.
+*/
+
 // Syllabus practical: FIFO end choices.
 package Java_Collections.PracticeProblems;
 

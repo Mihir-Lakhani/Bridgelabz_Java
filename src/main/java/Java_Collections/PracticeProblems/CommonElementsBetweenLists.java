@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for common elements between lists.
+*/
+
 // Syllabus practical: Unique common values in first-list encounter order.
 package Java_Collections.PracticeProblems;
 

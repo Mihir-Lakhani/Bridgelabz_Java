@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for dynamc online market place.
+*/
+
 package Java_Generics;
 
 import java.util.ArrayList;

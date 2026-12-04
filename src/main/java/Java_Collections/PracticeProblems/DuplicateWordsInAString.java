@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for duplicate words in astring.
+*/
+
 // Syllabus practical: Count tokens and select repeated words.
 package Java_Collections.PracticeProblems;
 

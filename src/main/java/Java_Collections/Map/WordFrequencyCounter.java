@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for word frequency counter.
+*/
+
 package Java_Collections.Map;
 
 import java.util.*;

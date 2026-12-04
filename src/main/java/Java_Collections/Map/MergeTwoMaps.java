@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for merge two maps.
+*/
+
 package Java_Collections.Map;
 
 import java.util.*;

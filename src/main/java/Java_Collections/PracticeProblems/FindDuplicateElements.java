@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for find duplicate elements.
+*/
+
 // Syllabus practical: Report each repeated value once.
 package Java_Collections.PracticeProblems;
 

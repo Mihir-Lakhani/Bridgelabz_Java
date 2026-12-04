@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for circular buffer simulation.
+*/
+
 package Java_Collections.Queue;
 
 import java.util.*;

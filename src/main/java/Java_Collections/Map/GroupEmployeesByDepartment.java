@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for group employees by department.
+*/
+
 package Java_Collections.Map;
 
 import java.util.*;

@@ -1,3 +1,7 @@
+/*
+Problem: Show how the wrap unwrap exception case works in Java.
+*/
+
 package Java_ExceptionHandling;
 
 public class WrapUnwrapException {

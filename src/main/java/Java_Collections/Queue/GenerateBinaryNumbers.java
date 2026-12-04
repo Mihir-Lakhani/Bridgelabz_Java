@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for generate binary numbers.
+*/
+
 package Java_Collections.Queue;
 
 import java.util.*;

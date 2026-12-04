@@ -1,3 +1,7 @@
+/*
+Problem: Show how the ioexception list of files case works in Java.
+*/
+
 package Java_ExceptionHandling;
 
 import java.io.BufferedReader;

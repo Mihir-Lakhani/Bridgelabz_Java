@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for double each number.
+*/
+
 package Java_Streams;
 
 import java.util.*;

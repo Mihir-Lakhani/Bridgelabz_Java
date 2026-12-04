@@ -1,3 +1,7 @@
+/*
+Problem: Show how the checked unchecked exceptions case works in Java.
+*/
+
 package Java_ExceptionHandling;
 
 import java.io.IOException;

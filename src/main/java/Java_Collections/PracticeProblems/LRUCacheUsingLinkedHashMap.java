@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for lrucache using linked hash map.
+*/
+
 // Syllabus practical: Evict the least recently accessed entry.
 package Java_Collections.PracticeProblems;
 

@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for stack using two queues.
+*/
+
 package Java_Collections.Queue;
 
 import java.util.*;

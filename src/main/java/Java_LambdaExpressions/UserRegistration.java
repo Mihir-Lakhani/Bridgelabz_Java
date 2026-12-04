@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for user registration.
+*/
+
 package Java_LambdaExpressions;
 
 import java.util.Scanner;

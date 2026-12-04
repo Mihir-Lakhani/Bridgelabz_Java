@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for divide user input.
+*/
+
 package Java_ExceptionHandling;
 
 import java.util.*;

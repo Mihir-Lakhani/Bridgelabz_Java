@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for stack using deque.
+*/
+
 // Syllabus practical: LIFO end choices.
 package Java_Collections.PracticeProblems;
 

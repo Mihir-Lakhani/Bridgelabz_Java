@@ -1,3 +1,7 @@
+/*
+Problem: Show how the calculation exception propagation case works in Java.
+*/
+
 package Java_ExceptionHandling;
 
 public class CalculationExceptionPropagation {

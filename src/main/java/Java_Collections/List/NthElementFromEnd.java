@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for nth element from end.
+*/
+
 package Java_Collections.List;
 
 import java.util.*;

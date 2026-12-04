@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for hospital triage system.
+*/
+
 package Java_Collections.Queue;
 
 import java.util.*;

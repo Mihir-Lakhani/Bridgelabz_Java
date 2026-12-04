@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for division rethrow.
+*/
+
 package Java_ExceptionHandling;
 
 public class DivisionRethrow {

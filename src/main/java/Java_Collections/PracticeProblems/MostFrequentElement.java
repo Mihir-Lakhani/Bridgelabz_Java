@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for most frequent element.
+*/
+
 // Syllabus practical: Frequency maximum with an explicit tie rule.
 package Java_Collections.PracticeProblems;
 

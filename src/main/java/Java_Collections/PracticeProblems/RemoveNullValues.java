@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for remove null values.
+*/
+
 // Syllabus practical: Remove nulls with a predicate.
 package Java_Collections.PracticeProblems;
 

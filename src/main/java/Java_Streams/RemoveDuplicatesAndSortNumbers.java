@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for remove duplicates and sort numbers.
+*/
+
 package Java_Streams;
 
 import java.util.*;

@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for symmetric difference.
+*/
+
 package Java_Collections.Set;
 
 import java.util.*;

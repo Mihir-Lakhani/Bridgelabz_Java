@@ -1,3 +1,7 @@
+/*
+Problem: Show how the exception1 case works in Java.
+*/
+
 package Java_ExceptionHandling;
 
 public class Exception1 {

@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for stream practice.
+*/
+
 package Java_Streams;
 
 import java.util.*;

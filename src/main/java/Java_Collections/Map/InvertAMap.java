@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for invert amap.
+*/
+
 package Java_Collections.Map;
 
 import java.util.*;

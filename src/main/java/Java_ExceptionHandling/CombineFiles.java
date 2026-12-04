@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for combine files.
+*/
+
 package Java_ExceptionHandling;
 
 import java.io.BufferedReader;
