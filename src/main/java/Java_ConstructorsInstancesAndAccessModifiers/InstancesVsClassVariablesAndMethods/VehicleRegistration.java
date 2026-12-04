@@ -16,6 +16,7 @@ class Vehicle{
         this.vehicleType = vehicleType;
     }
 
+    // Display vehicle details.
     public void displayVehicleDetails(){
         System.out.printf("Owner Name: %s\n", ownerName);
         System.out.printf("Vehicle Type: %s\n", vehicleType);
@@ -28,6 +29,7 @@ class Vehicle{
 }
 
 public class VehicleRegistration {
+    // Run the example and print its result.
     public static void main(String[] args) {
         Vehicle v1 = new Vehicle("Mihir", "Bike");
         Vehicle v2 = new Vehicle("Riya", "Car");

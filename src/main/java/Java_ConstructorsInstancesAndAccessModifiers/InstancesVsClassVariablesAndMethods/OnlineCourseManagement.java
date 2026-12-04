@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for online course management.
+Problem: Demonstrate online course management using a small Java program.
 */
 
 package Java_ConstructorsInstancesAndAccessModifiers.InstancesVsClassVariablesAndMethods;
@@ -19,6 +19,7 @@ class Course{
         this.fee = fee;
     }
 
+    // Display course details.
     public void displayCourseDetails(){
         System.out.printf("Course Name: %s\n", courseName);
         System.out.printf("Course Duration: %d\n", duration);
@@ -32,6 +33,7 @@ class Course{
 }
 
 public class OnlineCourseManagement {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Course c1 = new Course("Product Manager", 4, 40000);

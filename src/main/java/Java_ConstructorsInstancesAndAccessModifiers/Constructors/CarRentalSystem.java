@@ -26,6 +26,7 @@ class CarRental {
         this.rentalDays = rentalDays;
     }
 
+    // Calculate total cost.
     public double calculateTotalCost() {
         return rentalDays * RENT_PER_DAY;
     }
@@ -40,6 +41,7 @@ class CarRental {
 
 public class CarRentalSystem {
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         CarRental c1 = new CarRental("Mihir", "Hyundai Creta", 5);

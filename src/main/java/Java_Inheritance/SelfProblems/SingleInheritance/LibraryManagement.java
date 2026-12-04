@@ -40,6 +40,7 @@ class Author extends Book {
 }
 
 public class LibraryManagement {
+    // Run the example and print its result.
     public static void main(String[] args) {
         Author book1 = new Author("Wings of Fire", 1999, "A. P. J. Abdul Kalam",
                 "Indian scientist and former president");

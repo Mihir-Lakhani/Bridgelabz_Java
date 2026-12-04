@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for company.
+Problem: Build the company and departments example; implement its company class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.CompanyAndDepartments;
@@ -18,7 +18,9 @@ class Company {
     void addDepartment(String departmentName){
 
 
+        // Visit each department in departments.
         for (Department department : departments){
+            // Compare the text values.
             if (department.getName().equals(departmentName)){
                 System.out.println("Department already exists.");
                 return;

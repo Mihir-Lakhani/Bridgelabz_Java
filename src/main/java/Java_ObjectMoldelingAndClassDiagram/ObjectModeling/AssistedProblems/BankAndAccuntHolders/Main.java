@@ -1,10 +1,11 @@
 /*
-Problem: Write a Java program for main.
+Problem: Run the bank and accunt holders example using its related classes.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.BankAndAccuntHolders;
 
 public class Main {
+    // Run the example and print its result.
     public static void main(String[] args) {
         Bank b1 = new Bank("SBI");
         Bank b2 = new Bank("HDFC");

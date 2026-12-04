@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for teacher.
+Problem: Build the school management practice example example; implement its teacher class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SchoolManagementPracticeExample;

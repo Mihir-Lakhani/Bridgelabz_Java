@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for ride hailing application.
+Problem: Demonstrate ride hailing application using a small Java program.
 */
 
 package Java_EncapsulationPolymorphismInterfaceandAbstractClass.RideHailing;
@@ -26,12 +26,15 @@ abstract class Vehicle implements GPS {
         this.ratePerKm = ratePerKm;
     }
 
+    // Return rate per km.
     public double getRatePerKm() {
         return ratePerKm;
     }
 
+    // Calculate fare.
     abstract double calculateFare(double distance);
 
+    // Return vehicle details.
     public void getVehicleDetails() {
         System.out.println(type + " " + vehicleId + " - Driver: " + driverName);
         System.out.printf("Rate per km: %.2f%n", ratePerKm);
@@ -39,6 +42,7 @@ abstract class Vehicle implements GPS {
     }
 
     @Override
+    // Return current location.
     public String getCurrentLocation() {
         return currentLocation;
     }
@@ -93,6 +97,7 @@ public class RideHailingApplication {
                 vehicle.calculateFare(distance));
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         List<Vehicle> vehicles = new ArrayList<>();
         vehicles.add(new Car("C101", "Aman", 18));
@@ -103,6 +108,7 @@ public class RideHailingApplication {
         vehicles.get(1).updateLocation("Railway Station");
         vehicles.get(2).updateLocation("Market Road");
 
+        // Visit each vehicle in vehicles.
         for (Vehicle vehicle : vehicles) {
             showFare(vehicle, 10);
         }

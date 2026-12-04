@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for employee records.
+Problem: Demonstrate employee records using a small Java program.
 */
 
 package Java_ConstructorsInstancesAndAccessModifiers.AccessModifiers;
@@ -17,11 +17,13 @@ class Employee {
     }
 
     Employee() {
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the Employee ID: ");
         employeeID = sc.nextInt();
     }
 
+    // Return salary.
     public long getSalary() {
         return salary;
     }
@@ -41,10 +43,12 @@ class Manager extends Employee {
         super(employeeID);
     }
 
+    // Update department.
     public void setDepartment(String department) {
         this.department = department;
     }
 
+    // Return department.
     public String getDepartment() {
         return department;
     }
@@ -58,6 +62,7 @@ class Manager extends Employee {
 
 public class EmployeeRecords {
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Manager manager1 = new Manager();

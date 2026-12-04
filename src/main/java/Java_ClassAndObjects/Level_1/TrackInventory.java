@@ -15,6 +15,7 @@ class Item{
     String itemName;
     int price;
 
+    // Display details.
     public void displayDetails(){
         System.out.printf("Code of the Item: %s\n", this.itemCode);
         System.out.printf("Name of the Item: %s\n", this.itemName);
@@ -34,6 +35,7 @@ class Item{
 }
 
 public class TrackInventory {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Item i1 = new Item("AB123", "Gloves", 140);

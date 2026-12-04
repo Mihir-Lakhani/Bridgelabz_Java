@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for course.
+Problem: Build the university management system example; implement its course class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.UniversityManagementSystem;
@@ -19,18 +19,22 @@ class Course {
     }
 
 
+    // Return course name.
     public String getCourseName() {
         return courseName;
     }
 
+    // Return professor.
     public Professor getProfessor() {
         return professor;
     }
 
+    // Update professor.
     public void setProfessor(Professor professor) {
         this.professor = professor;
     }
 
+    // Add professor.
     public void addProfessor(Professor professor) {
         if (this.professor == null){
             professor.teachCourse(this);
@@ -39,6 +43,7 @@ class Course {
         }
     }
 
+    // Update student.
     public void setStudent(Student student){
         students.add(student);
     }

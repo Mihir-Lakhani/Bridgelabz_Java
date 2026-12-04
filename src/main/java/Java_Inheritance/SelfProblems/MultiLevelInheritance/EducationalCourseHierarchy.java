@@ -59,6 +59,7 @@ class PaidOnlineCourse extends OnlineCourse {
 }
 
 public class EducationalCourseHierarchy {
+    // Run the example and print its result.
     public static void main(String[] args) {
         Course[] courses = {
                 new Course("Basic Java", 4),
@@ -66,6 +67,7 @@ public class EducationalCourseHierarchy {
                 new PaidOnlineCourse("Advanced Java", 8, "Udemy", true, 2999, 20)
         };
 
+        // Visit each course in courses.
         for (Course course : courses) {
             course.displayDetails();
             System.out.println();

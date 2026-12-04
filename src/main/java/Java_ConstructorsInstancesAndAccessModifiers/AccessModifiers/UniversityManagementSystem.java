@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for university management system.
+Problem: Demonstrate university management system using a small Java program.
 */
 
 package Java_ConstructorsInstancesAndAccessModifiers.AccessModifiers;
@@ -16,6 +16,7 @@ class Student{
     }
 
     Student(){
+        // Read input from the keyboard.
         Scanner input = new Scanner(System.in);
         System.out.println("Enter the Roll Number: ");
         rollNumber = input.nextInt();
@@ -53,6 +54,7 @@ class PostgraduateStudent extends Student{
 
 
 public class UniversityManagementSystem {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         PostgraduateStudent s1 = new PostgraduateStudent( );

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for school.
+Problem: Build the school and students with courses example; implement its school class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.SchoolAndStudentsWithCourses;

@@ -1,10 +1,11 @@
 /*
-Problem: Write a Java program for main.
+Problem: Run the university management system example using its related classes.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.UniversityManagementSystem;
 
 public class Main {
+    // Run the example and print its result.
     public static void main(String[] args) {
         Student mihir = new Student("Mihir", "S101");
         Student rishika = new Student("Rishika", "S102");
@@ -57,10 +58,12 @@ public class Main {
         Course[] courses = {java, databases, maths, physics, dataStructures};
         System.out.println("Total students: " + students.length);
         System.out.println("Total courses: " + courses.length);
+        // Visit each course in courses.
         for (Course course : courses) {
             System.out.println("Course: " + course.getCourseName());
             System.out.println("Professor: " + course.getProfessor().getProfessorName());
             System.out.println("Students:");
+            // Visit each student in course.
             for (Student student : course.students) {
                 System.out.println("- " + student.getStudentName() + " (" + student.getStudentid() + ")");
             }

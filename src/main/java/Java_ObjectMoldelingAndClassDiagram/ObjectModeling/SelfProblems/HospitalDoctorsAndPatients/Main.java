@@ -1,10 +1,11 @@
 /*
-Problem: Write a Java program for main.
+Problem: Run the hospital doctors and patients example using its related classes.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.HospitalDoctorsAndPatients;
 
 public class Main {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Hospital h = new Hospital("Apollo");

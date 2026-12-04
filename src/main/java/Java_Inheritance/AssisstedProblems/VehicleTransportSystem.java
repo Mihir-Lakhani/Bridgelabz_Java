@@ -69,6 +69,7 @@ class Motorcycle extends Vehicle {
 }
 
 public class VehicleTransportSystem {
+    // Run the example and print its result.
     public static void main(String[] args) {
         Vehicle[] vehicles = {
                 new Car(180, "Petrol", 5),
@@ -76,6 +77,7 @@ public class VehicleTransportSystem {
                 new Motorcycle(140, "Petrol", 350)
         };
 
+        // Visit each vehicle in vehicles.
         for (Vehicle vehicle : vehicles) {
             vehicle.displayInfo();
             System.out.println();

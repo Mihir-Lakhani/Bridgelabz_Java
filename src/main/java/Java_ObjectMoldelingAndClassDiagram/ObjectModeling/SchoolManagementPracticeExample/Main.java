@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for main.
+Problem: Run the school management practice example example using its related classes.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SchoolManagementPracticeExample;
@@ -7,6 +7,7 @@ package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SchoolManagementPract
 import java.util.Scanner;
 
 public class Main {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Student s1 = new Student("Mihir", "RA046");

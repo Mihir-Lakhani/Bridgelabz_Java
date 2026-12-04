@@ -22,6 +22,7 @@ class MovieTicket{
         System.out.println("Ticket Booked");
     }
 
+    // Display details.
     public void displayDetails(){
         System.out.printf("Movie Name: %s\n", this.movieName);
         System.out.printf("Seat Number: %d\n", this.seatNumber);
@@ -31,6 +32,7 @@ class MovieTicket{
 }
 
 public class MovieTicketBooking {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         MovieTicket t1 = new MovieTicket("3 Idiots");

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for book.
+Problem: Build the library and books example; implement its book class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.LibraryAndBooks;
@@ -19,10 +19,12 @@ class Book {
         this.title = title;
     }
 
+    // Return author.
     public String getAuthor() {
         return author;
     }
 
+    // Return title.
     public String getTitle() {
         return title;
     }

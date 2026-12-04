@@ -40,6 +40,7 @@ class Book {
 
 public class LibraryBookSystem {
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Book b1 = new Book("Atomic Habits", "James Clear", 499);

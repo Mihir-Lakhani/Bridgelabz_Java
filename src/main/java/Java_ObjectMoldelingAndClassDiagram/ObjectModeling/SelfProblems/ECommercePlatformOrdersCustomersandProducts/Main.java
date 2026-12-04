@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for main.
+Problem: Run the ecommerce platform orders customersand products example using its related classes.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.ECommercePlatformOrdersCustomersandProducts;
@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.ArrayList;
 
 public class Main {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Customer c1 = new Customer("cart1");

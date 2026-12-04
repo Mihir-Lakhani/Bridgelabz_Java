@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for course.
+Problem: Build the school management practice example example; implement its course class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SchoolManagementPracticeExample;
@@ -28,6 +28,7 @@ public class Course {
     }
 
     void showEnrolledStudents(){
+        // Visit each student in enrolled students.
         for (Student student : enrolledStudents){
             System.out.println("==========================");
             System.out.println("Course Name: "+courseName);

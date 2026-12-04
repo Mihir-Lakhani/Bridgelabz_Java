@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for faculty.
+Problem: Build the university with faculty and departments example; implement its faculty class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.UniversityWithFacultyAndDepartments;

@@ -23,6 +23,7 @@ class Book{
     private String title;
     private String author;
 
+    // Read input from the keyboard.
     Scanner sc = new Scanner(System.in);
 
     Book(){
@@ -35,15 +36,19 @@ class Book{
         this.author = author;
     }
 
+    // Update title.
     public void setTitle(String title){
         this.title = title;
     }
+    // Return title.
     public String getTitle(){
         return title;
     }
+    // Update author.
     public void setAuthor(String author){
         this.author = author;
     }
+    // Return author.
     public String getAuthor(){
         return author;
     }
@@ -59,6 +64,7 @@ class Book{
 
 
 public class LibraryManagementSystem {
+    // Run the example and print its result.
     public static void main(String[] args) {
         Book.libraryName = "UB";
         Book b1 = new Book();

@@ -48,6 +48,7 @@ class BankAccount{
 
 
 public class BankAccountDetails {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         BankAccount b1 = new BankAccount("Mihir", 2308, 45000);

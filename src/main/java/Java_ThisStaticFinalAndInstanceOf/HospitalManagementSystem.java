@@ -41,6 +41,7 @@ class Patient {
 
     Patient() {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Enter Patient ID: ");
@@ -63,6 +64,7 @@ class Patient {
     }
 
 
+    // Return total patients.
     static int getTotalPatients() {
         return totalPatients;
     }
@@ -80,6 +82,7 @@ class Patient {
 
 public class HospitalManagementSystem {
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Patient.hospitalName = "Apollo Hospital";

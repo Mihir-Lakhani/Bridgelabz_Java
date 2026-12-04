@@ -36,6 +36,7 @@ class Books{
 
     }
 
+    // Display details.
     public void displayDetails(){
         System.out.printf("Title of the Book: %s\n", this.title);
         System.out.printf("Author of the Book: %s\n", this.author);
@@ -45,6 +46,7 @@ class Books{
 }
 
 public class BookDetails {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Books b1 = new Books("Harry Potter", "J. K. Rowling", 2140);

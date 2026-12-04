@@ -37,6 +37,7 @@ class Thermostat extends Device {
 }
 
 public class SmartHomeDevices {
+    // Run the example and print its result.
     public static void main(String[] args) {
         Thermostat thermostat = new Thermostat("TH101", "On", 24.5);
         thermostat.displayStatus();

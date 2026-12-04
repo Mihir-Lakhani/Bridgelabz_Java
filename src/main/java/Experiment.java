@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for experiment.
+Problem: Demonstrate experiment using a small Java program.
 */
 
 import java.util.Scanner;
@@ -20,6 +20,7 @@ public class Experiment {
         return obj.a + b;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         Experiment obj1 = new Experiment();
         Experiment obj2 = new Experiment();

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for vehicle rental system.
+Problem: Demonstrate vehicle rental system using a small Java program.
 */
 
 package Java_EncapsulationPolymorphismInterfaceandAbstractClass;
@@ -25,18 +25,22 @@ abstract class Vehicle implements Insurable {
         this.insurancePolicyNumber = insurancePolicyNumber;
     }
 
+    // Return rental rate.
     public double getRentalRate() {
         return rentalRate;
     }
 
+    // Calculate rental cost.
     abstract double calculateRentalCost(int days);
 
     @Override
+    // Return insurance details.
     public String getInsuranceDetails() {
         String lastFour = insurancePolicyNumber.substring(insurancePolicyNumber.length() - 4);
         return "Insurance policy: ****" + lastFour;
     }
 
+    // Display details.
     public void displayDetails() {
         System.out.println("Vehicle: " + type + " (" + vehicleNumber + ")");
         System.out.printf("Daily rental rate: %.2f%n", rentalRate);
@@ -54,6 +58,7 @@ class Car extends Vehicle {
     }
 
     @Override
+    // Calculate insurance.
     public double calculateInsurance() {
         return 300;
     }
@@ -93,6 +98,7 @@ class Truck extends Vehicle {
 }
 
 public class VehicleRentalSystem {
+    // Run the example and print its result.
     public static void main(String[] args) {
         List<Vehicle> vehicles = new ArrayList<>();
         vehicles.add(new Car("CAR101", 2000, "POL12345678"));
@@ -100,6 +106,7 @@ public class VehicleRentalSystem {
         vehicles.add(new Truck("TRUCK103", 3500, "POL11223344"));
 
         int days = 7;
+        // Visit each vehicle in vehicles.
         for (Vehicle vehicle : vehicles) {
             vehicle.displayDetails();
             System.out.println(vehicle.getInsuranceDetails());

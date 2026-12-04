@@ -29,12 +29,16 @@ abstract class BankAccount implements Loanable{
         this.balance = balance;
     }
 
+    // Return account number.
     public long getAccountNumber() {return accountNumber;}
 
+    // Return balance.
     public double getBalance() {return balance;}
 
+    // Return holder name.
     public String getHolderName() {return holderName;}
 
+    // Update holder name.
     public void setHolderName(String holderName) {this.holderName = holderName;}
 
     void deposit(double amount){
@@ -59,7 +63,9 @@ abstract class BankAccount implements Loanable{
         }
     }
 
+    // Display details.
     abstract void displayDetails();
+    // Calculate interest.
     abstract double calculateInterest();
 }
 
@@ -97,6 +103,7 @@ class SavingsAccount extends BankAccount{
     }
 
     @Override
+    // Calculate loan eligibility.
     public void calculateLoanEligibility(){
         if(getBalance() < 190000){
             System.out.println("Not Applicable for loan");
@@ -147,6 +154,7 @@ class CurrentAccount extends BankAccount{
 
 
 public class BankingSystem {
+    // Run the example and print its result.
     public static void main(String[] args) {
         BankAccount savings = new SavingsAccount(1001, "Mihir", 200000);
         BankAccount current = new CurrentAccount(1002, "Rishika", 100000);
@@ -159,6 +167,7 @@ public class BankingSystem {
         accounts.add(savings);
         accounts.add(current);
 
+        // Visit each account in accounts.
         for (BankAccount account : accounts) {
             account.displayDetails();
             System.out.printf("Annual interest: %.2f%n", account.calculateInterest());

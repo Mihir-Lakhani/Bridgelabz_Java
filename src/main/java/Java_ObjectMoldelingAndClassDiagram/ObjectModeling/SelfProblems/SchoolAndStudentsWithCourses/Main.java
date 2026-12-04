@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for main.
+Problem: Run the school and students with courses example using its related classes.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.SchoolAndStudentsWithCourses;
@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.ArrayList;
 
 public class Main {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Student s1 = new Student("Mihir", "101");

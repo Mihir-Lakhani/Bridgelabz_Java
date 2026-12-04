@@ -26,26 +26,32 @@ abstract class Employee{
         this.baseSalary = baseSalary;
     }
 
+    // Return name.
     public String getName() {
         return name;
     }
 
+    // Return base salary.
     public int getBaseSalary() {
         return baseSalary;
     }
 
+    // Return employee id.
     public String getEmployeeId() {
         return employeeId;
     }
 
+    // Update base salary.
     public void setBaseSalary(int baseSalary) {
         this.baseSalary = baseSalary;
     }
 
+    // Update employee id.
     public void setEmployeeId(String employeeId) {
         this.employeeId = employeeId;
     }
 
+    // Update name.
     public void setName(String name) {
         this.name = name;
     }
@@ -88,6 +94,7 @@ class FullTimeEmployee extends Employee implements Department{
     }
 
     @Override
+    // Return department details.
     public void getDepartmentDetails() {
         System.out.println("Department: " + department);
     }
@@ -133,6 +140,7 @@ class PartTimeEmployee extends Employee implements Department{
 }
 
 public class EmployeeManagementSystem {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         FullTimeEmployee fullTime =
@@ -147,6 +155,7 @@ public class EmployeeManagementSystem {
         employees.add(fullTime);
         employees.add(partTime);
 
+        // Visit each employee in employees.
         for (Employee employee : employees) {
             employee.DisplayDetails();
             System.out.println(

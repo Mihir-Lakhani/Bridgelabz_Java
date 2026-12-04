@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for university.
+Problem: Build the university with faculty and departments example; implement its university class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.UniversityWithFacultyAndDepartments;
@@ -33,15 +33,18 @@ class University {
         faculties.add(faculty);
     }
 
+    // Return university name.
     public String getUniversityName() {
         return universityName;
     }
 
     void DisplayAll(){
         System.out.println("University Data=============");
+        // Visit each d in departments.
         for(Department d: departments){
             System.out.println(d.getDepartmentName());
         }
+        // Visit each f in faculties.
         for (Faculty f : faculties){
             System.out.println(f.getFacultyName());
         }

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for hospital patient management.
+Problem: Demonstrate hospital patient management using a small Java program.
 */
 
 package Java_EncapsulationPolymorphismInterfaceandAbstractClass;
@@ -28,14 +28,18 @@ abstract class Patient implements MedicalRecord {
         this.accessCode = accessCode;
     }
 
+    // Calculate bill.
     abstract double calculateBill();
 
+    // Return patient details.
     public void getPatientDetails() {
         System.out.println("Patient ID: " + patientId + ", Name: " + name + ", Age: " + age);
     }
 
     @Override
+    // Add record.
     public void addRecord(String record, String accessCode) {
+        // Compare the text values.
         if (!this.accessCode.equals(accessCode)) {
             System.out.println("Access denied: record was not added.");
             return;
@@ -91,6 +95,7 @@ class OutPatient extends Patient {
 }
 
 public class HospitalPatientManagement {
+    // Run the example and print its result.
     public static void main(String[] args) {
         String staffCode = "staff123";
         List<Patient> patients = new ArrayList<>();
@@ -102,6 +107,7 @@ public class HospitalPatientManagement {
         patients.get(0).addRecord("X-ray completed", staffCode);
         patients.get(1).addRecord("Blood test completed", staffCode);
 
+        // Visit each patient in patients.
         for (Patient patient : patients) {
             patient.getPatientDetails();
             System.out.printf("Bill: %.2f%n", patient.calculateBill());

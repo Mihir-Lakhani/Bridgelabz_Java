@@ -12,6 +12,7 @@ class MobilePhone{
     String model;
     int price;
 
+    // Display details.
     public void displayDetails(){
         System.out.printf("Brand of the Phone: %s\n", this.brand);
         System.out.printf("Model of the Phone: %s\n", this.model);
@@ -27,6 +28,7 @@ class MobilePhone{
 }
 
 public class MobilePhoneDetails {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         MobilePhone m1 = new MobilePhone("Samsung", "Galaxy M14", 14000);

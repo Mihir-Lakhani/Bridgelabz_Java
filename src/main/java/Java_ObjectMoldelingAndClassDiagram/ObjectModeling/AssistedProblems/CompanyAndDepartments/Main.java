@@ -1,10 +1,11 @@
 /*
-Problem: Write a Java program for main.
+Problem: Run the company and departments example using its related classes.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.CompanyAndDepartments;
 
 public class Main {
+    // Run the example and print its result.
     public static void main(String[] args) {
         Company c1 = new Company("Tech Solutions");
         c1.addDepartment("Development");

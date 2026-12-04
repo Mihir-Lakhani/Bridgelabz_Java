@@ -30,6 +30,7 @@ class ShoppingCart{
         this.price = price;
         this.quantity = quantity;
     }
+    // Read input from the keyboard.
     Scanner sc = new Scanner(System.in);
     ShoppingCart(String productName, double price, int quantity){
         System.out.println("Enter the Product ID: ");
@@ -61,6 +62,7 @@ class ShoppingCart{
 }
 
 public class ShoppingCartSystem {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         ShoppingCart.updateDiscount(20);

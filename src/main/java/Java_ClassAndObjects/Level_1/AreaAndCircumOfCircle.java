@@ -12,14 +12,17 @@ import java.util.Scanner;
 class Circle{
     private int radius;
 
+    // Update radius.
     public void setRadius(int radius){
         this.radius = radius;
     }
 
+    // Return area.
     public double getArea(){
         return Math.PI * radius * radius;
     }
 
+    // Return circum.
     public double getCircum(){
         return 2 * Math.PI * radius;
     }
@@ -27,8 +30,10 @@ class Circle{
 }
 
 public class AreaAndCircumOfCircle {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the Radius of the circle: ");
         int radius = sc.nextInt();

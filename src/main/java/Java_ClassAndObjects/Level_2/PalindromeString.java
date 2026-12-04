@@ -15,6 +15,7 @@ class PalindromeChecker{
     }
 
     public boolean isPalindrome(){
+        // Go through the items one at a time.
         for (int i = 0; i < text.length() / 2; i++){
             if (text.charAt(i) != text.charAt(text.length() - 1 - i)){
                 return false;
@@ -23,6 +24,7 @@ class PalindromeChecker{
         return true;
     }
 
+    // Display result.
     public void displayResult(){
         if (isPalindrome()){
             System.out.println(text + " is a palindrome.");
@@ -34,6 +36,7 @@ class PalindromeChecker{
 }
 
 public class PalindromeString {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         PalindromeChecker p1 = new PalindromeChecker("madam");

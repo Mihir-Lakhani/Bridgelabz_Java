@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for department.
+Problem: Build the company and departments example; implement its department class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.CompanyAndDepartments;
@@ -14,6 +14,7 @@ class Department {
         this.name = name;
     }
 
+    // Return name.
     public String getName() {
         return name;
     }
@@ -25,6 +26,7 @@ class Department {
 
     void displayDetails(){
         System.out.println("Department: " + name);
+        // Visit each employee in employees.
         for (Employee employee : employees){
             employee.displayDetails();
         }

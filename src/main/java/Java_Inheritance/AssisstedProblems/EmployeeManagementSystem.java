@@ -70,6 +70,7 @@ class Intern extends Employee {
 }
 
 public class EmployeeManagementSystem {
+    // Run the example and print its result.
     public static void main(String[] args) {
         Employee[] employees = {
                 new Manager("Mihir", 101, 75000, 5),
@@ -77,6 +78,7 @@ public class EmployeeManagementSystem {
                 new Intern("Aman", 103, 15000, 6)
         };
 
+        // Visit each employee in employees.
         for (Employee employee : employees) {
             employee.displayDetails();
             System.out.println();

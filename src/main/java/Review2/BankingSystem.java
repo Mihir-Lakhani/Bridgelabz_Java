@@ -39,23 +39,28 @@ abstract class Account {
         System.out.println("WE ARE IN ACCOUNT CLASS");
     }
 
+    // Return balance.
     public int getBalance() {
         return balance;
     }
 
+    // Return acc no.
     public long getAccNo() {
         return accNo;
     }
 
+    // Return holdername.
     public String getHoldername() {
         return holderName;
     }
 
+    // Update balance.
     public void setBalance(int balance) {
         this.balance = balance;
     }
 
     abstract void deposit(int amount);
+    // Calculate interest.
     abstract double calculateInterest();
 
     void displayAll(){
@@ -161,6 +166,7 @@ class FixedDepositAccount extends Account implements Loanable{
 }
 
 public class BankingSystem {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
 
@@ -177,6 +183,7 @@ public class BankingSystem {
 
         Account[] accounts = {SA, CA, FA};
 
+        // Visit each account in accounts.
         for(Account account: accounts){
             account.displayAll();
             System.out.printf("Interest: %.2f", account.calculateInterest());

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for account.
+Problem: Build the bank and accunt holders example; implement its account class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.BankAndAccuntHolders;
@@ -17,18 +17,22 @@ class Account {
         this.customer = customer;
     }
 
+    // Return account number.
     public String getAccountNumber() {
         return accountNumber;
     }
 
+    // Return balance.
     public double getBalance() {
         return balance;
     }
 
+    // Return bank.
     public Bank getBank() {
         return bank;
     }
 
+    // Return customer.
     public Customer getCustomer() {
         return customer;
     }

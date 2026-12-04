@@ -61,6 +61,7 @@ class Bird extends Animal{
 }
 
 public class AnimalHierarchy {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Animal animal = new Animal("janwar", 30);

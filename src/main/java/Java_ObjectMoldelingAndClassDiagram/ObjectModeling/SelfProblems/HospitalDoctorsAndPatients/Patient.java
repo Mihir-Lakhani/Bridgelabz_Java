@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for patient.
+Problem: Build the hospital doctors and patients example; implement its patient class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.HospitalDoctorsAndPatients;
@@ -33,6 +33,7 @@ class Patient {
 
     void showDoctors(){
         System.out.println("Doctors of " + patientName + " (" + patientID + "):");
+        // Visit each doctor in doctors.
         for (Doctor doctor: doctors){
             System.out.println(doctor.getDoctorName() + " (" + doctor.getDoctorID() + ")");
         }

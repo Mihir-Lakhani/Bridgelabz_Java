@@ -27,6 +27,7 @@ class Person {
 }
 
 public class PersonCopyConstructor {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Person p1 = new Person("Mihir", 21);

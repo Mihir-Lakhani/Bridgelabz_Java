@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for online food delivery system.
+Problem: Demonstrate online food delivery system using a small Java program.
 */
 
 package Java_EncapsulationPolymorphismInterfaceandAbstractClass;
@@ -26,14 +26,17 @@ abstract class FoodItem implements Discountable {
         this.quantity = quantity;
     }
 
+    // Return price.
     public double getPrice() {
         return price;
     }
 
+    // Return quantity.
     public int getQuantity() {
         return quantity;
     }
 
+    // Update quantity.
     public void setQuantity(int quantity) {
         if (quantity <= 0) {
             throw new IllegalArgumentException("Quantity must be positive");
@@ -41,8 +44,10 @@ abstract class FoodItem implements Discountable {
         this.quantity = quantity;
     }
 
+    // Calculate total price.
     abstract double calculateTotalPrice();
 
+    // Return item details.
     public void getItemDetails() {
         System.out.printf("%s - %.2f each, quantity: %d%n", itemName, price, quantity);
     }
@@ -64,6 +69,7 @@ class VegItem extends FoodItem {
     }
 
     @Override
+    // Return discount details.
     public String getDiscountDetails() {
         return "Veg discount: 10%";
     }
@@ -94,6 +100,7 @@ public class OnlineFoodDeliverySystem {
     private static void processOrder(List<FoodItem> items) {
         double orderTotal = 0;
 
+        // Visit each item in items.
         for (FoodItem item : items) {
             item.getItemDetails();
             double itemTotal = item.calculateTotalPrice();
@@ -107,6 +114,7 @@ public class OnlineFoodDeliverySystem {
         System.out.printf("Order total: %.2f%n", orderTotal);
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         List<FoodItem> order = new ArrayList<>();
         order.add(new VegItem("Paneer Wrap", 180, 2));

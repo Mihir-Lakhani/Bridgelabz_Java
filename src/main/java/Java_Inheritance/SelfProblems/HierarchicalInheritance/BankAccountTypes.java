@@ -75,6 +75,7 @@ class FixedDepositAccount extends BankAccount {
 }
 
 public class BankAccountTypes {
+    // Run the example and print its result.
     public static void main(String[] args) {
         BankAccount[] accounts = {
                 new SavingsAccount("SA101", 25000, 4.5),
@@ -82,6 +83,7 @@ public class BankAccountTypes {
                 new FixedDepositAccount("FD103", 50000, 24)
         };
 
+        // Visit each account in accounts.
         for (BankAccount account : accounts) {
             account.displayAccountType();
             System.out.println();

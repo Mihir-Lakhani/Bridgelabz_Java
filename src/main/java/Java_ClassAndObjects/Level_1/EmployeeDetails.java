@@ -12,26 +12,33 @@ class Employee{
     private int id;
     private int salary;
 
+    // Update name.
     public void setName(String name){
         this.name = name;
     }
+    // Update id.
     public void setId(int id){
         this.id = id;
     }
+    // Update salary.
     public void setSalary(int salary){
         this.salary = salary;
     }
 
+    // Return name.
     public String getName(){
         return this.name;
     }
+    // Return id.
     public int getId(){
         return this.id;
     }
+    // Return salary.
     public int getSalary(){
         return this.salary;
     }
 
+    // Display details.
     public void displayDetails(){
         System.out.printf("Name: %s\nID: %d\nSalary: %d\n", this.name, this.id, this.salary);
     }
@@ -39,6 +46,7 @@ class Employee{
 
 public class EmployeeDetails{
 
+    // Run the example and print its result.
     public static void main(String[] args){
 
         Employee E1 = new Employee();

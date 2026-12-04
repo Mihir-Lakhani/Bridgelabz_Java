@@ -75,6 +75,7 @@ class Staff extends Person {
 }
 
 public class SchoolSystemRoles {
+    // Run the example and print its result.
     public static void main(String[] args) {
         Person[] people = {
                 new Teacher("Riya", 35, "Mathematics"),
@@ -82,6 +83,7 @@ public class SchoolSystemRoles {
                 new Staff("Neha", 29, "Administration")
         };
 
+        // Visit each person in people.
         for (Person person : people) {
             person.displayRole();
             System.out.println();

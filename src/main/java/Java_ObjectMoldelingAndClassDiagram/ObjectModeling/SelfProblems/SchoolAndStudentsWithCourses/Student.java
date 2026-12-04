@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for student.
+Problem: Build the school and students with courses example; implement its student class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.SchoolAndStudentsWithCourses;
@@ -20,9 +20,11 @@ class Student {
         this.studentId = studentId;
     }
 
+    // Return student name.
     public String getStudentName(){
         return studentName;
     }
+    // Return student id.
     public String getStudentId(){
         return studentId;
     }
@@ -35,6 +37,7 @@ class Student {
     void showCourses(){
         System.out.println("Courses of " + studentName + ":");
 
+        // Visit each course in courses.
         for(Course course : courses){
             System.out.println(course.getCourseName());
         }

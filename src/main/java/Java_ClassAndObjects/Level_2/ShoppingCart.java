@@ -18,6 +18,7 @@ class CartItem{
         this.quantity = 0;
     }
 
+    // Add item.
     public void addItem(int quantity){
         if (quantity <= 0){
             System.out.println("Enter a positive quantity.");
@@ -27,6 +28,7 @@ class CartItem{
         System.out.println(quantity + " " + itemName + " added to cart.");
     }
 
+    // Remove item.
     public void removeItem(int quantity){
         if (quantity <= 0){
             System.out.println("Enter a positive quantity.");
@@ -40,6 +42,7 @@ class CartItem{
         System.out.println(quantity + " " + itemName + " removed from cart.");
     }
 
+    // Display total cost.
     public void displayTotalCost(){
         System.out.printf("Item Name: %s\n", this.itemName);
         System.out.printf("Quantity: %d\n", this.quantity);
@@ -49,6 +52,7 @@ class CartItem{
 }
 
 public class ShoppingCart {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         CartItem c1 = new CartItem("Notebook", 50);

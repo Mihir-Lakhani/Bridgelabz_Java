@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for library management system.
+Problem: Demonstrate library management system using a small Java program.
 */
 
 package Java_EncapsulationPolymorphismInterfaceandAbstractClass;
@@ -24,8 +24,10 @@ abstract class LibraryItem implements Reservable {
         this.author = author;
     }
 
+    // Return loan duration.
     abstract int getLoanDuration();
 
+    // Return item details.
     public void getItemDetails() {
         System.out.println("ID: " + itemId + ", Title: " + title + ", Author: " + author);
         System.out.println("Available: " + checkAvailability());
@@ -83,12 +85,14 @@ class DVD extends LibraryItem {
 }
 
 public class LibraryManagementSystem {
+    // Run the example and print its result.
     public static void main(String[] args) {
         List<LibraryItem> items = new ArrayList<>();
         items.add(new Book("B101", "The Hobbit", "J. R. R. Tolkien"));
         items.add(new Magazine("M101", "Science Today", "Editorial Team"));
         items.add(new DVD("D101", "Planet Earth", "BBC"));
 
+        // Visit each item in items.
         for (LibraryItem item : items) {
             item.getItemDetails();
             System.out.println("Loan duration: " + item.getLoanDuration() + " days");

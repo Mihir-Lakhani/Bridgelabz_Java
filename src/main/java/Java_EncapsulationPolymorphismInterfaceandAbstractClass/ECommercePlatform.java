@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for ecommerce platform.
+Problem: Demonstrate ecommerce platform using a small Java program.
 */
 
 package Java_EncapsulationPolymorphismInterfaceandAbstractClass;
@@ -17,20 +17,28 @@ abstract class Product implements Taxable{
         this.price = price;
     }
 
+    // Return name.
     public String getName() { return name; }
 
+    // Return price.
     public double getPrice() { return price; }
 
+    // Return product id.
     public String getProductId() { return productId; }
 
+    // Update name.
     public void setName(String name) { this.name = name; }
 
+    // Update price.
     public void setPrice(double price) { this.price = price; }
 
+    // Update product id.
     public void setProductId(String productId) { this.productId = productId; }
 
+    // Calculate final price.
     abstract void calculateFinalPrice();
 
+    // Display details.
     public void displayDetails(){
         System.out.printf("Name: %s\t", name);
         System.out.printf("Id: %s\t", productId);
@@ -54,11 +62,13 @@ class Electronics extends Product implements Taxable{
     }
 
     @Override
+    // Calculate tax.
     public double calculateTax(){
         return getPrice() * tax/100;
     }
 
     @Override
+    // Return tax details.
     public void getTaxDetails(){
         System.out.printf("Tax: %d\nTax Add: %.2f\n\n", tax, getPrice() * tax/100);
     }
@@ -122,6 +132,7 @@ class Groceries extends Product implements Taxable{
     }
 }
 public class ECommercePlatform {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Groceries g1 = new Groceries("Dhaniya", "G001", 20);
@@ -147,6 +158,7 @@ public class ECommercePlatform {
         products.add(e2);
         products.add(e3);
 
+        // Visit each product in products.
         for(Product product : products){
             product.displayDetails();
             product.getTaxDetails();

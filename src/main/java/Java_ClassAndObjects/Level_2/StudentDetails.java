@@ -50,6 +50,7 @@ class Student{
 
 
 public class StudentDetails {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Student s1 = new Student("Mihir", 46, 98);

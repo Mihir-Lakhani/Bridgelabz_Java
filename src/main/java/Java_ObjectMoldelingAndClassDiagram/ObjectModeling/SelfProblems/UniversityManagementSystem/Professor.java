@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for professor.
+Problem: Build the university management system example; implement its professor class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.UniversityManagementSystem;
@@ -19,8 +19,10 @@ class Professor {
         this.professorid = professorid;
     }
 
+    // Return professorid.
     public String getProfessorid() { return professorid; }
 
+    // Return professor name.
     public String getProfessorName() { return professorName; }
 
 

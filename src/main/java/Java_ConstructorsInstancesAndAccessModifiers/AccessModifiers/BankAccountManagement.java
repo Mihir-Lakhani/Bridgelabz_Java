@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for bank account management.
+Problem: Demonstrate bank account management using a small Java program.
 */
 
 package Java_ConstructorsInstancesAndAccessModifiers.AccessModifiers;
@@ -16,12 +16,14 @@ class BankAccount{
     }
 
     BankAccount(){
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the account number: ");
         accountNumber = sc.nextLong();
     }
 
 
+    // Return balance.
     public long getBalance(){
         return balance;
     }
@@ -53,9 +55,11 @@ class SavingAccount extends BankAccount{
         super(accountNumber);
     }
 
+    // Update holder name.
     public void setHolderName(String name){
         accountHolder = name;
     }
+    // Return holder name.
     public String getHolderName(){
         return accountHolder;
     }
@@ -69,6 +73,7 @@ class SavingAccount extends BankAccount{
 
 
 public class BankAccountManagement {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         SavingAccount sa1 = new SavingAccount();

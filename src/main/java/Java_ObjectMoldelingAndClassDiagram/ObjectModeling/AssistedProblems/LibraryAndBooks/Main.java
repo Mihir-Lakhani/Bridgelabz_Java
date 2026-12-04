@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for main.
+Problem: Run the library and books example using its related classes.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.LibraryAndBooks;
@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.ArrayList;
 
 public class Main {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         // Books exist independently of libraries

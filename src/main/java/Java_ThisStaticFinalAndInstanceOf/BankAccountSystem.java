@@ -22,6 +22,7 @@ class BankAccount{
     final long accountNumber;
 
 
+    // Read input from the keyboard.
     Scanner sc = new Scanner(System.in);
 
     BankAccount(){
@@ -34,6 +35,7 @@ class BankAccount{
         totalAccount++;
     }
 
+    // Return total accounts.
     public static int getTotalAccounts(BankAccount obj){
         return obj.totalAccount;
     }
@@ -45,6 +47,7 @@ class BankAccount{
 }
 
 public class BankAccountSystem {
+    // Run the example and print its result.
     public static void main(String[] args) {
         BankAccount account1 = new BankAccount();
         BankAccount account2 = new BankAccount(456);

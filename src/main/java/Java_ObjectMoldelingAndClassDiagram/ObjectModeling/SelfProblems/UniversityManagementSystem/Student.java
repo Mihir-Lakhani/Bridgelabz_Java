@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for student.
+Problem: Build the university management system example; implement its student class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.UniversityManagementSystem;
@@ -19,10 +19,12 @@ class Student {
         this.studentid = studentid;
     }
 
+    // Return studentid.
     public String getStudentid() {
         return studentid;
     }
 
+    // Return student name.
     public String getStudentName() {
         return studentName;
     }

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for order.
+Problem: Build the ecommerce platform orders customersand products example; implement its order class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.ECommercePlatformOrdersCustomersandProducts;
@@ -30,6 +30,7 @@ public class Order {
     void listProducts(){
         System.out.println("====================================");
         System.out.println("Products in order "+this.orderName+" :");
+        // Visit each product in products.
         for (Product product: products){
             System.out.println("Product Name: "+ product.getProductName());
             System.out.println("Product ID: "+ product.getProductId());

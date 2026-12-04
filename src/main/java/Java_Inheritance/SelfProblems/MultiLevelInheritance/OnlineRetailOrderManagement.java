@@ -66,6 +66,7 @@ class DeliveredOrder extends ShippedOrder {
 }
 
 public class OnlineRetailOrderManagement {
+    // Run the example and print its result.
     public static void main(String[] args) {
         Order[] orders = {
                 new Order("ORD101", "2026-10-01"),
@@ -73,6 +74,7 @@ public class OnlineRetailOrderManagement {
                 new DeliveredOrder("ORD103", "2026-09-28", "TRK103", "2026-10-02")
         };
 
+        // Visit each order in orders.
         for (Order order : orders) {
             order.displayDetails();
             System.out.println("Status: " + order.getOrderStatus());

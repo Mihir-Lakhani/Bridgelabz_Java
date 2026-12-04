@@ -1,10 +1,11 @@
 /*
-Problem: Write a Java program for main.
+Problem: Run the university with faculty and departments example using its related classes.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.UniversityWithFacultyAndDepartments;
 
 public class Main {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
 

@@ -32,6 +32,7 @@ class HotelBooking{
 }
 
 public class HotelBookingDetails {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
 

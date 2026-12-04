@@ -24,6 +24,7 @@ class Student{
     final int rollNumber;
     char grade;
 
+    // Read input from the keyboard.
     Scanner sc = new Scanner(System.in);
 
     Student(){
@@ -52,6 +53,7 @@ class Student{
     }
 
 
+    // Display total students.
     public static void displayTotalStudents(){
         System.out.println("Total number of students: " + totalStudents);
     }
@@ -59,6 +61,7 @@ class Student{
 }
 
 public class UniversityStudentManagement {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Student.universityName = "SRM University";

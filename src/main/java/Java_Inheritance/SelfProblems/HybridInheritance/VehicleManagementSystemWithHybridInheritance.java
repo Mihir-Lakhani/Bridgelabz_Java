@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for vehicle management system with hybrid inheritance.
+Problem: Demonstrate vehicle management system with hybrid inheritance using a small Java program.
 */
 
 package Java_Inheritance.SelfProblems.HybridInheritance;
@@ -65,6 +65,7 @@ class PetrolVehicle extends Vehicle implements Refuelable{
 
 
 public class VehicleManagementSystemWithHybridInheritance {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Vehicle[] cars = {
@@ -72,6 +73,7 @@ public class VehicleManagementSystemWithHybridInheritance {
                 new PetrolVehicle("KIA Seltos", "TN09AB3409")
         };
 
+        // Visit each car in cars.
         for (Vehicle car : cars){
             if (car instanceof PetrolVehicle){
                 PetrolVehicle something = (PetrolVehicle) car;

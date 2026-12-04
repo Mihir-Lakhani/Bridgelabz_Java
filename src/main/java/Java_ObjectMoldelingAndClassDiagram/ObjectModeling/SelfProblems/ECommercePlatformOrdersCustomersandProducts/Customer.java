@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for customer.
+Problem: Build the ecommerce platform orders customersand products example; implement its customer class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.ECommercePlatformOrdersCustomersandProducts;
@@ -35,6 +35,7 @@ public class Customer {
         //list all the products
         System.out.println("====================================");
         System.out.println("Order Details: ");
+        // Visit each order in orders.
         for (Order order: orders){
             order.listProducts();
             System.out.println("Total items in the Cart: "+order.totalProducts);

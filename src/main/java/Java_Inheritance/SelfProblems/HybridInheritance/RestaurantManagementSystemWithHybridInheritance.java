@@ -25,6 +25,7 @@ class Person{
     }
 
 
+    // Return name.
     public String getName() {
         return name;
     }
@@ -64,6 +65,7 @@ class Waiter extends Person implements Worker{
 
 
 public class RestaurantManagementSystemWithHybridInheritance {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Worker[] workers = {
@@ -71,6 +73,7 @@ public class RestaurantManagementSystemWithHybridInheritance {
                 new Waiter("Shrey", 48)
         };
 
+        // Visit each worker in workers.
         for (Worker worker: workers){
             worker.performDuties();
             System.out.println(worker.getName());

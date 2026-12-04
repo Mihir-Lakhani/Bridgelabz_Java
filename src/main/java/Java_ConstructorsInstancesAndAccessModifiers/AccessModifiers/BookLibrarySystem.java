@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for book library system.
+Problem: Demonstrate book library system using a small Java program.
 */
 
 package Java_ConstructorsInstancesAndAccessModifiers.AccessModifiers;
@@ -13,6 +13,7 @@ class Book{
     private String author;
 
     Book(){
+        // Read input from the keyboard.
         Scanner input = new Scanner(System.in);
         System.out.println("Enter the ISBN number: ");
         ISBN = input.nextLong();
@@ -24,6 +25,7 @@ class Book{
     public void SetAuthor(String author){
         this.author = author;
     }
+    // Return author.
     public String getAuthor(){
         return author;
     }
@@ -43,6 +45,7 @@ class EBook extends Book{
     public void SetTitle(String title){
         this.title = title;
     }
+    // Return title.
     public String getTitle(){
         return title;
     }
@@ -58,6 +61,7 @@ class EBook extends Book{
 
 
 public class BookLibrarySystem {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         EBook eb1 = new EBook();

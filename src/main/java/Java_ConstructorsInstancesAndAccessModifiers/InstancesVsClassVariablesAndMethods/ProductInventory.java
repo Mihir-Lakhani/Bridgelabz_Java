@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for product inventory.
+Problem: Demonstrate product inventory using a small Java program.
 */
 
 package Java_ConstructorsInstancesAndAccessModifiers.InstancesVsClassVariablesAndMethods;
@@ -30,6 +30,7 @@ class Product{
 
 public class ProductInventory {
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Product p1 = new Product("HeadPhones", 2390);

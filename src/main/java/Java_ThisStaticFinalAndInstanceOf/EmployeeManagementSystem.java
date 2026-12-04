@@ -30,6 +30,7 @@ class Employee{
         this.designation=designation;
         totalEmployees++;
     }
+    // Read input from the keyboard.
     Scanner sc = new Scanner(System.in);
 
     Employee(){
@@ -45,6 +46,7 @@ class Employee{
 
 
 
+    // Display total employee.
     public static void displayTotalEmployee(){
         System.out.println("Total number of employees: "+ totalEmployees);
     }
@@ -52,6 +54,7 @@ class Employee{
 
 
 public class EmployeeManagementSystem {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Employee e1 = new Employee(1, "Mihir", "Engineer");

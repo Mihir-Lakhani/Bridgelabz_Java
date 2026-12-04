@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for school.
+Problem: Build the school management practice example example; implement its school class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SchoolManagementPracticeExample;
@@ -27,6 +27,7 @@ public class School {
     void displayCoursesAndInstructors(){
         System.out.println("====="+schoolName+"=====");
         System.out.println("Courses\t\t\tInstructors");
+        // Visit each course in courses.
         for(Course course : courses){
             System.out.println(course.getCourseName()+"\t\t"+course.getInstructor().getInstructorName());
         }

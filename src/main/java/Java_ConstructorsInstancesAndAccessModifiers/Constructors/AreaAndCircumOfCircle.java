@@ -10,6 +10,7 @@ import java.util.Scanner;
 class Circle{
     private double radius;
 
+    // Return radius.
     public double getRadius() {return this.radius; }
 
     Circle() {this(1.0);}
@@ -18,10 +19,12 @@ class Circle{
         this.radius = radius;
     }
 
+    // Return area.
     public double getArea(){
         return Math.PI * radius * radius;
     }
 
+    // Return circum.
     public double getCircum(){
         return 2 * Math.PI * radius;
     }
@@ -29,6 +32,7 @@ class Circle{
 }
 
 public class AreaAndCircumOfCircle {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
 

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for product.
+Problem: Build the ecommerce platform orders customersand products example; implement its product class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.ECommercePlatformOrdersCustomersandProducts;
