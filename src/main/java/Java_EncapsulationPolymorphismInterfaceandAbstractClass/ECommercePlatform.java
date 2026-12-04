@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for ecommerce platform.
+*/
+
 package Java_EncapsulationPolymorphismInterfaceandAbstractClass;
 
 import java.util.ArrayList;

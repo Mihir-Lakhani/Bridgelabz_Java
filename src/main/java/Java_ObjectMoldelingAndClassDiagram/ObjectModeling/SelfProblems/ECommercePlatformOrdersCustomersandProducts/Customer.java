@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for customer.
+*/
+
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.ECommercePlatformOrdersCustomersandProducts;
 
 import java.util.Scanner;

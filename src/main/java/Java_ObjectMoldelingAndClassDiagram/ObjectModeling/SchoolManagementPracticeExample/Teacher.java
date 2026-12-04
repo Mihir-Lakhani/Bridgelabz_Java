@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for teacher.
+*/
+
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SchoolManagementPracticeExample;
 
 import java.util.Scanner;

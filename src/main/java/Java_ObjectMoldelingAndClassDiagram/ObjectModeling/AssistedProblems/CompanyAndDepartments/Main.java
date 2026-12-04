@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for main.
+*/
+
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.CompanyAndDepartments;
 
 public class Main {

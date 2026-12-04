@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for experiment.
+*/
+
 import java.util.Scanner;
 
 public class Experiment {

@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for patient.
+*/
+
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.HospitalDoctorsAndPatients;
 
 import java.util.ArrayList;

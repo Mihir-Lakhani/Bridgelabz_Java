@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for department.
+*/
+
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.UniversityWithFacultyAndDepartments;
 
 import java.util.ArrayList;

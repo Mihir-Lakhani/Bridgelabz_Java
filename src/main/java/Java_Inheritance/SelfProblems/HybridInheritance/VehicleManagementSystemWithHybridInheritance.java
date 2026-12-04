@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for vehicle management system with hybrid inheritance.
+*/
+
 package Java_Inheritance.SelfProblems.HybridInheritance;
 
 import java.util.Scanner;

@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for online course management.
+*/
+
 package Java_ConstructorsInstancesAndAccessModifiers.InstancesVsClassVariablesAndMethods;
 
 import java.util.Scanner;

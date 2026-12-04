@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for company.
+*/
+
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.CompanyAndDepartments;
 
 import java.util.ArrayList;

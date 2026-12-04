@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for school.
+*/
+
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SchoolManagementPracticeExample;
 
 import java.util.ArrayList;

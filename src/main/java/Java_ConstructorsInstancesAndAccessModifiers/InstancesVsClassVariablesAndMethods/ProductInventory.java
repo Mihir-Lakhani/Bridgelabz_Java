@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for product inventory.
+*/
+
 package Java_ConstructorsInstancesAndAccessModifiers.InstancesVsClassVariablesAndMethods;
 
 import java.util.Scanner;

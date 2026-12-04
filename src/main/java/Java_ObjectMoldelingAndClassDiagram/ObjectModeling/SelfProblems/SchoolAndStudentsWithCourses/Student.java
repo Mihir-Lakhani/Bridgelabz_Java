@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for student.
+*/
+
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.SchoolAndStudentsWithCourses;
 
 import java.util.Scanner;

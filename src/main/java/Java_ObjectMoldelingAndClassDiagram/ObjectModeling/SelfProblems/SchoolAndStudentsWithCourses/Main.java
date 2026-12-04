@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for main.
+*/
+
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.SchoolAndStudentsWithCourses;
 
 import java.util.Scanner;
