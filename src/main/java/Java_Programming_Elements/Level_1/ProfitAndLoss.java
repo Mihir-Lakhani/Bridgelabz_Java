@@ -1,3 +1,7 @@
+/*
+Problem: Calculate the profit or loss from cost and selling prices.
+*/
+
 public class ProfitAndLoss {
     public static void main(String[] args){
 

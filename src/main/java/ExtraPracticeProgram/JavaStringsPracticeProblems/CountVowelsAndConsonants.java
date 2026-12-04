@@ -1,3 +1,7 @@
+/*
+Problem: Count vowels and consonants in a string.
+*/
+
 package ExtraPracticeProgram.JavaStringsPracticeProblems;
 
 import java.util.Scanner;

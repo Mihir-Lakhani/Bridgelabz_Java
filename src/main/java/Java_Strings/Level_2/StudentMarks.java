@@ -1,3 +1,7 @@
+/*
+Problem: Read student marks and show the calculated result.
+*/
+
 package Java_Strings.Level_2;
 
 import java.util.Scanner;

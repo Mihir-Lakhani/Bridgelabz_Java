@@ -1,3 +1,7 @@
+/*
+Problem: Show a menu repeatedly and perform the option chosen by the user.
+*/
+
 package ExtraPracticeProgram;
 
 import java.util.Arrays;

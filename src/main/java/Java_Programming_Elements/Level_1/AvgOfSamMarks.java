@@ -1,3 +1,7 @@
+/*
+Problem: Calculate the average of Sam's marks.
+*/
+
 public class AvgOfSamMarks {
     public static void main(String[] args){
 

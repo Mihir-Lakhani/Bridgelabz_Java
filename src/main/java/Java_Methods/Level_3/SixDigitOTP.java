@@ -1,3 +1,7 @@
+/*
+Problem: Generate six-digit one-time passwords.
+*/
+
 package Java_Methods.Level_3;
 
 import java.util.Arrays;

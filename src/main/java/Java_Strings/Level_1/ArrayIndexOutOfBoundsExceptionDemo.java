@@ -1,3 +1,7 @@
+/*
+Problem: Show what happens when an array index is outside its valid range.
+*/
+
 package Java_Strings.Level_1;
 
 import java.util.Scanner;

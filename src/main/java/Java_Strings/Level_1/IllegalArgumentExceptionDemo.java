@@ -1,3 +1,7 @@
+/*
+Problem: Show how an invalid argument can cause an exception.
+*/
+
 package Java_Strings.Level_1;
 
 import java.util.Scanner;

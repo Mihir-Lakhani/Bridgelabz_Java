@@ -1,3 +1,7 @@
+/*
+Problem: Find the length of a string without using its length method.
+*/
+
 package Java_Strings.Level_2;
 
 import java.util.Scanner;

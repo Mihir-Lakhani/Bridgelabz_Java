@@ -1,3 +1,7 @@
+/*
+Problem: Find the shortest, tallest, and average heights in a group.
+*/
+
 package Java_Methods.Level_3;
 
 import Java_Arrays.Level_2.FindTheBMI;

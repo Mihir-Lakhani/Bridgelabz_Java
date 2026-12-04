@@ -1,3 +1,7 @@
+/*
+Problem: Play rock, paper, scissors and show the winner.
+*/
+
 package Java_Strings.Level_2;
 
 import java.util.Scanner;

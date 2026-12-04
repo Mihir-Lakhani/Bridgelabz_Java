@@ -1,3 +1,7 @@
+/*
+Problem: Check each character and identify its type.
+*/
+
 import java.util.Scanner;
 
 public class CharacterType {

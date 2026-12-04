@@ -1,3 +1,7 @@
+/*
+Problem: Remove extra spaces from the start and end of a string.
+*/
+
 import java.util.Scanner;
 
 public class MyTrim {

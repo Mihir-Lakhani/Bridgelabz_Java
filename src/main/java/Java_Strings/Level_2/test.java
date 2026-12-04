@@ -1,3 +1,7 @@
+/*
+Problem: Practice the string operations shown in this program.
+*/
+
 package Java_Strings.Level_2;
 
 import java.util.Arrays;

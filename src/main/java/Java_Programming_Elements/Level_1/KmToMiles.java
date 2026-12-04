@@ -1,3 +1,7 @@
+/*
+Problem: Convert a distance from kilometers to miles.
+*/
+
 public class KmToMiles {
     public static void main(String[] args){
 

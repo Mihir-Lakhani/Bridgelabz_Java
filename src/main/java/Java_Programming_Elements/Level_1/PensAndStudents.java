@@ -1,3 +1,7 @@
+/*
+Problem: Divide pens among students and show the remainder.
+*/
+
 public class PensAndStudents {
     public static void main(String[] args){
 

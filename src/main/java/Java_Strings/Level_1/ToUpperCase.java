@@ -1,3 +1,7 @@
+/*
+Problem: Convert lowercase letters in a string to uppercase letters.
+*/
+
 package Java_Strings.Level_1;
 
 import java.util.Scanner;

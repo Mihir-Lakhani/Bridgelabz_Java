@@ -1,3 +1,7 @@
+/*
+Problem: Show what happens when text cannot be converted to a number.
+*/
+
 package Java_Strings.Level_1;
 
 import java.util.Scanner;

@@ -1,3 +1,7 @@
+/*
+Problem: Check whether the entered age allows a person to vote.
+*/
+
 package Java_Strings.Level_2;
 
 public class VotingCheck {
