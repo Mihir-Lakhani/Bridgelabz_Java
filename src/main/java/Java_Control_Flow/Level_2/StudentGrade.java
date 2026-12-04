@@ -1,6 +1,9 @@
 /*
 A program to input Physics, Chemistry and Maths marks,
 calculate the average and display the Grade and Remarks.
+Input: Values entered by the user.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
  */
 
 package Java_Control_Flow.Level_2;

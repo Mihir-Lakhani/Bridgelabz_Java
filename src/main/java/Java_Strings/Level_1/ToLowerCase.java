@@ -1,5 +1,8 @@
 /*
 Problem: Convert uppercase letters in a string to lowercase letters.
+Input: Values entered by the user.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
 */
 
 package Java_Strings.Level_1;

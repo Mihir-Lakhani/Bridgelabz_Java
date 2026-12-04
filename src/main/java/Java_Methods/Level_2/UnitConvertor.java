@@ -1,6 +1,9 @@
 /*
 4. 5. 6. Create a UnitConvertor utility class with static methods
 for different unit conversions.
+Input: Values entered by the user.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
  */
 
 package Java_Methods.Level_2;

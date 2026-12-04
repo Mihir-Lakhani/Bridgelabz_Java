@@ -1,5 +1,8 @@
 /*
 2. Sum of n Natural Numbers using Recursion
+Input: Values entered by the user.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
  */
 
 package Java_Methods.Level_2;

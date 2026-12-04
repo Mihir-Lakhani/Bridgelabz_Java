@@ -1,5 +1,8 @@
 /*
 Problem: Show a menu repeatedly and perform the option chosen by the user.
+Input: Values entered by the user.
+Work: Choose a case and run its steps.
+Result: The answer is printed in the console.
 */
 
 package ExtraPracticeProgram;

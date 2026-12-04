@@ -14,6 +14,9 @@
     Write a Method to find the inverse of a 2x2 matrix
     Write a Method to find the inverse of a 3x3 matrix
     Write a Method to display a matrix
+Input: Values entered by the user.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_Methods.Level_3;

@@ -1,6 +1,9 @@
 /*
 8. Create a program to find the youngest friends among 3 Amar, Akbar and Anthony
 based on their ages and tallest among the friends based on their heights and display it
+Input: Values entered by the user.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 

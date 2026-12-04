@@ -1,5 +1,8 @@
 /*
 Problem: Count vowels and consonants in a string.
+Input: Values entered by the user.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
 */
 
 package ExtraPracticeProgram.JavaStringsPracticeProblems;

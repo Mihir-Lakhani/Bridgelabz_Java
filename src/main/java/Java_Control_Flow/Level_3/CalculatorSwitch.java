@@ -1,6 +1,9 @@
 /*
 A program to create a basic calculator
 using switch case.
+Input: Values entered by the user.
+Work: Choose a case and run its steps.
+Result: The answer is printed in the console.
  */
 
 package Java_Control_Flow.Level_3;

@@ -5,6 +5,9 @@
     Write a method to generate random 2-digit scores for Physics, Chemistry, and Math (PCM) for the students and return the scores. This method returns a 2D array with PCM scores for all students
     Write a Method to calculate the total, average, and percentages for each student and return a 2D array with the corresponding values. Please ensure to round off the values to 2 Digits using the Math.round() method.
     Finally, write a Method to display the scorecard of all students with their scores, total, average, and percentage in a tabular format using "\t".
+Input: Values entered by the user.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_Methods.Level_3;

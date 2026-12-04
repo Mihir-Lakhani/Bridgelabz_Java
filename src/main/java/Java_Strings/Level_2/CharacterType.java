@@ -1,5 +1,8 @@
 /*
 Problem: Check each character and identify its type.
+Input: Values entered by the user.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
 */
 
 import java.util.Scanner;

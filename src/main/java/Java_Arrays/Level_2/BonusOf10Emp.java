@@ -1,6 +1,9 @@
 /*
 1. Create a program to find the bonus of 10 employees based on their years of service
 and the total bonus amount the company Zara has to pay, along with the old and new salary.
+Input: Values entered by the user.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_Arrays.Level_2;

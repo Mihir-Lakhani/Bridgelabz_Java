@@ -2,6 +2,9 @@
 9. Rewrite the MarksAndAvgOfStudents program to store the marks of the students in physics, chemistry, and maths
 in a 2D array and then compute the percentage and grade
 
+Input: Values entered by the user.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_Arrays.Level_2;

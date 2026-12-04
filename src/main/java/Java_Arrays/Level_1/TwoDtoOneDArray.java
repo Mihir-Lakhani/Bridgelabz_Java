@@ -1,5 +1,8 @@
 /*
 A program to convert a 2D Array to 1D Array
+Input: Values entered by the user.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_Arrays.Level_1;

@@ -1,6 +1,9 @@
 /*
 A program to check if the first, second, or third number is the largest of the three.
 
+Input: Values entered by the user.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
  */
 
 package Java_Control_Flow.Level_1;

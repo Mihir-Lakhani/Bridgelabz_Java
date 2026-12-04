@@ -1,6 +1,9 @@
 /*
 8. Create a program to take input marks of students in 3 subjects physics, chemistry, and maths.
 Compute the percentage and then calculate the grade.
+Input: Values entered by the user.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
  */
 
 package Java_Arrays.Level_2;
