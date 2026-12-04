@@ -1,5 +1,8 @@
 /*
 Problem: Show how the factory design pattern works with a small example.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
 */
 
 package Java_DesignPatterns.FactoryDesign.FactoryMethodPattern;

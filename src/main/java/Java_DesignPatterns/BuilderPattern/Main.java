@@ -1,5 +1,8 @@
 /*
-Problem: Show how the builder pattern pattern works with a small example.
+Problem: Show how the builder pattern works with a small example.
+Input: Sample values created in the main method.
+Work: Create objects and call their methods.
+Result: The answer is printed in the console.
 */
 
 package Java_DesignPatterns.BuilderPattern;

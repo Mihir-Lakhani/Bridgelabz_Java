@@ -1,5 +1,8 @@
 /*
 Problem: Demonstrate cab invoice generator with a small Java program.
+Input: Values passed to a constructor or method.
+Work: Go through the values one step at a time.
+Result: Other classes can read or use the result.
 */
 
 package TDD;

@@ -1,5 +1,8 @@
 /*
 Problem: Show how the abstract factory pattern works with a small example.
+Input: Values entered by the user.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
 */
 
 package Java_DesignPatterns.AbstractFactory;

@@ -1,5 +1,8 @@
 /*
-Problem: Show how the strategy pattern pattern works with a small example.
+Problem: Show how the strategy pattern works with a small example.
+Input: Values entered by the user.
+Work: Follow the behavior required by an interface.
+Result: The answer is printed in the console.
 */
 
 package Java_DesignPatterns.StrategyPattern;

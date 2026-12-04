@@ -1,5 +1,8 @@
 /*
-Problem: Show how the template method pattern pattern works with a small example.
+Problem: Show how the template method pattern works with a small example.
+Input: Sample values created in the main method.
+Work: Reuse behavior from a parent class.
+Result: The answer is printed in the console.
 */
 
 package Java_DesignPatterns.TemplateMethodPattern;

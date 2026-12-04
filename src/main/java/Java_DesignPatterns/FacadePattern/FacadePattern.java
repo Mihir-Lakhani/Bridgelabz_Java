@@ -1,6 +1,9 @@
 /*
  * Problem: Make one simple method for a bank transfer.
  * The facade calls the account, balance, and transfer services in order.
+ * Input: Sample values created in the main method.
+ * Work: Create objects and call their methods.
+ * Result: The answer is printed in the console.
  */
 package Java_DesignPatterns.FacadePattern;
 

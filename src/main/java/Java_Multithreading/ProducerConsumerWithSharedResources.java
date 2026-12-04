@@ -1,5 +1,8 @@
 /*
 Problem: Demonstrate producer consumer with shared resources with a small Java program.
+Input: Values entered by the user.
+Work: Go through the values one step at a time.
+Result: The answer is printed in the console.
 */
 
 package Java_Multithreading;
