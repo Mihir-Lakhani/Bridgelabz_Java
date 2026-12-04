@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for lrucache using linked hash map.
+Problem: Use a collection to solve the lrucache using linked hash map problem.
 */
 
 // Syllabus practical: Evict the least recently accessed entry.
@@ -15,11 +15,13 @@ public class LRUCacheUsingLinkedHashMap {
             if (limit <= 0) throw new IllegalArgumentException("Limit");
             this.limit = limit;
         }
+        // Remove eldest entry.
         protected boolean removeEldestEntry(Map.Entry<K, V> eldest) {
             return size() > limit;
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         LruCache<String, Integer> cache = new LruCache<>(2);
         cache.put("A", 1); cache.put("B", 2);

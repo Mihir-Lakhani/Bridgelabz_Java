@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for remove null values.
+Problem: Use a collection to solve the remove null values problem.
 */
 
 // Syllabus practical: Remove nulls with a predicate.

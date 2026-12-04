@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for stream practice.
+Problem: Use a stream to demonstrate stream practice.
 */
 
 package Java_Streams;
@@ -8,6 +8,7 @@ import java.util.*;
 import java.util.stream.*;
 
 public class StreamPractice {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         // 1. List source → collect() terminal operation

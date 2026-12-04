@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for generate binary numbers.
+Problem: Use a collection to solve the generate binary numbers problem.
 */
 
 package Java_Collections.Queue;
@@ -14,6 +14,7 @@ public class GenerateBinaryNumbers {
         if (n <= 0) return result;
         Queue<String> queue = new ArrayDeque<>();
         queue.offer("1");
+        // Try each value in the chosen range.
         for (int i = 0; i < n; i++) {
             String value = queue.remove();
             result.add(value);
@@ -23,6 +24,7 @@ public class GenerateBinaryNumbers {
         return result;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         System.out.println(generate(5));
     }

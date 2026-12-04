@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for key with highest value.
+Problem: Use a collection to solve the key with highest value problem.
 */
 
 package Java_Collections.Map;
@@ -12,6 +12,7 @@ public class KeyWithHighestValue {
     static String highestValueKey(Map<String, Integer> values) {
         String best = null;
         int maximum = Integer.MIN_VALUE;
+        // Visit each entry in values.
         for (Map.Entry<String, Integer> entry : values.entrySet()) {
             if (best == null || entry.getValue() > maximum) {
                 best = entry.getKey();
@@ -21,6 +22,7 @@ public class KeyWithHighestValue {
         return best; // null for an empty map; input keys and values are non-null.
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         Map<String, Integer> values = new LinkedHashMap<>();
         values.put("A", 10);

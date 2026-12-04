@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for database transaction resources.
+Problem: Show how database transaction resources works with exception handling.
 */
 
 package Java_ExceptionHandling;
@@ -28,11 +28,14 @@ public class DatabaseTransactionResources {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Run this work while handling possible errors.
         try (DatabaseConnection connection = new DatabaseConnection();
              DatabaseTransaction transaction = new DatabaseTransaction()) {
             System.out.println("Updating account balance");
             throw new RuntimeException("Update failed");
+        // Handle the error and show what went wrong.
         } catch (RuntimeException e) {
             System.out.println("Handled: " + e.getMessage());
         }

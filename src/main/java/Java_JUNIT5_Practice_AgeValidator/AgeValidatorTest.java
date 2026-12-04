@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for age validator test.
+Problem: Demonstrate age validator test in a small Java program.
 */
 
 package Java_JUNIT5_Practice_AgeValidator;

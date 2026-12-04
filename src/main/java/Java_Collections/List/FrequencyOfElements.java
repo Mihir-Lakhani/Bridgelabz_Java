@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for frequency of elements.
+Problem: Use a collection to solve the frequency of elements problem.
 */
 
 package Java_Collections.List;
@@ -15,6 +15,7 @@ public class FrequencyOfElements {
         return counts;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         System.out.println(frequencies(Arrays.asList("apple", "banana", "apple", "orange")));
     }

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for students main.
+Problem: Use a stream to demonstrate students main.
 */
 
 package Java_Streams.DisplayAllStudentNames;
@@ -7,6 +7,7 @@ package Java_Streams.DisplayAllStudentNames;
 import java.util.*;
 
 public class StudentsMain {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         List<Student> students = new ArrayList<>();

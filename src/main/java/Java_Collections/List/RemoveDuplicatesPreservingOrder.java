@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for remove duplicates preserving order.
+Problem: Use a collection to solve the remove duplicates preserving order problem.
 */
 
 package Java_Collections.List;

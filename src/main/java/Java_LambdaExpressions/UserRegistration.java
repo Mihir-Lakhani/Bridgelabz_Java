@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for user registration.
+Problem: Check registration values using lambda expressions.
 */
 
 package Java_LambdaExpressions;
@@ -43,8 +43,11 @@ public class UserRegistration {
         return firstValid && lastValid && emailValid && mobileValid && passwordValid;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Compare the text values.
         if (args.length > 0 && args[0].equals("--interactive")) {
+            // Read input from the keyboard.
             Scanner scanner = new Scanner(System.in);
             System.out.println("First name:");
             String first = scanner.nextLine();

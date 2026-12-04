@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for password validation.
+Problem: Use a regular expression to demonstrate password validation.
 */
 
 package Java_Regex;
@@ -15,6 +15,7 @@ public class PasswordValidation {
         boolean hasDigit = password.matches(".*[0-9].*");
         int specialCharacters = 0;
 
+        // Go through the items one at a time.
         for (int i = 0; i < password.length(); i++) {
             char character = password.charAt(i);
             if (!Character.isLetterOrDigit(character)) {
@@ -25,6 +26,7 @@ public class PasswordValidation {
         return hasUppercase && hasDigit && specialCharacters == 1;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         System.out.println(isValidPassword("Mango123!"));
         System.out.println(isValidPassword("mango123"));

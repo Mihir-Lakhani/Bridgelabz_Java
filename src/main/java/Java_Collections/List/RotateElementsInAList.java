@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for rotate elements in alist.
+Problem: Use a collection to solve the rotate elements in alist problem.
 */
 
 package Java_Collections.List;
@@ -16,12 +16,14 @@ public class RotateElementsInAList {
         rotated.addAll(list.subList(shift, list.size()));
         rotated.addAll(list.subList(0, shift));
         ListIterator<T> iterator = list.listIterator();
+        // Visit each value in rotated.
         for (T value : rotated) {
             iterator.next();
             iterator.set(value);
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         List<Integer> numbers = new ArrayList<>(Arrays.asList(10, 20, 30, 40, 50));
         rotateLeft(numbers, 2);

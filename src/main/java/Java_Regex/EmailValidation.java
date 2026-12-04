@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for email validation.
+Problem: Use a regular expression to demonstrate email validation.
 */
 
 package Java_Regex;
@@ -11,6 +11,7 @@ public class EmailValidation {
         return email != null && email.matches(pattern);
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         String[] emails = {
                 "abc.xyz@bl.co.in",
@@ -19,6 +20,7 @@ public class EmailValidation {
                 "abc@.com"
         };
 
+        // Visit each email in emails.
         for (String email : emails) {
             System.out.println(email + " -> " + isValidEmail(email));
         }

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for dynamc online market place.
+Problem: Use generic types to build a simple dynamc online market place example.
 */
 
 package Java_Generics;
@@ -70,6 +70,7 @@ public class DynamcOnlineMarketPlace {
         product.price = discountedPrice;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         Product<BookCategory> book = new Product<>("Java Book", 500, new BookCategory());
         Product<ClothingCategory> shirt = new Product<>("Shirt", 1000, new ClothingCategory());
@@ -83,6 +84,7 @@ public class DynamcOnlineMarketPlace {
         applyDiscount(book, 10);
         applyDiscount(shirt, 20);
         applyDiscount(phone, 5);
+        // Visit each product in catalog.
         for (Product<?> product : catalog) {
             product.display();
         }

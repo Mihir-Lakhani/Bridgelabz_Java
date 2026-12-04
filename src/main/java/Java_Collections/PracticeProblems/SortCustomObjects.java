@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for sort custom objects.
+Problem: Use a collection to solve the sort custom objects problem.
 */
 
 package Java_Collections.PracticeProblems;
@@ -30,6 +30,7 @@ public class SortCustomObjects {
         public String toString() { return id + ":" + name + ":" + score; }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         List<Student> students = new ArrayList<>(Arrays.asList(new Student(3, "Shrey", 90),
                 new Student(1, "Mihir", 85), new Student(2, "Asha", 90)));

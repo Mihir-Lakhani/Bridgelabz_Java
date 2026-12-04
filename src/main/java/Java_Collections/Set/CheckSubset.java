@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for check subset.
+Problem: Use a collection to solve the check subset problem.
 */
 
 package Java_Collections.Set;
@@ -13,6 +13,7 @@ public class CheckSubset {
         return superset.containsAll(subset);
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         Set<Integer> subset = new HashSet<>(Arrays.asList(2, 3));
         Set<Integer> superset = new HashSet<>(Arrays.asList(1, 2, 3, 4));

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for reverse alist.
+Problem: Use a collection to solve the reverse alist problem.
 */
 
 package Java_Collections.List;
@@ -10,6 +10,7 @@ import java.util.*;
 public class ReverseAList {
 
     static <T> void reverseArrayList(ArrayList<T> list) {
+        // Go through the items one at a time.
         for (int left = 0, right = list.size() - 1; left < right; left++, right--) {
             T temp = list.get(left);
             list.set(left, list.get(right));
@@ -28,6 +29,7 @@ public class ReverseAList {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         ArrayList<Integer> arrayList = new ArrayList<>(Arrays.asList(1, 2, 3, 4, 5));
         LinkedList<Integer> linkedList = new LinkedList<>(arrayList);

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for student.
+Problem: Use a stream to demonstrate student.
 */
 
 package Java_Streams.DisplayAllStudentNames;
@@ -16,14 +16,17 @@ class Student {
         this.marks = marks;
     }
 
+    // Return first name.
     public String getFirstName() {
         return firstName;
     }
 
+    // Return last name.
     public String getLastName() {
         return lastName;
     }
 
+    // Return marks.
     public int getMarks() {
         return marks;
     }

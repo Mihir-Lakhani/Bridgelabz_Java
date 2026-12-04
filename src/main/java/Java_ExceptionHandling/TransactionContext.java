@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for transaction context.
+Problem: Show how transaction context works with exception handling.
 */
 
 package Java_ExceptionHandling;
@@ -11,13 +11,16 @@ public class TransactionContext {
     }
 
     static void processWithContext(String transactionId) throws TransactionException {
+        // Run this work while handling possible errors.
         try {
             processTransaction(transactionId);
+        // Handle the error and show what went wrong.
         } catch (TransactionException e) {
             throw new TransactionException("Transaction " + transactionId + " failed: " + e.getMessage(), e);
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         try {
             processWithContext("TX-1001");

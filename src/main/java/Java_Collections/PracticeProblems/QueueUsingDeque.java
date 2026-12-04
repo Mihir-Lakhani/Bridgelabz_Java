@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for queue using deque.
+Problem: Use a collection to solve the queue using deque problem.
 */
 
 // Syllabus practical: FIFO end choices.

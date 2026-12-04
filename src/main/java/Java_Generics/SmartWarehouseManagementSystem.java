@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for smart warehouse management system.
+Problem: Use generic types to build a simple smart warehouse management system example.
 */
 
 package Java_Generics;
@@ -56,12 +56,14 @@ public class SmartWarehouseManagementSystem {
     }
 
     static void display(List<? extends WarehouseItem> items){
+        // Visit each item in items.
         for(WarehouseItem item : items){
             System.out.println(item.name);
         }
     }
 
 
+    // Run the example and print its result.
     public static void main(String[] args){
         Storage<Electronics> electronics = new Storage<>();
         electronics.add(new Electronics("Laptop"));

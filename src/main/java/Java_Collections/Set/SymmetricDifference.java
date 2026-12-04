@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for symmetric difference.
+Problem: Use a collection to solve the symmetric difference problem.
 */
 
 package Java_Collections.Set;
@@ -18,6 +18,7 @@ public class SymmetricDifference {
         return result;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         Set<Integer> first = new LinkedHashSet<>(Arrays.asList(1, 2, 3));
         Set<Integer> second = new LinkedHashSet<>(Arrays.asList(3, 4, 5));

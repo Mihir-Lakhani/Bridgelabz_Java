@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for duplicate words in astring.
+Problem: Use a collection to solve the duplicate words in astring problem.
 */
 
 // Syllabus practical: Count tokens and select repeated words.
@@ -8,6 +8,7 @@ package Java_Collections.PracticeProblems;
 import java.util.*;
 
 public class DuplicateWordsInAString {
+    // Run the example and print its result.
     public static void main(String[] args) {
         String input = "Java is fun. Java is useful!";
         Map<String, Integer> counts = new LinkedHashMap<>();

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for main.
+Problem: Show how main works with exception handling.
 */
 
 package Java_ExceptionHandling;
@@ -25,11 +25,14 @@ public class Main {
         throw new UserNotFoundException("User was not found: " + username);
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Run this work while handling possible errors.
         try {
             registerUser("Mihir");
             registerUser("Rishika");
             registerUser("Mihir");
+        // Handle the error and show what went wrong.
         } catch (UserAlreadyExistsException e) {
             System.out.println(e.getMessage());
         }

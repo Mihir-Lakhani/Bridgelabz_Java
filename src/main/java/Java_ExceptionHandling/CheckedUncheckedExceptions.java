@@ -16,12 +16,16 @@ public class CheckedUncheckedExceptions {
         return 100 / number;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         String[] inputs = {"5", "0", "hello", ""};
 
+        // Visit each input in inputs.
         for (String input : inputs) {
+            // Run this work while handling possible errors.
             try {
                 System.out.println(input + " -> " + processData(input));
+            // Handle the error and show what went wrong.
             } catch (IOException e) {
                 System.out.println("Checked exception: " + e.getMessage());
             } catch (NumberFormatException | ArithmeticException e) {

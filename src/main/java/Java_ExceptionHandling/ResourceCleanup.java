@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for resource cleanup.
+Problem: Show how resource cleanup works with exception handling.
 */
 
 package Java_ExceptionHandling;
@@ -22,9 +22,12 @@ public class ResourceCleanup {
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Run this work while handling possible errors.
         try (SimpleConnection connection = new SimpleConnection()) {
             connection.runTask();
+        // Handle the error and show what went wrong.
         } catch (RuntimeException e) {
             System.out.println("Handled: " + e.getMessage());
         }

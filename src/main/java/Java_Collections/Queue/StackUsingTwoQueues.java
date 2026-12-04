@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for stack using two queues.
+Problem: Use a collection to solve the stack using two queues problem.
 */
 
 package Java_Collections.Queue;
@@ -15,6 +15,7 @@ public class StackUsingTwoQueues {
 
         void push(T value) {
             helper.offer(value);
+            // Repeat until the stopping condition is reached.
             while (!active.isEmpty()) helper.offer(active.remove());
             Queue<T> temporary = active;
             active = helper;
@@ -26,6 +27,7 @@ public class StackUsingTwoQueues {
         boolean isEmpty() { return active.isEmpty(); }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         TwoQueueStack<Integer> stack = new TwoQueueStack<>();
         stack.push(1);

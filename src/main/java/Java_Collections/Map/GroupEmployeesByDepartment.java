@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for group employees by department.
+Problem: Use a collection to solve the group employees by department problem.
 */
 
 package Java_Collections.Map;
@@ -24,12 +24,14 @@ public class GroupEmployeesByDepartment {
 
     static Map<Department, List<Employee>> group(List<Employee> employees) {
         Map<Department, List<Employee>> result = new LinkedHashMap<>();
+        // Visit each employee in employees.
         for (Employee employee : employees) {
             result.computeIfAbsent(employee.department, key -> new ArrayList<>()).add(employee);
         }
         return result;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         List<Employee> employees = Arrays.asList(new Employee("Alice", Department.HR),
                 new Employee("Bob", Department.IT), new Employee("Carol", Department.HR));

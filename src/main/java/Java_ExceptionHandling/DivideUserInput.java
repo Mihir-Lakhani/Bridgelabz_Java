@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for divide user input.
+Problem: Show how divide user input works with exception handling.
 */
 
 package Java_ExceptionHandling;
@@ -8,9 +8,11 @@ import java.util.*;
 
 
 public class DivideUserInput {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
 
+        // Read input from the keyboard.
         Scanner sc = new Scanner(System.in);
 
         try{

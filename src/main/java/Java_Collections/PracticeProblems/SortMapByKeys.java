@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for sort map by keys.
+Problem: Use a collection to solve the sort map by keys problem.
 */
 
 // Syllabus practical: TreeMap creates a key-sorted view of copied associations.

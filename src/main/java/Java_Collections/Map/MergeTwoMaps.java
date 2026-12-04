@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for merge two maps.
+Problem: Use a collection to solve the merge two maps problem.
 */
 
 package Java_Collections.Map;
@@ -15,6 +15,7 @@ public class MergeTwoMaps {
         return result;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         Map<String, Integer> first = new LinkedHashMap<>();
         first.put("A", 1);

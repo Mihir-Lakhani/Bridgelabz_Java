@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for contact.
+Problem: Use a stream to demonstrate contact.
 */
 
 package Java_Streams.AddressBookSystem;

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for banking system.
+Problem: Use a collection to solve the banking system problem.
 */
 
 package Java_Collections.Map;
@@ -29,6 +29,7 @@ public class BankingSystem {
     }
 
     void processWithdrawals() {
+        // Repeat until the stopping condition is reached.
         while (!requests.isEmpty()) {
             Request request = requests.remove();
             Long balance = accounts.get(request.account);
@@ -43,12 +44,14 @@ public class BankingSystem {
 
     Map<Long, List<String>> sortedByBalance() {
         Map<Long, List<String>> result = new TreeMap<>();
+        // Visit each account in new.
         for (String account : new TreeSet<>(accounts.keySet())) {
             result.computeIfAbsent(accounts.get(account), balance -> new ArrayList<>()).add(account);
         }
         return result;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         BankingSystem bank = new BankingSystem();
         bank.addAccount("A", 1000);

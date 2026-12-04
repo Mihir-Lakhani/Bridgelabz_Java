@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for hospital triage system.
+Problem: Use a collection to solve the hospital triage system problem.
 */
 
 package Java_Collections.Queue;
@@ -31,12 +31,14 @@ public class HospitalTriageSystem {
 
     Patient treatNext() { return patients.poll(); }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         HospitalTriageSystem hospital = new HospitalTriageSystem();
         hospital.admit("John", 3);
         hospital.admit("Alice", 5);
         hospital.admit("Bob", 2);
         Patient next;
+        // Repeat until the stopping condition is reached.
         while ((next = hospital.treatNext()) != null) System.out.println(next.name);
     }
 }

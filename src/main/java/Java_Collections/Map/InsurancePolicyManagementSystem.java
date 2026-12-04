@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for insurance policy management system.
+Problem: Use a collection to solve the insurance policy management system problem.
 */
 
 package Java_Collections.Map;
@@ -23,6 +23,7 @@ public class InsurancePolicyManagementSystem {
 
     private void rebuildExpiryIndex() {
         byExpiry.clear();
+        // Visit each policy in insertion order.
         for (Policy policy : insertionOrder.values()) {
             byExpiry.computeIfAbsent(policy.expiry, date -> new ArrayList<>()).add(policy);
         }
@@ -32,6 +33,7 @@ public class InsurancePolicyManagementSystem {
 
     List<Policy> expiringSoon(LocalDate today) {
         List<Policy> result = new ArrayList<>();
+        // Visit each group in by expiry.
         for (List<Policy> group : byExpiry.subMap(today, true, today.plusDays(30), true).values()) {
             result.addAll(group);
         }
@@ -49,6 +51,7 @@ public class InsurancePolicyManagementSystem {
     int removeExpired(LocalDate today) {
         int removed = 0;
         Iterator<Policy> iterator = insertionOrder.values().iterator();
+        // Repeat until the stopping condition is reached.
         while (iterator.hasNext()) {
             Policy policy = iterator.next();
             if (policy.expiry.isBefore(today)) {
@@ -61,6 +64,7 @@ public class InsurancePolicyManagementSystem {
         return removed;
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         InsurancePolicyManagementSystem system = new InsurancePolicyManagementSystem();
         LocalDate today = LocalDate.now();

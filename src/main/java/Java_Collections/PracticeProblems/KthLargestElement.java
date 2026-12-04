@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for kth largest element.
+Problem: Use a collection to solve the kth largest element problem.
 */
 
 // Syllabus practical: Maintain a min-heap of the k largest occurrences.
@@ -13,6 +13,7 @@ public class KthLargestElement {
             throw new IllegalArgumentException("Invalid k");
         }
         Queue<Integer> heap = new PriorityQueue<>();
+        // Visit each value in values.
         for (int value : values) {
             heap.offer(value);
             if (heap.size() > k) heap.poll();
@@ -20,6 +21,7 @@ public class KthLargestElement {
         return heap.element();
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         int[] values = {3, 1, 5, 5, 2};
         System.out.println(kthLargest(values, 2));

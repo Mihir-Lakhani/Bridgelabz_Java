@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for address book.
+Problem: Use a stream to demonstrate address book.
 */
 
 package Java_Streams.AddressBookSystem;
@@ -24,7 +24,9 @@ public class AddressBook {
     }
 
     public Contact find(String first, String last) {
+        // Visit each contact in contacts.
         for (Contact contact : contacts) {
+            // Compare the text values.
             if (contact.firstName.equals(first) && contact.lastName.equals(last)) {
                 return contact;
             }
@@ -51,6 +53,7 @@ public class AddressBook {
         return contacts.remove(contact);
     }
 
+    // Return contacts.
     public List<Contact> getContacts() {
         return contacts;
     }

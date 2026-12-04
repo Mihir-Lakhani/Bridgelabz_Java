@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for shopping cart.
+Problem: Use a collection to solve the shopping cart problem.
 */
 
 package Java_Collections.Map;
@@ -28,6 +28,7 @@ public class ShoppingCart {
         return result; // Equal-price products are all retained.
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         ShoppingCart shopping = new ShoppingCart();
         shopping.addProduct("Book", 1000);

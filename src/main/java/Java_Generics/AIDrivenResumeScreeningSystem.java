@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for aidriven resume screening system.
+Problem: Use generic types to build a simple aidriven resume screening system example.
 */
 
 package Java_Generics;
@@ -51,10 +51,13 @@ public class AIDrivenResumeScreeningSystem {
         return matches;
     }
 
+    // Display roles.
     static void displayRoles(List<? extends JobRole> roles) {
+        // Visit each role in roles.
         for (JobRole role : roles) System.out.println(role.name());
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         Resume<SoftwareEngineer> engineer = new Resume<>("Mihir",
                 new SoftwareEngineer(), Arrays.asList("Java", "SQL", "Git"));

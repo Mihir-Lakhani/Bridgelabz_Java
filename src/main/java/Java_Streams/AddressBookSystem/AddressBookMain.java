@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for address book main.
+Problem: Use a stream to demonstrate address book main.
 */
 
 package Java_Streams.AddressBookSystem;
@@ -13,12 +13,15 @@ public class AddressBookMain {
         if (contacts.isEmpty()) {
             System.out.println("No contacts found");
         }
+        // Visit each contact in contacts.
         for (Contact contact : contacts) {
             System.out.println(contact);
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
+        // Read input from the keyboard.
         Scanner scanner = new Scanner(System.in);
         System.out.println("Welcome to Address Book System");
 

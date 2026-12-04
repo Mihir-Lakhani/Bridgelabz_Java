@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for circular buffer simulation.
+Problem: Use a collection to solve the circular buffer simulation problem.
 */
 
 package Java_Collections.Queue;
@@ -30,6 +30,7 @@ public class CircularBufferSimulation {
         }
 
         Integer remove() {
+            // Handle zero separately.
             if (size == 0) return null;
             int value = data[head];
             head = (head + 1) % data.length;
@@ -39,11 +40,13 @@ public class CircularBufferSimulation {
 
         List<Integer> values() {
             List<Integer> result = new ArrayList<>();
+            // Go through the items one at a time.
             for (int i = 0; i < size; i++) result.add(data[(head + i) % data.length]);
             return result;
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         CircularBuffer buffer = new CircularBuffer(3);
         buffer.add(1);

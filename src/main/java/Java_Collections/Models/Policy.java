@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for policy.
+Problem: Use a collection to solve the policy problem.
 */
 
 package Java_Collections.Models;

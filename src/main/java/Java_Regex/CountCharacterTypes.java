@@ -1,11 +1,12 @@
 /*
-Problem: Write a Java program for count character types.
+Problem: Use a regular expression to demonstrate count character types.
 */
 
 package Java_Regex;
 
 public class CountCharacterTypes {
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         String text = "Java 17!";
         int uppercase = 0;
@@ -13,6 +14,7 @@ public class CountCharacterTypes {
         int digits = 0;
         int special = 0;
 
+        // Go through the items one at a time.
         for (int i = 0; i < text.length(); i++) {
             char character = text.charAt(i);
             if (Character.isUpperCase(character)) {

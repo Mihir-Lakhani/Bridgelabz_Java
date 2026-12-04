@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for personalized meal planner.
+Problem: Use generic types to build a simple personalized meal planner example.
 */
 
 package Java_Generics;
@@ -22,10 +22,13 @@ public class PersonalizedMealPlanner {
         final List<String> ingredients = new ArrayList<>();
 
         BasicMeal(String name) { this.name = name; }
+        // Return name.
         public String getName() { return name; }
+        // Return ingredients.
         public List<String> getIngredients() { return ingredients; }
         abstract String category();
 
+        // Add ingredients.
         public void addIngredients() {
             System.out.println(name + " | " + category() + " --> preparing the meal");
         }
@@ -54,6 +57,7 @@ public class PersonalizedMealPlanner {
     static class Meal<T extends MealPlan> {
         final T plan;
         Meal(T plan) { this.plan = plan; }
+        // Return plan.
         public T getPlan() { return plan; }
 
         void prepare() {
@@ -69,6 +73,7 @@ public class PersonalizedMealPlanner {
             System.out.println("A meal needs a name and ingredients");
             return null;
         }
+        // Visit each ingredient in plan.
         for (String ingredient : plan.getIngredients()) {
             if (ingredient == null || ingredient.trim().isEmpty()) {
                 System.out.println("Ingredients cannot be blank");
@@ -78,6 +83,7 @@ public class PersonalizedMealPlanner {
         return new Meal<>(plan);
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         VegetarianMeal v1 = new VegetarianMeal("Pasta");
         v1.ingredients.add("Macaroni");

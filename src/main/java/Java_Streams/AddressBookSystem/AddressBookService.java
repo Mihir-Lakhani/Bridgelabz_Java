@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for address book service.
+Problem: Use a stream to demonstrate address book service.
 */
 
 package Java_Streams.AddressBookSystem;
@@ -21,10 +21,12 @@ public class AddressBookService {
         return true;
     }
 
+    // Return book.
     public AddressBook getBook(String name) {
         return books.get(name);
     }
 
+    // Add contact.
     public boolean addContact(String bookName, Contact contact) {
         AddressBook book = books.get(bookName);
         if (book == null) {
@@ -36,6 +38,7 @@ public class AddressBookService {
     // Combine contacts using a simple loop instead of nested streams.
     public List<Contact> getAllContacts() {
         List<Contact> allContacts = new ArrayList<>();
+        // Visit each book in books.
         for (AddressBook book : books.values()) {
             allContacts.addAll(book.getContacts());
         }
@@ -99,6 +102,7 @@ public class AddressBookService {
                 .collect(Collectors.toList());
     }
 
+    // Sort by state.
     public List<Contact> sortByState(String bookName) {
         AddressBook book = books.get(bookName);
         if (book == null) {
@@ -109,6 +113,7 @@ public class AddressBookService {
                 .collect(Collectors.toList());
     }
 
+    // Sort by zip.
     public List<Contact> sortByZip(String bookName) {
         AddressBook book = books.get(bookName);
         if (book == null) {

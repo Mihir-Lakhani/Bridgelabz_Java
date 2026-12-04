@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for find the minimum and maximum even numbers.
+Problem: Use a stream to demonstrate find the minimum and maximum even numbers.
 */
 
 package Java_Streams;
@@ -8,6 +8,7 @@ import java.util.*;
 
 
 public class FindTheMinimumAndMaximumEvenNumbers {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         List<Integer> list = new ArrayList<>(List.of(9, 14, 3, 8, 20, 5, 2));

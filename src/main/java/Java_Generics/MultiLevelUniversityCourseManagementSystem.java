@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for multi level university course management system.
+Problem: Use generic types to build a simple multi level university course management system example.
 */
 
 package Java_Generics;
@@ -58,12 +58,14 @@ public class MultiLevelUniversityCourseManagementSystem {
     }
 
     static void Display(List<? extends CourseType> courses){
+        // Visit each course in courses.
         for(CourseType course : courses){
             System.out.println(course.name + " | Evaluation: " + course.evaluation());
         }
 
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         Course<ExamCourse> eCourses = new Course<>("Computer Science");

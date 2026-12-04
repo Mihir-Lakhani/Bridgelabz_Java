@@ -8,6 +8,7 @@ public class TransactionExceptionTypes {
 
     static void processTransaction(String account, int amount)
             throws InsufficientFundsException, InvalidAccountException {
+        // Compare the text values.
         if (!account.equals("A-100")) {
             throw new InvalidAccountException("Account does not exist");
         }
@@ -19,14 +20,17 @@ public class TransactionExceptionTypes {
 
     static void processWithContext(String transactionId, String account, int amount)
             throws TransactionProcessingException {
+        // Run this work while handling possible errors.
         try {
             processTransaction(account, amount);
+        // Handle the error and show what went wrong.
         } catch (InsufficientFundsException | InvalidAccountException e) {
             throw new TransactionProcessingException(
                     "Transaction " + transactionId + " failed: " + e.getMessage(), e);
         }
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         try {
             processWithContext("TX-2001", "A-100", 900);

@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for stack using deque.
+Problem: Use a collection to solve the stack using deque problem.
 */
 
 // Syllabus practical: LIFO end choices.

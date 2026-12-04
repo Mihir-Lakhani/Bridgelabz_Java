@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for check equal sets.
+Problem: Use a collection to solve the check equal sets problem.
 */
 
 package Java_Collections.Set;
@@ -13,6 +13,7 @@ public class CheckEqualSets {
         return first.equals(second);
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         Set<Integer> first = new HashSet<>(Arrays.asList(1, 2, 3));
         Set<Integer> second = new LinkedHashSet<>(Arrays.asList(3, 2, 1));

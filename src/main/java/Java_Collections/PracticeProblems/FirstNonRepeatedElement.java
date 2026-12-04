@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for first non repeated element.
+Problem: Use a collection to solve the first non repeated element problem.
 */
 
 // Syllabus practical: Count first, then find the first count-one key.
@@ -9,6 +9,7 @@ import java.util.*;
 import java.util.stream.*;
 
 public class FirstNonRepeatedElement {
+    // Run the example and print its result.
     public static void main(String[] args) {
         List<String> input = Arrays.asList("A", "B", "A", "C", "D", "C");
         Map<String, Integer> counts = new LinkedHashMap<>();

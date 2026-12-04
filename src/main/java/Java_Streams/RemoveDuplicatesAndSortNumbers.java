@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for remove duplicates and sort numbers.
+Problem: Use a stream to demonstrate remove duplicates and sort numbers.
 */
 
 package Java_Streams;
@@ -9,6 +9,7 @@ import java.util.stream.Collectors;
 
 
 public class RemoveDuplicatesAndSortNumbers {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         List<Integer> list = new ArrayList <> (List.of(5, 2, 8, 2, 1, 5, 3));

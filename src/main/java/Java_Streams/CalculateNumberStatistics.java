@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for calculate number statistics.
+Problem: Use a stream to demonstrate calculate number statistics.
 */
 
 package Java_Streams;
@@ -8,6 +8,7 @@ import java.util.*;
 
 
 public class CalculateNumberStatistics {
+    // Run the example and print its result.
     public static void main(String[] args) {
 
         List<Integer> list = new ArrayList<>(List.of(1, 2, 3, 4, 5, 6));

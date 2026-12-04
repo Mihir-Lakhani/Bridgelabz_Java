@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for insurance policy management system.
+Problem: Use a collection to solve the insurance policy management system problem.
 */
 
 package Java_Collections.Set;
@@ -29,6 +29,7 @@ public class InsurancePolicyManagementSystem {
     }
 
     Policy findByNumber(String number) {
+        // Visit each policy in lookup.
         for (Policy policy : lookup) if (policy.number.equals(number)) return policy;
         return null;
     }
@@ -44,6 +45,7 @@ public class InsurancePolicyManagementSystem {
 
     List<Policy> expiringSoon(LocalDate today) {
         List<Policy> result = new ArrayList<>();
+        // Visit each policy in expiry order.
         for (Policy policy : expiryOrder) {
             if (!policy.expiry.isBefore(today) && !policy.expiry.isAfter(today.plusDays(30))) {
                 result.add(policy);
@@ -54,6 +56,7 @@ public class InsurancePolicyManagementSystem {
 
     List<Policy> withCoverage(String coverage) {
         List<Policy> result = new ArrayList<>();
+        // Visit each policy in insertion order.
         for (Policy policy : insertionOrder) {
             if (policy.coverage.equalsIgnoreCase(coverage)) result.add(policy);
         }
@@ -65,6 +68,7 @@ public class InsurancePolicyManagementSystem {
         set.addAll(input);
         long added = System.nanoTime();
         int found = 0;
+        // Visit each policy in input.
         for (Policy policy : input) if (set.contains(policy)) found++;
         long searched = System.nanoTime();
         for (Policy policy : input) set.remove(policy);
@@ -77,6 +81,7 @@ public class InsurancePolicyManagementSystem {
     static void comparePerformance() {
         List<Policy> input = new ArrayList<>();
         LocalDate date = LocalDate.of(2026, 10, 16);
+        // Try each value in the chosen range.
         for (int i = 0; i < 10000; i++) {
             input.add(new Policy("P" + i, "Holder", date.plusDays(i % 60), "Health", 1000));
         }
@@ -90,6 +95,7 @@ public class InsurancePolicyManagementSystem {
         System.out.println("findByNumber scans policy objects here: O(n).");
     }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         InsurancePolicyManagementSystem system = new InsurancePolicyManagementSystem();
         LocalDate today = LocalDate.now();

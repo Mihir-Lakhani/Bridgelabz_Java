@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for highest and lowest values.
+Problem: Use a collection to solve the highest and lowest values problem.
 */
 
 // Syllabus practical: Min and max in a nonempty collection.

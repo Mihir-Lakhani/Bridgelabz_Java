@@ -1,5 +1,5 @@
 /*
-Problem: Write a Java program for voting system.
+Problem: Use a collection to solve the voting system problem.
 */
 
 package Java_Collections.Map;
@@ -19,6 +19,7 @@ public class VotingSystem {
 
     Map<String, Integer> sortedResults() { return new TreeMap<>(votes); }
 
+    // Run the example and print its result.
     public static void main(String[] args) {
         VotingSystem election = new VotingSystem();
         election.vote("Bob");
