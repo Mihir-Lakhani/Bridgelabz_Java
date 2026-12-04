@@ -1,5 +1,5 @@
 /*
-Problem: Build the university with faculty and departments example; implement its university class.
+Problem: Model a university with faculties and departments; implement the university class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.UniversityWithFacultyAndDepartments;

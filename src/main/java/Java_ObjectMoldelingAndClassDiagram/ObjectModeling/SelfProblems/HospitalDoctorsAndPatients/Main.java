@@ -1,5 +1,5 @@
 /*
-Problem: Run the hospital doctors and patients example using its related classes.
+Problem: Run the model of a hospital with doctors and patients.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.HospitalDoctorsAndPatients;

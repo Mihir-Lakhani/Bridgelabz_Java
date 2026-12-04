@@ -1,5 +1,5 @@
 /*
-Problem: Build the library and books example; implement its library class.
+Problem: Model a library and its books; implement the library class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.LibraryAndBooks;

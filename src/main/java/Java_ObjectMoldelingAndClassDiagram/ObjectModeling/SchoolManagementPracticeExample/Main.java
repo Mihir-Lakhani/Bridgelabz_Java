@@ -1,5 +1,5 @@
 /*
-Problem: Run the school management practice example example using its related classes.
+Problem: Run the model of a school with students, teachers, and courses.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SchoolManagementPracticeExample;

@@ -1,15 +1,12 @@
 /*
-Problem: Build the ecommerce platform orders customersand products example; implement its product class.
+Problem: Model an online shop with customers, orders, and products; implement the product class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.ECommercePlatformOrdersCustomersandProducts;
 
-import java.util.Scanner;
-import java.util.List;
-import java.util.ArrayList;
-
 public class Product {
 
+    // Store the product details used by an order.
     private String productName;
     final private String productId;
     final private double productPrice;
@@ -22,6 +19,7 @@ public class Product {
         this.itemCount = itemCount;
     }
 
+    // Give the product name to the caller.
     String getProductName() {
         return productName;
     }

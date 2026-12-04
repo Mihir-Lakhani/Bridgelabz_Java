@@ -1,5 +1,5 @@
 /*
-Problem: Build the university management system example; implement its professor class.
+Problem: Model a university with students, courses, and professors; implement the professor class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.UniversityManagementSystem;

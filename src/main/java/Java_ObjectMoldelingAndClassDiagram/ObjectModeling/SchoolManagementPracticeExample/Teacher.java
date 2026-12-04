@@ -1,15 +1,12 @@
 /*
-Problem: Build the school management practice example example; implement its teacher class.
+Problem: Model a school with students, teachers, and courses; implement the teacher class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SchoolManagementPracticeExample;
 
-import java.util.Scanner;
-import java.util.List;
-import java.util.ArrayList;
-
 public class Teacher{
 
+    // Keep the teacher name and ID together.
     private String teacherName;
     private String teacherId;
 
@@ -18,6 +15,7 @@ public class Teacher{
         this.teacherId = teacherId;
     }
 
+    // Return the teacher name to the school.
     String getInstructorName(){
         return teacherName;
     }

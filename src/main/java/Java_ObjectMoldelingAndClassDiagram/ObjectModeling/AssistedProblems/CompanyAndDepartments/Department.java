@@ -1,5 +1,5 @@
 /*
-Problem: Build the company and departments example; implement its department class.
+Problem: Model a company and its departments; implement the department class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.CompanyAndDepartments;

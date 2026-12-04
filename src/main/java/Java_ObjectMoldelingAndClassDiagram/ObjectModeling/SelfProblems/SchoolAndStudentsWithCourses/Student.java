@@ -1,5 +1,5 @@
 /*
-Problem: Build the school and students with courses example; implement its student class.
+Problem: Model a school with students and courses; implement the student class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.SchoolAndStudentsWithCourses;

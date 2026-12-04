@@ -1,5 +1,5 @@
 /*
-Problem: Run the school and students with courses example using its related classes.
+Problem: Run the model of a school with students and courses.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.SchoolAndStudentsWithCourses;

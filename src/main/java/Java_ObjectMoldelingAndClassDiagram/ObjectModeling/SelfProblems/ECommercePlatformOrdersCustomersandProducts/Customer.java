@@ -1,5 +1,5 @@
 /*
-Problem: Build the ecommerce platform orders customersand products example; implement its customer class.
+Problem: Model an online shop with customers, orders, and products; implement the customer class.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.SelfProblems.ECommercePlatformOrdersCustomersandProducts;

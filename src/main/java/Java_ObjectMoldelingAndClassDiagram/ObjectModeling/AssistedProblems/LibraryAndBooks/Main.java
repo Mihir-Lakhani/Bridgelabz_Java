@@ -1,5 +1,5 @@
 /*
-Problem: Run the library and books example using its related classes.
+Problem: Run the model of a library and its books.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.LibraryAndBooks;

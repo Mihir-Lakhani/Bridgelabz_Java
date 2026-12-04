@@ -1,5 +1,5 @@
 /*
-Problem: Run the company and departments example using its related classes.
+Problem: Run the model of a company and its departments.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.CompanyAndDepartments;

@@ -1,5 +1,5 @@
 /*
-Problem: Run the bank and accunt holders example using its related classes.
+Problem: Run the model of a bank and its account holders.
 */
 
 package Java_ObjectMoldelingAndClassDiagram.ObjectModeling.AssistedProblems.BankAndAccuntHolders;
