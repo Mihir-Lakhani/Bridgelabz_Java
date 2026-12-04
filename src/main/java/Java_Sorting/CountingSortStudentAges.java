@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for counting sort student ages.
+*/
+
 package Java_Sorting;
 
 import java.util.Arrays;

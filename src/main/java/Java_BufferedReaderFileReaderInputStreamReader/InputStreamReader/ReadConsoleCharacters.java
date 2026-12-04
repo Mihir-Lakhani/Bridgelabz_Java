@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for read console characters.
+*/
+
 package Java_BufferedReaderFileReaderInputStreamReader.InputStreamReader;
 
 import java.io.FileInputStream;

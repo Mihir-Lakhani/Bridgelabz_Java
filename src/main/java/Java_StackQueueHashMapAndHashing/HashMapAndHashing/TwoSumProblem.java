@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for two sum problem.
+*/
+
 package Java_StackQueueHashMapAndHashing.HashMapAndHashing;
 
 import java.util.HashMap;

@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for buffered reader example.
+*/
+
 package Java_BufferedReaderFileReaderInputStreamReader.BufferedReader;
 
 import java.io.BufferedReader;

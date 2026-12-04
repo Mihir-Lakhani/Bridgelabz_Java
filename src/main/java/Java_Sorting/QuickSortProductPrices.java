@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for quick sort product prices.
+*/
+
 package Java_Sorting;
 
 import java.util.Arrays;

@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for longest consecutive sequence.
+*/
+
 package Java_StackQueueHashMapAndHashing.HashMapAndHashing;
 
 import java.util.*;

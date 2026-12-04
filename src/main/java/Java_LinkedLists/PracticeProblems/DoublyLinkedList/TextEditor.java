@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for text editor.
+*/
+
 package Java_LinkedLists.PracticeProblems.DoublyLinkedList;
 
 import java.util.Scanner;

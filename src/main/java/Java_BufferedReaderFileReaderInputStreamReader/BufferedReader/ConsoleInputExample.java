@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for console input example.
+*/
+
 package Java_BufferedReaderFileReaderInputStreamReader.BufferedReader;
 
 import java.io.BufferedReader;

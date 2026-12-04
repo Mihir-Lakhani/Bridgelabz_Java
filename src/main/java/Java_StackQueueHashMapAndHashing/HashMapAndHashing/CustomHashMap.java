@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for custom hash map.
+*/
+
 package Java_StackQueueHashMapAndHashing.HashMapAndHashing;
 
 import java.util.ArrayList;

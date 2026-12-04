@@ -1,3 +1,7 @@
+/*
+Problem: Write a Java program for concatenate strings efficiently using string buffer.
+*/
+
 package Java_BufferedReaderFileReaderInputStreamReader.StringBuffer;
 
 import java.util.Scanner;
