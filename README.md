@@ -26,11 +26,11 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 
 | Date | What I Have Done | What I Will Do | Issues Faced |
 | --- | --- | --- | --- |
-| 04-12-2026 | Read the basics of Python exception handling. | Revise these Python topics after my exams. | End-sem exams left me with very little study time. |
+| 04-12-2026 | Read the basics of Python exception handling. | Revise these Python topics after my exams. | None |
 | 03-12-2026 | Read about Python classes and objects. | Go through basic exception handling. | I could only study for a short time because of end-sem exams. |
-| 02-12-2026 | Tried a few simple Python comprehensions. | Read about classes and objects. | Exam preparation took most of the day. |
+| 02-12-2026 | Tried a few simple Python comprehensions. | Read about classes and objects. | None |
 | 01-12-2026 | Looked at Python dictionaries and sets. | Try simple comprehensions. | I did not get much time because my end-sem exams were going on. |
-| 30-11-2026 | Revised Python lists and tuples briefly. | Look at dictionaries and sets. | End-sem exam preparation left little time for Python. |
+| 30-11-2026 | Revised Python lists and tuples briefly. | Look at dictionaries and sets. | None |
 | 28-11-2026 | Revised the Fundoo frontend and started Python syntax and lists. | Practise tuples, dictionaries and sets. | Python syntax felt different from Java. |
 | 27-11-2026 | Worked on the Fundoo Notes frontend and connected React screens to backend APIs. | Continue the frontend and start Python basics. | I had to check the data passed between components. |
 | 26-11-2026 | Studied React Table, React Grid and jQuery Grid basics. | Practise React in the Fundoo Notes frontend. | None |
