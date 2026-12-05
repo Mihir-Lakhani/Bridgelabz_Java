@@ -26,6 +26,7 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 
 | Date | What I Have Done | What I Will Do | Issues Faced |
 | --- | --- | --- | --- |
+| 05-12-2026 | Practiced a few more questions on python foundatiions | Make my python foundations stronger and move to the next topic | Fourtunately None |
 | 04-12-2026 | Read the basics of Python exception handling. | Revise these Python topics after my exams. | None |
 | 03-12-2026 | Read about Python classes and objects. | Go through basic exception handling. | I could only study for a short time because of end-sem exams. |
 | 02-12-2026 | Tried a few simple Python comprehensions. | Read about classes and objects. | None |
